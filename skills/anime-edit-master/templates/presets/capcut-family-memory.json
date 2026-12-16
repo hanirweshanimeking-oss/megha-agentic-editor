@@ -1,0 +1,47 @@
+{
+  "name": "capcut-family-memory",
+  "description": "Batch52 family memory: dated holds, retro overlay, soft fades, names via lines; stills push-in, no fake dates",
+  "mode": "pure-edit",
+  "beats_per_clip": 2,
+  "beats_pattern": [
+    6,
+    6,
+    4,
+    6
+  ],
+  "transition_s": 0.45,
+  "transitions": [
+    "fade",
+    "fade",
+    "hblur"
+  ],
+  "grade": {
+    "contrast": 1.02,
+    "saturation": 1.05,
+    "brightness": 0.02,
+    "vignette": true
+  },
+  "text": {
+    "hook_s": 1.8,
+    "title_size": 76,
+    "title_y": 0.1,
+    "title_color": "white",
+    "line_size": 72,
+    "line_y": 0.74,
+    "pop": false,
+    "colors": [
+      "white",
+      "#ffd9a0"
+    ]
+  },
+  "audio": {
+    "music_volume": 1.0,
+    "bass_boost_db": 1
+  },
+  "ending_text": "FAMILY FIRST",
+  "push_in": true,
+  "overlay": {
+    "type": "retro",
+    "opacity": 0.3
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "audio": {
+    "bass_boost_db": 2,
+    "music_volume": 1.0
+  },
+  "beats_per_clip": 2,
+  "border": {
+    "color": "#ffca28",
+    "width": 10
+  },
+  "description": "CapCut grid4 recap style (structure only, no template or asset copied): layout grid4 holds FOUR moments on screen at once for the whole beat-rounded duration - --clips entries fill top-left, top-right, bottom-left, bottom-right in exact order (534x954 cells at 1080x1920, 12px black gutter, thin gold frame) and black covers lift in that Z-order, one cell per measured beat, so the full grid is assembled by beat 3 and then held. Warm grade, push-in pan per cell, title (--title) on the centre seam with the date-range subtitle (--subtitle) just under it, date/place lines on the seam after the hook, and no ending text by default (--ending-text adds one). Use --clips a,b,c,d in exact order (extra clips are reported unused, fewer than 4 is an error; no --duo/--character-dir/--clips-file); each clip starts at 0, plays unseen under its cover until revealed, and must run longer than the whole duration + 0.2s - still photos are real cells too (.jpg/.jpeg/.png/.webp, slow push-in zoom, mixed stills + clips OK), which suits a four-photo recap. Pick --duration around 10-14s and four simple, big-subject, colour-separated moments (four forms, four days, four characters); busy action is unreadable at quarter-panel size. This is the simultaneous four; capcut-recap-photo-dump is the many-clip sequential version and capcut-ranking-top5 is the ranked reveal. Honest limits: only these 4 cells for the whole reel (no cycling in more moments, no collapse to full-screen at the end), no per-cell date labels, rank badges or tier rows, one warm grade for all four cells, centred cover-crop to the narrow portrait cell, and no slot transitions or shake/velocity/freeze/glitch heroes in split mode - beats_per_clip/transitions are only the --split off fallback",
+  "ending_text": "",
+  "grade": {
+    "brightness": 0.03,
+    "contrast": 1.08,
+    "saturation": 1.24,
+    "sharpen": true,
+    "warm": true
+  },
+  "layout": {
+    "gutter": 12,
+    "gutter_color": "black",
+    "type": "grid4"
+  },
+  "mode": "pure-edit",
+  "name": "capcut-grid4-recap",
+  "push_in": true,
+  "text": {
+    "colors": [
+      "white",
+      "#ffe9a8"
+    ],
+    "hook_s": 2.0,
+    "line_size": 68,
+    "line_y": 0.47,
+    "pop": true,
+    "subtitle_size": 52,
+    "title_color": "white",
+    "title_size": 88,
+    "title_y": 0.47
+  },
+  "transition_s": 0.18,
+  "transitions": [
+    "zoomin"
+  ]
+}

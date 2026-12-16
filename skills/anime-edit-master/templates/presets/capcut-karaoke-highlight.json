@@ -1,0 +1,39 @@
+{
+  "name": "capcut-karaoke-highlight",
+  "description": "CapCut karaoke style: big low lyric lines, whole line in cycling bright colours line-by-line (time lines to the sung words), calm 4-beat clips so text carries it; honest limit: no word-by-word sweep highlight and no 3D/glow text in the engine",
+  "mode": "lyrics",
+  "beats_per_clip": 4,
+  "transition_s": 0.35,
+  "transitions": [
+    "dissolve",
+    "smoothup",
+    "fade",
+    "smoothdown"
+  ],
+  "grade": {
+    "contrast": 1.05,
+    "saturation": 1.14,
+    "brightness": -0.03,
+    "cool": true,
+    "vignette": true
+  },
+  "text": {
+    "hook_s": 1.4,
+    "title_size": 72,
+    "title_y": 0.07,
+    "title_color": "white",
+    "line_size": 104,
+    "line_y": 0.74,
+    "pop": true,
+    "colors": [
+      "#ffe600",
+      "white",
+      "#00e5ff",
+      "#ff8aef"
+    ]
+  },
+  "audio": {
+    "music_volume": 0.95
+  },
+  "ending_text": ""
+}

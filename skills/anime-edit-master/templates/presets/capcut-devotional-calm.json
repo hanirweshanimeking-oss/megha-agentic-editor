@@ -1,0 +1,47 @@
+{
+  "name": "capcut-devotional-calm",
+  "description": "Batch55 devotional calm: serene hold, warm lightleak, sparse respectful lines user-supplied; no copied temple footage/music",
+  "mode": "pure-edit",
+  "beats_per_clip": 2,
+  "beats_pattern": [
+    8,
+    6,
+    6,
+    8
+  ],
+  "transition_s": 0.55,
+  "transitions": [
+    "fade",
+    "fade",
+    "hblur"
+  ],
+  "grade": {
+    "contrast": 1.04,
+    "saturation": 1.12,
+    "brightness": 0.04,
+    "vignette": true
+  },
+  "text": {
+    "hook_s": 2,
+    "title_size": 76,
+    "title_y": 0.1,
+    "title_color": "white",
+    "line_size": 72,
+    "line_y": 0.74,
+    "pop": false,
+    "colors": [
+      "white",
+      "#ffb347"
+    ]
+  },
+  "audio": {
+    "music_volume": 1.0,
+    "bass_boost_db": 0
+  },
+  "ending_text": "PEACE",
+  "push_in": true,
+  "overlay": {
+    "type": "lightleak",
+    "opacity": 0.25
+  }
+}

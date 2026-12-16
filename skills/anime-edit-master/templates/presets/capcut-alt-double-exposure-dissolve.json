@@ -1,0 +1,61 @@
+{
+  "name": "capcut-alt-double-exposure-dissolve",
+  "description": "CapCut alternative/experimental style (CAPCUT-STYLES.md section 7.3, explicit experimental ask or one deliberate weird beat only): readable portrait hold resolving from blur, beats_pattern 6,6,2,2,6 with long 0.85s dissolve/distance/fade joins as the superposition window, mono opening slots (bw_first_ratio 0.4) returning to full colour, cool vignetted grade, whole-canvas glow@0.35 overlay (threshold 0.72, knee 0.08, sigma 18) so highlights bloom through the dissolve, sparse small centred text (pop off), exactly one slice-only glitch disturbance (rgb_shift 0) plus one dark dip, push_in crop pan. Honest limits: no true superposition/double exposure in preset fields (no second layer, blend mode, opacity keyframe or mask -- the blend exists only inside each 0.85s transition window and is gone between cuts, so do not call the result a double-exposure reel), no morph/swirl/spin/kaleidoscope or radical per-phrase colour swap (one global eq grade), bw_first_ratio is a slot-count ratio so the mono-to-colour switch lands wherever round(n*0.4) puts it not on a chosen phrase, no experimental text placement, and slice glitch is fixed horizontal bands",
+  "mode": "pure-edit",
+  "beats_per_clip": 6,
+  "beats_pattern": [
+    6,
+    6,
+    2,
+    2,
+    6
+  ],
+  "transition_s": 0.85,
+  "transitions": [
+    "dissolve",
+    "distance",
+    "dissolve",
+    "fade"
+  ],
+  "grade": {
+    "contrast": 1.12,
+    "saturation": 1.18,
+    "brightness": -0.01,
+    "cool": true,
+    "vignette": true
+  },
+  "text": {
+    "hook_s": 2.0,
+    "title_size": 68,
+    "title_y": 0.12,
+    "title_color": "white",
+    "line_size": 60,
+    "line_y": 0.76,
+    "pop": false,
+    "colors": [
+      "white",
+      "#cfeeff"
+    ]
+  },
+  "audio": {
+    "music_volume": 0.9
+  },
+  "ending_text": "",
+  "push_in": true,
+  "blur_open_s": 0.8,
+  "bw_first_ratio": 0.4,
+  "glitch": {
+    "heroes": 1,
+    "beats": 0.5,
+    "rgb_shift": 0,
+    "slice": true,
+    "min_gap_beats": 8
+  },
+  "dark": {
+    "heroes": 1,
+    "beats": 0.5,
+    "strength": 0.45,
+    "min_gap_beats": 8
+  },
+  "overlay": {"type": "glow", "opacity": 0.35, "threshold": 0.72, "knee": 0.08, "sigma": 18}
+}

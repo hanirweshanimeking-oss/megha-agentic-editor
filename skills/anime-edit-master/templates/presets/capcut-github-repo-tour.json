@@ -1,0 +1,46 @@
+{
+  "name": "capcut-github-repo-tour",
+  "description": "Batch61+ github repo tour: hook frame1, beat-centred transitions, one colour world, loop/CTA ending; user clips/music only, style only no copied assets",
+  "mode": "voice",
+  "beats_per_clip": 4,
+  "beats_pattern": [
+    2,
+    1,
+    1,
+    1,
+    4
+  ],
+  "transition_s": 0.3,
+  "transitions": [
+    "hblur",
+    "fade",
+    "zoomin"
+  ],
+  "grade": {
+    "contrast": 1.08,
+    "saturation": 1.1500000000000001,
+    "brightness": 0.0,
+    "cool": false,
+    "sharpen": true,
+    "vignette": true
+  },
+  "text": {
+    "hook_s": 1.4,
+    "title_size": 88,
+    "title_y": 0.1,
+    "title_color": "white",
+    "line_size": 72,
+    "line_y": 0.72,
+    "pop": false,
+    "colors": [
+      "white",
+      "#ff5722"
+    ]
+  },
+  "audio": {
+    "music_volume": 0.25,
+    "bass_boost_db": 0
+  },
+  "ending_text": "OPEN SOURCE",
+  "push_in": true
+}

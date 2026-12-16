@@ -1,0 +1,46 @@
+{
+  "name": "capcut-festival-lamp-lighting",
+  "description": "Batch72-81 festival lamp lighting: hook frame1, beat-centred transitions, one colour world, loop/CTA ending; user clips/music only, style only no copied CapCut assets/music/fonts, proof/claims only if real user-supplied",
+  "mode": "lyrics",
+  "beats_per_clip": 2,
+  "beats_pattern": [
+    2,
+    2,
+    2,
+    2,
+    4
+  ],
+  "transition_s": 0.16,
+  "transitions": [
+    "radial",
+    "circleclose",
+    "fade"
+  ],
+  "grade": {
+    "contrast": 1.17,
+    "saturation": 1.28,
+    "brightness": 0.0,
+    "cool": true,
+    "sharpen": true,
+    "vignette": true
+  },
+  "text": {
+    "hook_s": 1.2,
+    "title_size": 88,
+    "title_y": 0.1,
+    "title_color": "white",
+    "line_size": 68,
+    "line_y": 0.72,
+    "pop": true,
+    "colors": [
+      "white",
+      "#b388ff"
+    ]
+  },
+  "audio": {
+    "music_volume": 0.9,
+    "bass_boost_db": 3
+  },
+  "ending_text": "FESTIVAL LAMP LIGHTING",
+  "push_in": false
+}

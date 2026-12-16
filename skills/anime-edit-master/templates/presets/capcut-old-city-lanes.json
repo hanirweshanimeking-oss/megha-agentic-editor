@@ -1,0 +1,46 @@
+{
+  "name": "capcut-old-city-lanes",
+  "description": "Batch72-81 old city lanes: hook frame1, beat-centred transitions, one colour world, loop/CTA ending; user clips/music only, style only no copied CapCut assets/music/fonts, proof/claims only if real user-supplied",
+  "mode": "lyrics",
+  "beats_per_clip": 2,
+  "beats_pattern": [
+    2,
+    2,
+    2,
+    2,
+    4
+  ],
+  "transition_s": 0.16,
+  "transitions": [
+    "radial",
+    "circleclose",
+    "fade"
+  ],
+  "grade": {
+    "contrast": 1.11,
+    "saturation": 1.28,
+    "brightness": 0.0,
+    "cool": false,
+    "sharpen": true,
+    "vignette": true
+  },
+  "text": {
+    "hook_s": 1.2,
+    "title_size": 96,
+    "title_y": 0.1,
+    "title_color": "white",
+    "line_size": 76,
+    "line_y": 0.72,
+    "pop": true,
+    "colors": [
+      "white",
+      "#b388ff"
+    ]
+  },
+  "audio": {
+    "music_volume": 0.9,
+    "bass_boost_db": 5
+  },
+  "ending_text": "OLD CITY LANES",
+  "push_in": false
+}

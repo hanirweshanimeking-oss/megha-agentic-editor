@@ -1,0 +1,50 @@
+{
+  "name": "capcut-cafe-menu-ad",
+  "description": "Batch61+ cafe menu ad: hook frame1, beat-centred transitions, one colour world, loop/CTA ending; user clips/music only, style only no copied assets",
+  "mode": "pure-edit",
+  "beats_per_clip": 2,
+  "beats_pattern": [
+    2,
+    2,
+    2,
+    2
+  ],
+  "transition_s": 0.16,
+  "transitions": [
+    "slideleft",
+    "slideright",
+    "zoomin"
+  ],
+  "grade": {
+    "contrast": 1.1400000000000001,
+    "saturation": 1.1500000000000001,
+    "brightness": 0.0,
+    "cool": false,
+    "sharpen": true,
+    "vignette": false
+  },
+  "text": {
+    "hook_s": 1.4,
+    "title_size": 88,
+    "title_y": 0.1,
+    "title_color": "white",
+    "line_size": 72,
+    "line_y": 0.72,
+    "pop": true,
+    "colors": [
+      "white",
+      "#7CFC00"
+    ]
+  },
+  "audio": {
+    "music_volume": 1.0,
+    "bass_boost_db": 5
+  },
+  "ending_text": "VISIT US",
+  "push_in": true,
+  "flash": {
+    "heroes": 1,
+    "beats": 0.5,
+    "strength": 0.45
+  }
+}

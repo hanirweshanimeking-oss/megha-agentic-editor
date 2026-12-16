@@ -1,0 +1,60 @@
+{
+  "name": "capcut-gym-fitness",
+  "description": "Batch53 gym: result/rep hook, effort pattern, freeze hero, hot contrast; form must be visible, no fake stats",
+  "mode": "pure-edit",
+  "beats_per_clip": 2,
+  "beats_pattern": [
+    2,
+    1,
+    1,
+    2,
+    1,
+    4
+  ],
+  "transition_s": 0.18,
+  "transitions": [
+    "zoomin",
+    "slideleft",
+    "zoomin",
+    "hblur"
+  ],
+  "grade": {
+    "contrast": 1.2,
+    "saturation": 1.18,
+    "brightness": 0.0,
+    "sharpen": true,
+    "vignette": true
+  },
+  "text": {
+    "hook_s": 1.4,
+    "title_size": 88,
+    "title_y": 0.1,
+    "title_color": "white",
+    "line_size": 72,
+    "line_y": 0.74,
+    "pop": true,
+    "colors": [
+      "white",
+      "#ffe600"
+    ]
+  },
+  "audio": {
+    "music_volume": 1.0,
+    "bass_boost_db": 5
+  },
+  "ending_text": "ONE MORE REP",
+  "push_in": true,
+  "freeze": {
+    "heroes": 1,
+    "beats": 0.5,
+    "min_gap_beats": 8
+  },
+  "velocity": {
+    "slow": 0.5,
+    "floor": 0.3,
+    "fast": 1.6,
+    "heroes": 2,
+    "min_slot_beats": 2,
+    "min_gap_beats": 4
+  }
+}

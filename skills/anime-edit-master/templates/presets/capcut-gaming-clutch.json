@@ -1,0 +1,58 @@
+{
+  "name": "capcut-gaming-clutch",
+  "description": "Batch55 gaming: clutch result hook, fast cuts, glitch hero, HUD text not covered; user gameplay only",
+  "mode": "pure-edit",
+  "beats_per_clip": 2,
+  "beats_pattern": [
+    2,
+    1,
+    1,
+    1,
+    2,
+    4
+  ],
+  "transition_s": 0.18,
+  "transitions": [
+    "zoomin",
+    "slideleft",
+    "zoomin",
+    "hblur"
+  ],
+  "grade": {
+    "contrast": 1.18,
+    "saturation": 1.3,
+    "brightness": 0.0,
+    "cool": true,
+    "sharpen": true,
+    "vignette": true
+  },
+  "text": {
+    "hook_s": 1.4,
+    "title_size": 88,
+    "title_y": 0.1,
+    "title_color": "white",
+    "line_size": 72,
+    "line_y": 0.74,
+    "pop": true,
+    "colors": [
+      "white",
+      "#00ff9d"
+    ]
+  },
+  "audio": {
+    "music_volume": 1.0,
+    "bass_boost_db": 5
+  },
+  "ending_text": "CLUTCH",
+  "push_in": true,
+  "overlay": {
+    "type": "glow",
+    "opacity": 0.3
+  },
+  "glitch": {
+    "heroes": 1,
+    "beats": 0.5,
+    "rgb_shift": 10,
+    "slice": true
+  }
+}

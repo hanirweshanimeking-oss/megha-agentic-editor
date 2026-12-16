@@ -1,0 +1,43 @@
+{
+  "name": "capcut-manga-panel",
+  "description": "CapCut manga-panel style: thick black frame, near-monochrome high-contrast grade, rect/vert/horz panel-open joins, bold caption lines like speech hits, whole-canvas vignette overlay (vignette@0.3, under the text) darkening the panel corners like an inked page (the grade itself has no vignette, so this is the only one); honest limit: one full-screen framed slot at a time (no multi-panel page layout or speech bubbles in the engine)",
+  "mode": "pure-edit",
+  "beats_per_clip": 2,
+  "transition_s": 0.22,
+  "transitions": [
+    "rectcrop",
+    "vertopen",
+    "horzopen",
+    "diagbr"
+  ],
+  "grade": {
+    "contrast": 1.28,
+    "saturation": 0.32,
+    "brightness": 0.02,
+    "sharpen": true
+  },
+  "text": {
+    "hook_s": 1.6,
+    "title_size": 104,
+    "title_y": 0.08,
+    "title_color": "white",
+    "line_size": 92,
+    "line_y": 0.76,
+    "pop": true,
+    "colors": [
+      "white",
+      "#ffd54a",
+      "white"
+    ]
+  },
+  "audio": {
+    "music_volume": 1.0,
+    "bass_boost_db": 2
+  },
+  "ending_text": "TO BE CONTINUED",
+  "border": {
+    "color": "black",
+    "width": 30
+  },
+  "overlay": {"type": "vignette", "opacity": 0.3}
+}

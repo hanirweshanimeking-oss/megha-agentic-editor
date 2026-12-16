@@ -1,0 +1,54 @@
+{
+  "audio": {
+    "bass_boost_db": 5,
+    "music_volume": 1.0
+  },
+  "beats_pattern": [
+    4,
+    4,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2
+  ],
+  "beats_per_clip": 2,
+  "description": "CapCut duo / 1v1 versus: two sides trade shot-for-shot on paired slots (beats_pattern 4,4,2,2,2,2,1,1,1,1,2,2 cycled, so A and B always get equal beats per round: long intro pair, 2-beat trades, 1-beat burst, 2-beat settle; beats_per_clip=2 fallback), one slide transition family only (slideleft/slideright alternating, mirroring the A-to-B / B-to-A trade), push-in pan, sharpen + vignette, neutral high-contrast grade with no warm/cool tint so neither side's world is graded over the other, title = 'A VS B' (--title) + optional round/date (--subtitle), sparse pop hook words, 'WHO WINS?' ending (--ending-text overrides). Use with --duo \"a1.mp4,a2.mp4|b1.mp4,b2.mp4\": slots alternate A,B,A,B from A and each side cycles its own list in order (unequal lengths OK); --duo is exclusive with --clips/--character-dir/--clips-file/--clips-ordered, and a missing/too-short clip aborts instead of silently breaking the alternation. The payoff is the two colour worlds clashing clip-to-clip, so pick A clips from one world (e.g. cold/blue) and B clips from the opposite (e.g. hot/red) and save each side's money shot for the 1-beat burst or last pair. Honest limits: the engine applies ONE grade to every slot (no warm-vs-cool per-side grading, no split-screen, no VS badge/overlay), so the clash must already be in the clips you choose; without --duo this is just a paired-slot pure edit of one character",
+  "ending_text": "WHO WINS?",
+  "grade": {
+    "brightness": -0.01,
+    "contrast": 1.14,
+    "saturation": 1.22,
+    "sharpen": true,
+    "vignette": true
+  },
+  "mode": "pure-edit",
+  "name": "capcut-duo-versus",
+  "push_in": true,
+  "text": {
+    "colors": [
+      "#00e5ff",
+      "#ff2438"
+    ],
+    "hook_s": 1.8,
+    "line_size": 88,
+    "line_y": 0.72,
+    "pop": true,
+    "subtitle_size": 56,
+    "title_color": "white",
+    "title_size": 100,
+    "title_y": 0.1
+  },
+  "transition_s": 0.14,
+  "transitions": [
+    "slideleft",
+    "slideright",
+    "slideleft",
+    "slideright"
+  ]
+}

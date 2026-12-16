@@ -1,0 +1,48 @@
+{
+  "audio": {
+    "bass_boost_db": 2,
+    "music_volume": 1.0
+  },
+  "beats_per_clip": 2,
+  "border": {
+    "color": "#ffca28",
+    "width": 12
+  },
+  "description": "CapCut birthday celebration: 2-beat slots, bright warm grade, gold border, pop title (name via --title) + subtitle (date/age via --subtitle), wish lines via --lines-file, zoom joins with one sparse white-flash accent, whole-canvas confetti@0.35 overlay (procedural falling coloured rectangles under the text, face-thinned so a face is never buried, seasoning only); fast dump via --beats-per-clip 1 or elegant via 5. Still photos are real slots now (.jpg/.jpeg/.png/.webp anywhere a clip is accepted, slow push-in zoom, mixed stills + clips OK). Honest limit: confetti is procedural rectangles, not paper physics — no rotation, flutter or depth, and no balloon shapes; screen blend is soft on bright photos and washes out on white (grade + pop text carry those)",
+  "ending_text": "HAPPY BIRTHDAY",
+  "grade": {
+    "brightness": 0.04,
+    "contrast": 1.08,
+    "saturation": 1.3,
+    "sharpen": true,
+    "warm": true
+  },
+  "mode": "pure-edit",
+  "name": "capcut-birthday-celebration",
+  "overlay": {"type": "confetti", "opacity": 0.35},
+  "push_in": true,
+  "text": {
+    "colors": [
+      "white",
+      "#ffd9ec",
+      "#ffe9a8"
+    ],
+    "hook_s": 2.0,
+    "line_size": 80,
+    "line_y": 0.72,
+    "pop": true,
+    "subtitle_size": 56,
+    "title_color": "#ffe600",
+    "title_size": 96,
+    "title_y": 0.1
+  },
+  "transition_s": 0.18,
+  "transitions": [
+    "zoomin",
+    "zoomin",
+    "zoomin",
+    "zoomin",
+    "zoomin",
+    "fadewhite"
+  ]
+}

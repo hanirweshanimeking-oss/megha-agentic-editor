@@ -1,0 +1,47 @@
+{
+  "name": "capcut-anime-mecha-launch",
+  "description": "Batch61+ anime mecha launch: hook frame1, beat-centred transitions, one colour world, loop/CTA ending; user clips/music only, style only no copied assets",
+  "mode": "pure-edit",
+  "beats_per_clip": 2,
+  "beats_pattern": [
+    4,
+    1,
+    1,
+    1,
+    1,
+    4
+  ],
+  "transition_s": 0.16,
+  "transitions": [
+    "smoothright",
+    "circleopen",
+    "fade"
+  ],
+  "grade": {
+    "contrast": 1.1400000000000001,
+    "saturation": 1.1500000000000001,
+    "brightness": 0.0,
+    "cool": false,
+    "sharpen": true,
+    "vignette": true
+  },
+  "text": {
+    "hook_s": 1.4,
+    "title_size": 88,
+    "title_y": 0.1,
+    "title_color": "white",
+    "line_size": 72,
+    "line_y": 0.72,
+    "pop": true,
+    "colors": [
+      "white",
+      "#00e5ff"
+    ]
+  },
+  "audio": {
+    "music_volume": 1.0,
+    "bass_boost_db": 5
+  },
+  "ending_text": "LAUNCH",
+  "push_in": true
+}

@@ -1,0 +1,35 @@
+{
+  "name": "best-moments-montage",
+  "description": "Calm best-moments montage: long 8-beat clips, mostly fade joins (one smoothleft in the cycle), push-in pan, title + BEST MOMENTS ending; caption lines only if you supply a lines file",
+  "mode": "pure-edit",
+  "beats_per_clip": 8,
+  "transition_s": 0.7,
+  "transitions": [
+    "fade",
+    "fade",
+    "smoothleft",
+    "fade"
+  ],
+  "grade": {
+    "contrast": 1.04,
+    "saturation": 1.12,
+    "brightness": 0.01
+  },
+  "text": {
+    "hook_s": 3.0,
+    "title_size": 88,
+    "title_y": 0.1,
+    "title_color": "white",
+    "line_size": 72,
+    "line_y": 0.74,
+    "pop": false,
+    "colors": [
+      "white"
+    ]
+  },
+  "audio": {
+    "music_volume": 0.9
+  },
+  "ending_text": "BEST MOMENTS",
+  "push_in": true
+}

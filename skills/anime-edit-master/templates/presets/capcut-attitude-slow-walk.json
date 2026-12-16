@@ -1,0 +1,47 @@
+{
+  "audio": {
+    "bass_boost_db": 4,
+    "music_volume": 1.0
+  },
+  "beats_per_clip": 4,
+  "dark": {
+    "beats": 0.5,
+    "heroes": 2,
+    "min_gap_beats": 8,
+    "strength": 0.5
+  },
+  "description": "CapCut attitude slow-walk: 4-beat slots, push-in pan, sharpen + vignette, hot warm grade, same-direction smooth/slide joins (pick walk clips moving one way), sparse bold hook title, no blur opening; sits between capcut-cinematic-slow-zoom (softer) and capcut-dark-villain-aura (darker, blurred). The slow feel comes from long slots + push-in pan and clips that already walk slowly; this preset does not use the engine's velocity-ramp heroes (capcut-velocity-ramp does); plus up to 2 beat-centred dark-dip heroes (dark@0.5, 0.5-beat raised-cosine brightness dip to 0.50x exactly on the incoming beat, heroes only; not a grade or aura)",
+  "ending_text": "",
+  "grade": {
+    "brightness": -0.02,
+    "contrast": 1.16,
+    "saturation": 1.12,
+    "sharpen": true,
+    "vignette": true,
+    "warm": true
+  },
+  "mode": "pure-edit",
+  "name": "capcut-attitude-slow-walk",
+  "push_in": true,
+  "text": {
+    "colors": [
+      "white",
+      "#ffe600"
+    ],
+    "hook_s": 2.2,
+    "line_size": 84,
+    "line_y": 0.74,
+    "pop": true,
+    "subtitle_size": 56,
+    "title_color": "white",
+    "title_size": 100,
+    "title_y": 0.12
+  },
+  "transition_s": 0.22,
+  "transitions": [
+    "smoothleft",
+    "slideleft",
+    "smoothleft",
+    "slideleft"
+  ]
+}

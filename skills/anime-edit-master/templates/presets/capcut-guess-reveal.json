@@ -1,0 +1,45 @@
+{
+  "audio": {
+    "bass_boost_db": 5,
+    "music_volume": 1.0
+  },
+  "beats_pattern": [
+    6,
+    6,
+    8
+  ],
+  "beats_per_clip": 6,
+  "blur_open_s": 1.0,
+  "description": "CapCut guess / quiz-reveal style (structure only, no template or asset copied): three ordered slots - two 6-beat tease/thinking slots then an 8-beat reveal held longest (beats_pattern 6,6,8; beats_per_clip=6 fallback; one cycle is 20 beats, 10s at 120 BPM or about 13s at 90 BPM, so pick --duration for one cycle and the question does not repeat), one iris transition family only (circleopen, so each slot opens like a reveal), blurred dark open that clears after the opening second into the first tease, cold vignette grade, push-in pan, title = the question in your own words (--title, e.g. GUESS THE FORM) + optional hint (--subtitle), timed --lines-file for thinking beats (e.g. a 3-2-1 count or one hint per tease slot, landing on the slot starts at beat period p: 0, 6p, reveal at 12p) and the answer line over the reveal slot, 'DID YOU GUESS?' ending (--ending-text overrides) to invite comments. Use --clips tease1,tease2,reveal --clips-ordered (a still poster/key frame works as a tease slot); tease clips must not give the answer away by themselves - back view, eyes/detail close-up, shadow or silhouette-like framing already in the footage - and the reveal slot is the money shot, ideally landing on the musical drop. Honest limits: this is not a quiz UI - the engine has no thinking-timer bar, no A-D options grid, and no true silhouette/mask (blur_open_s blurs only the opening second, then the tease clip is fully visible, so concealment is a clip-choice job, not an effect), and the question/answer wording must be ours, never a copied quiz or template line",
+  "ending_text": "DID YOU GUESS?",
+  "grade": {
+    "brightness": -0.05,
+    "contrast": 1.18,
+    "cool": true,
+    "saturation": 1.05,
+    "sharpen": true,
+    "vignette": true
+  },
+  "mode": "pure-edit",
+  "name": "capcut-guess-reveal",
+  "push_in": true,
+  "text": {
+    "colors": [
+      "white",
+      "#ffe600",
+      "#ffe600"
+    ],
+    "hook_s": 2.6,
+    "line_size": 96,
+    "line_y": 0.72,
+    "pop": true,
+    "subtitle_size": 52,
+    "title_color": "white",
+    "title_size": 104,
+    "title_y": 0.12
+  },
+  "transition_s": 0.28,
+  "transitions": [
+    "circleopen"
+  ]
+}

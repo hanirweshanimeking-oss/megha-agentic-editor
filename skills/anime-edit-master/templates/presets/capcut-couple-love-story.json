@@ -1,0 +1,43 @@
+{
+  "audio": {
+    "music_volume": 0.92
+  },
+  "beats_per_clip": 5,
+  "border": {
+    "color": "#ffd9ec",
+    "width": 8
+  },
+  "description": "CapCut couple love story: slow 5-beat slots, soft warm grade, thin pink border, title = two names (--title) + subtitle = date (--subtitle), one own-words line at the payoff via --lines-file, long fade/dissolve joins, push-in pan. Alternating two-character slots are real now via --duo \"a1,a2|b1,b2\" (A,B,A,B, each side cycles in order), or use clips that already contain both characters. Honest limits: one grade for every slot (no per-side tint), no split-screen, and no heart overlay or glow effect in the engine",
+  "ending_text": "",
+  "grade": {
+    "brightness": 0.03,
+    "contrast": 1.02,
+    "saturation": 1.18,
+    "vignette": true,
+    "warm": true
+  },
+  "mode": "lyrics",
+  "name": "capcut-couple-love-story",
+  "push_in": true,
+  "text": {
+    "colors": [
+      "white",
+      "#ffd9ec"
+    ],
+    "hook_s": 2.6,
+    "line_size": 72,
+    "line_y": 0.68,
+    "pop": false,
+    "subtitle_size": 54,
+    "title_color": "#ffd9ec",
+    "title_size": 84,
+    "title_y": 0.1
+  },
+  "transition_s": 0.55,
+  "transitions": [
+    "fade",
+    "dissolve",
+    "fade",
+    "dissolve"
+  ]
+}

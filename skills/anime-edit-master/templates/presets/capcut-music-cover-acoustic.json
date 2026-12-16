@@ -1,0 +1,50 @@
+{
+  "name": "capcut-music-cover-acoustic",
+  "description": "Batch61+ music cover acoustic: hook frame1, beat-centred transitions, one colour world, loop/CTA ending; user clips/music only, style only no copied assets",
+  "mode": "lyrics",
+  "beats_per_clip": 4,
+  "beats_pattern": [
+    4,
+    4,
+    2,
+    1,
+    1
+  ],
+  "transition_s": 0.3,
+  "transitions": [
+    "zoomin",
+    "hblur",
+    "smoothleft"
+  ],
+  "grade": {
+    "contrast": 1.05,
+    "saturation": 1.1,
+    "brightness": 0.0,
+    "cool": true,
+    "sharpen": true,
+    "vignette": false
+  },
+  "text": {
+    "hook_s": 1.4,
+    "title_size": 88,
+    "title_y": 0.1,
+    "title_color": "white",
+    "line_size": 72,
+    "line_y": 0.72,
+    "pop": true,
+    "colors": [
+      "white",
+      "#ffd700"
+    ]
+  },
+  "audio": {
+    "music_volume": 1.0,
+    "bass_boost_db": 0
+  },
+  "ending_text": "MY VERSION",
+  "push_in": true,
+  "overlay": {
+    "type": "grain",
+    "opacity": 0.12
+  }
+}

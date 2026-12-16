@@ -1,0 +1,47 @@
+{
+  "name": "capcut-anime-rivalry",
+  "description": "Batch56-60 anime rivalry: hook frame1, beat-centred transitions, one colour world, loop/CTA ending; user clips/music only",
+  "mode": "pure-edit",
+  "beats_per_clip": 2,
+  "beats_pattern": [
+    2,
+    2,
+    1,
+    1,
+    2,
+    2
+  ],
+  "transition_s": 0.16,
+  "transitions": [
+    "slideleft",
+    "zoomin",
+    "hblur"
+  ],
+  "grade": {
+    "contrast": 1.12,
+    "saturation": 1.2,
+    "brightness": 0.0,
+    "cool": true,
+    "sharpen": true,
+    "vignette": true
+  },
+  "text": {
+    "hook_s": 1.4,
+    "title_size": 92,
+    "title_y": 0.1,
+    "title_color": "white",
+    "line_size": 76,
+    "line_y": 0.72,
+    "pop": true,
+    "colors": [
+      "white",
+      "white"
+    ]
+  },
+  "audio": {
+    "music_volume": 1.0,
+    "bass_boost_db": 5
+  },
+  "ending_text": "RIVALS",
+  "push_in": true
+}

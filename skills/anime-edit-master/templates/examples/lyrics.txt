@@ -1,0 +1,5 @@
+# one caption per line; plain lines auto-distribute after the hook
+# timed form:  start|text   or   start|end|text
+DUM DUM
+OO APNI
+NAZDIKI

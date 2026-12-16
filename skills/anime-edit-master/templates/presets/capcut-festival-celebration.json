@@ -1,0 +1,51 @@
+{
+  "name": "capcut-festival-celebration",
+  "description": "Batch52 festival: bright entry, confetti, fast group cuts, gold/red grade; user footage only, no copied stickers/songs",
+  "mode": "pure-edit",
+  "beats_per_clip": 2,
+  "beats_pattern": [
+    2,
+    1,
+    1,
+    2,
+    1,
+    2
+  ],
+  "transition_s": 0.18,
+  "transitions": [
+    "zoomin",
+    "slideleft",
+    "slideright",
+    "zoomin"
+  ],
+  "grade": {
+    "contrast": 1.14,
+    "saturation": 1.35,
+    "brightness": 0.03,
+    "sharpen": true,
+    "vignette": true
+  },
+  "text": {
+    "hook_s": 1.4,
+    "title_size": 88,
+    "title_y": 0.1,
+    "title_color": "white",
+    "line_size": 72,
+    "line_y": 0.74,
+    "pop": true,
+    "colors": [
+      "white",
+      "#ffe600"
+    ]
+  },
+  "audio": {
+    "music_volume": 1.0,
+    "bass_boost_db": 3
+  },
+  "ending_text": "HAPPY FESTIVAL",
+  "push_in": true,
+  "overlay": {
+    "type": "confetti",
+    "opacity": 0.3
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "name": "capcut-anime-healing-light",
+  "description": "Batch71 anime healing light: hook frame1, beat-centred transitions, one colour world, loop/CTA ending; user clips/music only, style only no copied assets, proof/claims only if real user-supplied",
+  "mode": "lyrics",
+  "beats_per_clip": 4,
+  "beats_pattern": [
+    4,
+    2,
+    2,
+    4
+  ],
+  "transition_s": 0.3,
+  "transitions": [
+    "fadeblack",
+    "smoothdown",
+    "circleclose"
+  ],
+  "grade": {
+    "contrast": 1.1,
+    "saturation": 1.2,
+    "brightness": 0.0,
+    "cool": false,
+    "sharpen": true,
+    "vignette": true
+  },
+  "text": {
+    "hook_s": 1.2,
+    "title_size": 92,
+    "title_y": 0.1,
+    "title_color": "white",
+    "line_size": 72,
+    "line_y": 0.72,
+    "pop": true,
+    "colors": [
+      "#f5efe0",
+      "#ff6b9d"
+    ]
+  },
+  "audio": {
+    "music_volume": 0.25,
+    "bass_boost_db": 0
+  },
+  "ending_text": "HEAL",
+  "push_in": true
+}

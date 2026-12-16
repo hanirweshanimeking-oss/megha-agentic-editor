@@ -1,0 +1,50 @@
+{
+  "audio": {
+    "bass_boost_db": 2,
+    "music_volume": 1.0
+  },
+  "beats_per_clip": 2,
+  "border": {
+    "color": "black",
+    "width": 24
+  },
+  "description": "CapCut manga-panels style (structure only, no template, page or asset copied): layout manga3 is a three-panel page held for the whole beat-rounded duration - first --clips entry is the wide hero cell on top (1080x952 at 1080x1920), second and third are the narrow bottom-left and bottom-right cells (532x952 each), split by a bold 16px white gutter with a black page border. Assignment order is not reveal order: bottom-left is revealed at t=0, bottom-right's black cover lifts on beat 1, and the hero is covered until beat 2, so the small panels build and the hero pays off last. Near-monochrome high-contrast grade, push-in pan per cell, title (--title) over the hero cell, short pop lines on the centre seam after the hook, 'NEXT PAGE ?' ending on the seam (--ending-text overrides). Use --clips hero.mp4,left.mp4,right.mp4 in exact order (extra clips are reported unused, fewer than 3 is an error; no --duo/--character-dir/--clips-file); each clip starts at 0, plays unseen under its cover until revealed, and must run longer than the whole duration + 0.2s (stills allowed, slow push-in zoom). Pick a short --duration (8-12s): build/reaction in the bottom cells, money shot in the hero, timed so its peak lands after beat 2. This is the simultaneous page; capcut-manga-panel (singular) is the full-screen framed-slot version. Honest limits: no speech bubbles, halftone/speed-line overlay or page-turn effect in the engine, covers are plain black (not blurred or silhouette), one grade for all three cells, centred cover-crop (the narrow bottom cells cut wide action hard, so use faces/details there), no per-panel text or labels - lines are whole-canvas on the seam - and no slot transitions or shake/velocity/freeze/glitch heroes in split mode; beats_per_clip/transitions are only the --split off fallback",
+  "ending_text": "NEXT PAGE ?",
+  "grade": {
+    "brightness": 0.02,
+    "contrast": 1.28,
+    "saturation": 0.25,
+    "sharpen": true
+  },
+  "layout": {
+    "gutter": 16,
+    "gutter_color": "white",
+    "type": "manga3"
+  },
+  "mode": "pure-edit",
+  "name": "capcut-manga-panels",
+  "push_in": true,
+  "text": {
+    "colors": [
+      "white",
+      "#ffd54a",
+      "white"
+    ],
+    "ending_y": 0.47,
+    "hook_s": 1.6,
+    "line_size": 80,
+    "line_y": 0.47,
+    "pop": true,
+    "subtitle_size": 52,
+    "title_color": "white",
+    "title_size": 96,
+    "title_y": 0.08
+  },
+  "transition_s": 0.22,
+  "transitions": [
+    "rectcrop",
+    "vertopen",
+    "horzopen",
+    "diagbr"
+  ]
+}

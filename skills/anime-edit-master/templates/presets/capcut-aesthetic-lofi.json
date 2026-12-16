@@ -1,0 +1,40 @@
+{
+  "name": "capcut-aesthetic-lofi",
+  "description": "CapCut aesthetic lo-fi: soft warm grade, gentle fades, small elegant lyric lines, emotional scenes, whole-canvas vhs@0.35 overlay (scanlines + travelling tracking-noise band + chroma fringe + capped slow flicker, under the text) for the tape feel, replacing the weaker grain@0.2; honest limits: no date/time stamp, head-switching noise or tape dropout, and no light-leak in this preset",
+  "mode": "lyrics",
+  "beats_per_clip": 5,
+  "transition_s": 0.5,
+  "transitions": [
+    "fade",
+    "smoothleft",
+    "fade",
+    "smoothright"
+  ],
+  "grade": {
+    "contrast": 1.0,
+    "saturation": 1.08,
+    "brightness": 0.04,
+    "warm": true,
+    "vignette": true
+  },
+  "text": {
+    "hook_s": 2.0,
+    "title_size": 76,
+    "title_y": 0.1,
+    "title_color": "#ffe9d6",
+    "line_size": 68,
+    "line_y": 0.68,
+    "pop": false,
+    "colors": [
+      "white",
+      "#ffd9ec",
+      "#ffe9a8"
+    ]
+  },
+  "audio": {
+    "music_volume": 0.95
+  },
+  "ending_text": "",
+  "push_in": true,
+  "overlay": {"type": "vhs", "opacity": 0.35}
+}

@@ -1,0 +1,48 @@
+{
+  "name": "capcut-countdown-drop",
+  "description": "CapCut countdown-to-drop: three 2-beat countdown slots, a held 4-beat drop hero, then a 1-beat burst (beats_pattern 2,2,2,4,1,1,1,1,2 cycled; beats_per_clip=2 fallback), huge centre numbers via timed lines file (3|2|1 on the beats), zoom/flash joins; use --clips-ordered so the money shot really lands in the 4-beat slot after 1 (default picking shuffles); plus up to 2 true white-flash heroes (0.5-beat brightness envelope centred on the incoming beat, strength 0.45, min gap 6 beats - longest-slot ranking puts the first flash on the 4-beat drop, not on the countdown numbers)",
+  "mode": "pure-edit",
+  "beats_per_clip": 2,
+  "beats_pattern": [2, 2, 2, 4, 1, 1, 1, 1, 2],
+  "transition_s": 0.1,
+  "transitions": [
+    "zoomin",
+    "fadewhite",
+    "zoomin",
+    "squeezeh"
+  ],
+  "grade": {
+    "contrast": 1.16,
+    "saturation": 1.28,
+    "brightness": 0.0,
+    "cool": true,
+    "sharpen": true,
+    "vignette": true
+  },
+  "text": {
+    "hook_s": 0.9,
+    "title_size": 96,
+    "title_y": 0.14,
+    "title_color": "#ffe600",
+    "line_size": 190,
+    "line_y": 0.4,
+    "pop": true,
+    "colors": [
+      "white",
+      "#ffe600",
+      "#ff2438"
+    ]
+  },
+  "audio": {
+    "music_volume": 1.0,
+    "bass_boost_db": 6
+  },
+  "ending_text": "DROP",
+  "push_in": true,
+  "flash": {
+    "heroes": 2,
+    "beats": 0.5,
+    "strength": 0.45,
+    "min_gap_beats": 6
+  }
+}

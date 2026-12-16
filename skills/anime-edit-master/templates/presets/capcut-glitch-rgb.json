@@ -1,0 +1,47 @@
+{
+  "name": "capcut-glitch-rgb",
+  "description": "CapCut glitch style: 1-beat cuts, pixelize/slice/diagonal-wipe joins, hue-shifted neon grade, cyan/magenta pop captions; band-slice + RGB-split glitch (8-band horizontal slice before rgbashift 8px, 0.5-beat window centred on the cut) on up to 3 heroes only, min gap 8 beats (not datamosh)",
+  "mode": "pure-edit",
+  "beats_per_clip": 1,
+  "transition_s": 0.08,
+  "transitions": [
+    "pixelize",
+    "hlslice",
+    "diagtl",
+    "vuslice"
+  ],
+  "grade": {
+    "contrast": 1.18,
+    "saturation": 1.35,
+    "brightness": -0.02,
+    "hue": 10,
+    "cool": true,
+    "sharpen": true
+  },
+  "text": {
+    "hook_s": 1.2,
+    "title_size": 100,
+    "title_y": 0.1,
+    "title_color": "#00f6ff",
+    "line_size": 88,
+    "line_y": 0.72,
+    "pop": true,
+    "colors": [
+      "#00f6ff",
+      "#ff2ea6",
+      "white"
+    ]
+  },
+  "audio": {
+    "music_volume": 1.0,
+    "bass_boost_db": 5
+  },
+  "ending_text": "SYSTEM ERROR",
+  "glitch": {
+    "heroes": 3,
+    "beats": 0.5,
+    "rgb_shift": 8,
+    "slice": true,
+    "min_gap_beats": 8
+  }
+}

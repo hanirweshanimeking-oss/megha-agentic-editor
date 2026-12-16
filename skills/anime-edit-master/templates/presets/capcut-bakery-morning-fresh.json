@@ -1,0 +1,45 @@
+{
+  "name": "capcut-bakery-morning-fresh",
+  "description": "Batch72-81 bakery morning fresh: hook frame1, beat-centred transitions, one colour world, loop/CTA ending; user clips/music only, style only no copied CapCut assets/music/fonts, proof/claims only if real user-supplied",
+  "mode": "pure-edit",
+  "beats_per_clip": 4,
+  "beats_pattern": [
+    4,
+    4,
+    2,
+    2
+  ],
+  "transition_s": 0.12,
+  "transitions": [
+    "smoothup",
+    "smoothdown",
+    "hblur"
+  ],
+  "grade": {
+    "contrast": 1.11,
+    "saturation": 1.16,
+    "brightness": 0.0,
+    "cool": true,
+    "sharpen": true,
+    "vignette": true
+  },
+  "text": {
+    "hook_s": 1.2,
+    "title_size": 88,
+    "title_y": 0.1,
+    "title_color": "white",
+    "line_size": 68,
+    "line_y": 0.72,
+    "pop": true,
+    "colors": [
+      "white",
+      "red"
+    ]
+  },
+  "audio": {
+    "music_volume": 0.9,
+    "bass_boost_db": 3
+  },
+  "ending_text": "BAKERY MORNING FRESH",
+  "push_in": false
+}

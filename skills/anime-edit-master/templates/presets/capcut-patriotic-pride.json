@@ -1,0 +1,44 @@
+{
+  "name": "capcut-patriotic-pride",
+  "description": "Batch55 patriotic: flag-colour grade restraint, proud holds, mass entry; respectful, no fake news/event claims",
+  "mode": "pure-edit",
+  "beats_per_clip": 2,
+  "beats_pattern": [
+    6,
+    4,
+    4,
+    8
+  ],
+  "transition_s": 0.35,
+  "transitions": [
+    "fade",
+    "zoomin",
+    "fadewhite"
+  ],
+  "grade": {
+    "contrast": 1.14,
+    "saturation": 1.28,
+    "brightness": 0.02,
+    "sharpen": true,
+    "vignette": true
+  },
+  "text": {
+    "hook_s": 1.4,
+    "title_size": 88,
+    "title_y": 0.1,
+    "title_color": "white",
+    "line_size": 72,
+    "line_y": 0.74,
+    "pop": true,
+    "colors": [
+      "white",
+      "#ff9933"
+    ]
+  },
+  "audio": {
+    "music_volume": 1.0,
+    "bass_boost_db": 3
+  },
+  "ending_text": "PROUD",
+  "push_in": true
+}

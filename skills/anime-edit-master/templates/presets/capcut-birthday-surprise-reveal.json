@@ -1,0 +1,47 @@
+{
+  "name": "capcut-birthday-surprise-reveal",
+  "description": "Batch61+ birthday surprise reveal: hook frame1, beat-centred transitions, one colour world, loop/CTA ending; user clips/music only, style only no copied assets",
+  "mode": "pure-edit",
+  "beats_per_clip": 2,
+  "beats_pattern": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    2
+  ],
+  "transition_s": 0.16,
+  "transitions": [
+    "fade",
+    "smoothup",
+    "hblur"
+  ],
+  "grade": {
+    "contrast": 1.11,
+    "saturation": 1.25,
+    "brightness": 0.0,
+    "cool": true,
+    "sharpen": true,
+    "vignette": true
+  },
+  "text": {
+    "hook_s": 1.4,
+    "title_size": 88,
+    "title_y": 0.1,
+    "title_color": "white",
+    "line_size": 72,
+    "line_y": 0.72,
+    "pop": true,
+    "colors": [
+      "#fff3e4",
+      "#ff8fab"
+    ]
+  },
+  "audio": {
+    "music_volume": 1.0,
+    "bass_boost_db": 5
+  },
+  "ending_text": "SURPRISE",
+  "push_in": true
+}

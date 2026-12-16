@@ -1,0 +1,45 @@
+{
+  "name": "capcut-marathon-finish-line",
+  "description": "Batch66+ marathon finish line: hook frame1, beat-centred transitions, one colour world, loop/CTA ending; user clips/music only, style only no copied assets, proof/claims only if real user-supplied",
+  "mode": "pure-edit",
+  "beats_per_clip": 2,
+  "beats_pattern": [
+    8,
+    4,
+    2,
+    2
+  ],
+  "transition_s": 0.14,
+  "transitions": [
+    "glitch",
+    "smoothright",
+    "flash"
+  ],
+  "grade": {
+    "contrast": 1.1,
+    "saturation": 1.2,
+    "brightness": 0.0,
+    "cool": true,
+    "sharpen": true,
+    "vignette": true
+  },
+  "text": {
+    "hook_s": 1.2,
+    "title_size": 92,
+    "title_y": 0.1,
+    "title_color": "white",
+    "line_size": 72,
+    "line_y": 0.72,
+    "pop": true,
+    "colors": [
+      "#e0f7ff",
+      "#00d4ff"
+    ]
+  },
+  "audio": {
+    "music_volume": 0.9,
+    "bass_boost_db": 3
+  },
+  "ending_text": "FINISH",
+  "push_in": false
+}

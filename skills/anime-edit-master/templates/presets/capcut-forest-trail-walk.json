@@ -1,0 +1,45 @@
+{
+  "name": "capcut-forest-trail-walk",
+  "description": "Batch72-81 forest trail walk: hook frame1, beat-centred transitions, one colour world, loop/CTA ending; user clips/music only, style only no copied CapCut assets/music/fonts, proof/claims only if real user-supplied",
+  "mode": "voice",
+  "beats_per_clip": 4,
+  "beats_pattern": [
+    4,
+    4,
+    4,
+    4
+  ],
+  "transition_s": 0.18,
+  "transitions": [
+    "slideleft",
+    "slideright",
+    "flash"
+  ],
+  "grade": {
+    "contrast": 1.17,
+    "saturation": 1.34,
+    "brightness": 0.0,
+    "cool": false,
+    "sharpen": true,
+    "vignette": true
+  },
+  "text": {
+    "hook_s": 1.2,
+    "title_size": 96,
+    "title_y": 0.1,
+    "title_color": "white",
+    "line_size": 76,
+    "line_y": 0.72,
+    "pop": true,
+    "colors": [
+      "white",
+      "#7CFC00"
+    ]
+  },
+  "audio": {
+    "music_volume": 0.35,
+    "bass_boost_db": 5
+  },
+  "ending_text": "FOREST TRAIL WALK",
+  "push_in": false
+}

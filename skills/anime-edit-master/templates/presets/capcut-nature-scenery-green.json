@@ -1,0 +1,43 @@
+{
+  "name": "capcut-nature-scenery-green",
+  "description": "CapCut nature/scenery-green style (CAPCUT-STYLES.md section 7.4): one place explored slowly, long alternating 8,6,8,6-beat green holds, calm fade/dissolve/fadeslow/smoothup joins, fresh saturation grade with deliberately no hue shift or warm/cool cast, whole-canvas particles@0.12 overlay as low warm dust/pollen seasoning (under the text), smallest quiet centred text (pop off), no heroes deliberately, push_in crop pan. Honest limits: no selective-green/HDR grade in preset fields (saturation raises every colour and greens are clip-dependent), particles are dust dots not petals/fireflies and drift on a fixed scroll untracked to the scene, push_in pans one fixed direction, and scenery-led clips must carry the greens or this is not nature",
+  "mode": "pure-edit",
+  "beats_per_clip": 8,
+  "beats_pattern": [
+    8,
+    6,
+    8,
+    6
+  ],
+  "transition_s": 0.7,
+  "transitions": [
+    "fade",
+    "dissolve",
+    "fadeslow",
+    "smoothup"
+  ],
+  "grade": {
+    "contrast": 1.04,
+    "saturation": 1.18,
+    "brightness": 0.03
+  },
+  "text": {
+    "hook_s": 2.4,
+    "title_size": 64,
+    "title_y": 0.1,
+    "title_color": "white",
+    "line_size": 56,
+    "line_y": 0.8,
+    "pop": false,
+    "colors": [
+      "white",
+      "#dff5d2"
+    ]
+  },
+  "audio": {
+    "music_volume": 0.88
+  },
+  "ending_text": "",
+  "push_in": true,
+  "overlay": {"type": "particles", "opacity": 0.12}
+}

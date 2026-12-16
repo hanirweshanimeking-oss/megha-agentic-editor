@@ -1,0 +1,53 @@
+{
+  "name": "capcut-exam-result",
+  "description": "Batch53 exam result: withheld reveal then payoff hold, flash hero; real result only, never fabricate score",
+  "mode": "pure-edit",
+  "beats_per_clip": 2,
+  "beats_pattern": [
+    6,
+    4,
+    2,
+    8
+  ],
+  "transition_s": 0.18,
+  "transitions": [
+    "fadeblack",
+    "zoomin",
+    "fadewhite"
+  ],
+  "grade": {
+    "contrast": 1.12,
+    "saturation": 1.25,
+    "brightness": 0.03,
+    "sharpen": true
+  },
+  "text": {
+    "hook_s": 1.4,
+    "title_size": 88,
+    "title_y": 0.1,
+    "title_color": "white",
+    "line_size": 72,
+    "line_y": 0.74,
+    "pop": true,
+    "colors": [
+      "white",
+      "#ffe600"
+    ]
+  },
+  "audio": {
+    "music_volume": 1.0,
+    "bass_boost_db": 3
+  },
+  "ending_text": "WE DID IT",
+  "push_in": true,
+  "overlay": {
+    "type": "confetti",
+    "opacity": 0.25
+  },
+  "flash": {
+    "heroes": 1,
+    "beats": 0.5,
+    "strength": 0.35,
+    "min_gap_beats": 8
+  }
+}

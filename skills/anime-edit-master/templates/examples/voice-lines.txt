@@ -1,0 +1,4 @@
+# caption lines for voice templates; time them to the real voice pauses
+STOP COMPARING
+RACE WITH YESTERDAY
+BECOME AYANOKOJI

@@ -1,0 +1,45 @@
+{
+  "name": "capcut-app-review-60s",
+  "description": "Batch61+ app review 60s: hook frame1, beat-centred transitions, one colour world, loop/CTA ending; user clips/music only, style only no copied assets",
+  "mode": "voice",
+  "beats_per_clip": 4,
+  "beats_pattern": [
+    8,
+    4,
+    2,
+    2
+  ],
+  "transition_s": 0.3,
+  "transitions": [
+    "zoomin",
+    "hblur",
+    "smoothleft"
+  ],
+  "grade": {
+    "contrast": 1.11,
+    "saturation": 1.2000000000000002,
+    "brightness": 0.0,
+    "cool": true,
+    "sharpen": true,
+    "vignette": false
+  },
+  "text": {
+    "hook_s": 1.4,
+    "title_size": 88,
+    "title_y": 0.1,
+    "title_color": "white",
+    "line_size": 72,
+    "line_y": 0.72,
+    "pop": false,
+    "colors": [
+      "white",
+      "#ffd700"
+    ]
+  },
+  "audio": {
+    "music_volume": 0.25,
+    "bass_boost_db": 0
+  },
+  "ending_text": "HONEST REVIEW",
+  "push_in": true
+}

@@ -1,0 +1,68 @@
+{
+  "name": "capcut-food-warm-pop",
+  "description": "CapCut food warm-pop style (CAPCUT-STYLES.md section 7.2, explicit food/comedy ask only): dish-reveal hook, beats_pattern 2,1,1,2,1,1,2,4 process pops and a 4-beat final plate hold, zoomin/circleopen pop joins with one fade to land the hold, warm saturated grade (warm-mass warmth intent), whole-canvas particles@0.15 overlay as warm spark seasoning (under the text), pop dish/reaction labels, one 0.5-beat freeze bite hold plus one 0.5-beat flash reveal, gold menu-card border, push_in crop pan. Honest limits: particles are spark dots not steam/confetti and no steam/glow accent can be added or tracked (flash brightens the whole frame, it does not make food glisten), no selective red/green grade in preset fields so global warm saturation can make skin orange and reds neon before greens look fresh (frame-sheet reaction slots, may need saturation ~1.15), no ingredient list/step cards/price/menu layout, freeze/flash slots are chosen deterministically unless named/checked in the report, and steam must already be in the clip",
+  "mode": "pure-edit",
+  "beats_per_clip": 2,
+  "beats_pattern": [
+    2,
+    1,
+    1,
+    2,
+    1,
+    1,
+    2,
+    4
+  ],
+  "transition_s": 0.18,
+  "transitions": [
+    "zoomin",
+    "circleopen",
+    "zoomin",
+    "zoomin",
+    "circleopen",
+    "fade"
+  ],
+  "grade": {
+    "contrast": 1.1,
+    "saturation": 1.28,
+    "brightness": 0.04,
+    "warm": true,
+    "sharpen": true
+  },
+  "text": {
+    "hook_s": 1.6,
+    "title_size": 88,
+    "title_y": 0.1,
+    "title_color": "#ffe600",
+    "line_size": 76,
+    "line_y": 0.74,
+    "pop": true,
+    "colors": [
+      "white",
+      "#ffe9a8",
+      "#ffb3c1"
+    ]
+  },
+  "audio": {
+    "music_volume": 0.95,
+    "bass_boost_db": 2
+  },
+  "ending_text": "",
+  "push_in": true,
+  "border": {
+    "color": "#ffb300",
+    "width": 10
+  },
+  "freeze": {
+    "heroes": 1,
+    "beats": 0.5,
+    "min_gap_beats": 8
+  },
+  "flash": {
+    "heroes": 1,
+    "beats": 0.5,
+    "strength": 0.35,
+    "min_gap_beats": 8
+  },
+  "overlay": {"type": "particles", "opacity": 0.15}
+}

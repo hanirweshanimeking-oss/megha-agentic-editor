@@ -1,0 +1,45 @@
+{
+  "name": "capcut-product-ad",
+  "description": "Batch54 product ad: problem\u2192product\u2192proof\u2192CTA, clean bright grade, price/offer lines only if user-supplied true",
+  "mode": "pure-edit",
+  "beats_per_clip": 2,
+  "beats_pattern": [
+    4,
+    4,
+    2,
+    4,
+    6
+  ],
+  "transition_s": 0.25,
+  "transitions": [
+    "zoomin",
+    "fade",
+    "zoomin",
+    "slideleft"
+  ],
+  "grade": {
+    "contrast": 1.08,
+    "saturation": 1.18,
+    "brightness": 0.05,
+    "sharpen": true
+  },
+  "text": {
+    "hook_s": 1.4,
+    "title_size": 88,
+    "title_y": 0.1,
+    "title_color": "white",
+    "line_size": 72,
+    "line_y": 0.74,
+    "pop": true,
+    "colors": [
+      "white",
+      "#00c2ff"
+    ]
+  },
+  "audio": {
+    "music_volume": 1.0,
+    "bass_boost_db": 2
+  },
+  "ending_text": "TRY IT NOW",
+  "push_in": true
+}

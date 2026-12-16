@@ -1,0 +1,47 @@
+{
+  "audio": {
+    "bass_boost_db": 4,
+    "music_volume": 1.0
+  },
+  "beats_per_clip": 2,
+  "border": {
+    "color": "#ff2438",
+    "width": 10
+  },
+  "description": "CapCut tier-list style (structure only, no template, list or asset copied): layout tier4 holds FOUR full-width rows on screen at once for the whole beat-rounded duration - --clips entries fill the S, A, B and C rows top-to-bottom in exact order (1080x472/472/470/470 rows at 1080x1920, 12px black gutter, thin red frame) and black covers lift C first, then B, then A, with the S row revealed last on beat 3, so the verdict builds upward and the completed list is then held. Neutral high-contrast grade with no warm/cool tint so any character colour world survives, push-in pan per row, title (--title, the tier promise in your own words, e.g. MY FORM TIER LIST) over the still-covered S row with the optional subtitle (--subtitle) just under it, sparse pop lines on the middle seam after the hook, and a 'YOUR TIER?' ending on the seam (--ending-text overrides) to invite comments. Use --clips s,a,b,c in exact S-to-C order (extra clips are reported unused, fewer than 4 is an error; no --duo/--character-dir/--clips-file); each clip starts at 0, plays unseen under its cover until revealed, and must run longer than the whole duration + 0.2s - still photos are real rows too (.jpg/.jpeg/.png/.webp, slow push-in zoom, mixed stills + clips OK). Pick --duration around 10-14s so the finished list holds long enough to read and argue with, save the money shot for the S row timed to peak after beat 3, and pick simple, big, centred subjects: the wide 1080x~470 row cover-crops top and bottom hard, so tall full-body action loses head and feet. Opinion and wording must be ours, never a copied list or template text. This is the simultaneous ranked rows; capcut-ranking-top5 is the sequential full-screen #5-to-#1 reveal and capcut-grid4-recap is four equal moments with no hierarchy. Honest limits, no labels: the engine renders NO S/A/B/C letters, header/label column, rank badges or per-row names - tier is position only (top row = best), so the title must carry the promise and title/lines/ending are whole-canvas text, never row labels; exactly one clip per tier (no multiple tiles per row, no drag/reorder animation, no collapse to a full-screen S finale), one neutral grade for all four rows (no per-tier grade), centred cover-crop, and no slot transitions or shake/velocity/freeze/glitch heroes in split mode - beats_per_clip/transitions are only the --split off fallback",
+  "ending_text": "YOUR TIER?",
+  "grade": {
+    "brightness": 0.0,
+    "contrast": 1.15,
+    "saturation": 1.25,
+    "sharpen": true
+  },
+  "layout": {
+    "gutter": 12,
+    "gutter_color": "black",
+    "type": "tier4"
+  },
+  "mode": "pure-edit",
+  "name": "capcut-tier-list",
+  "push_in": true,
+  "text": {
+    "colors": [
+      "white",
+      "#ffe600",
+      "#ff2438"
+    ],
+    "ending_y": 0.47,
+    "hook_s": 1.6,
+    "line_size": 80,
+    "line_y": 0.47,
+    "pop": true,
+    "subtitle_size": 52,
+    "title_color": "#ffe600",
+    "title_size": 92,
+    "title_y": 0.08
+  },
+  "transition_s": 0.16,
+  "transitions": [
+    "zoomin"
+  ]
+}

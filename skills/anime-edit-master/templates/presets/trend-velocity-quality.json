@@ -1,0 +1,47 @@
+{
+  "name": "trend-velocity-quality",
+  "description": "Velocity & Quality style: speed-ramp snap, slow glide then burst, sharp grade Recreated mechanics only from public trending descriptions; no CapCut file/assets/music copied. Use user/authorized music only.",
+  "mode": "pure-edit",
+  "beats_per_clip": 2,
+  "beats_pattern": [
+    2,
+    2,
+    1,
+    1,
+    2,
+    2
+  ],
+  "transition_s": 0.14,
+  "transitions": [
+    "smoothleft",
+    "smoothright",
+    "zoomin"
+  ],
+  "grade": {
+    "contrast": 1.18,
+    "saturation": 1.35,
+    "brightness": 0,
+    "cool": true,
+    "sharpen": true,
+    "vignette": true
+  },
+  "text": {
+    "hook_s": 1.0,
+    "title_size": 96,
+    "title_y": 0.1,
+    "title_color": "white",
+    "line_size": 84,
+    "line_y": 0.72,
+    "pop": true,
+    "colors": [
+      "white",
+      "#ffd400"
+    ]
+  },
+  "audio": {
+    "music_volume": 1.0,
+    "bass_boost_db": 5
+  },
+  "ending_text": "VELOCITY",
+  "push_in": true
+}

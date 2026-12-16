@@ -1,0 +1,40 @@
+{
+  "name": "capcut-photo-slideshow-beat",
+  "description": "CapCut beat slideshow: 2-beat slots accelerating to a half-beat burst (beats_pattern 2,2,1,1,0.5,0.5,0.5,0.5 cycled; beats_per_clip=1 fallback), zoomin/fadewhite/smooth joins; still photos are real slots (.jpg/.jpeg/.png/.webp, slow push-in zoom per still, mixed stills + clips OK), one 8-slot cycle ideal so the burst lands as the outro",
+  "mode": "pure-edit",
+  "beats_per_clip": 1,
+  "beats_pattern": [2, 2, 1, 1, 0.5, 0.5, 0.5, 0.5],
+  "transition_s": 0.15,
+  "transitions": [
+    "zoomin",
+    "fadewhite",
+    "zoomin",
+    "smoothleft"
+  ],
+  "grade": {
+    "contrast": 1.1,
+    "saturation": 1.2,
+    "brightness": 0.02,
+    "warm": true,
+    "sharpen": true
+  },
+  "text": {
+    "hook_s": 1.4,
+    "title_size": 88,
+    "title_y": 0.1,
+    "title_color": "white",
+    "line_size": 72,
+    "line_y": 0.74,
+    "pop": true,
+    "colors": [
+      "white",
+      "#ffd9ec"
+    ]
+  },
+  "audio": {
+    "music_volume": 1.0,
+    "bass_boost_db": 2
+  },
+  "ending_text": "FOLLOW FOR MORE",
+  "push_in": true
+}

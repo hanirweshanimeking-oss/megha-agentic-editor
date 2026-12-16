@@ -1,0 +1,40 @@
+{
+  "name": "capcut-sad-piano-memories",
+  "description": "CapCut sad piano memories: long 8-beat clips, grey/dissolve joins, muted cool grade, B/W first 40% of slots then colour (slot-by-slot switch, not a gradual ease), small quiet lyric lines, no pop, low whole-canvas grain overlay (grain@0.1, under the text - quieter than the lo-fi grain, memory texture without dirt)",
+  "mode": "lyrics",
+  "beats_per_clip": 8,
+  "transition_s": 0.8,
+  "transitions": [
+    "fadegrays",
+    "dissolve",
+    "fadeslow",
+    "fade"
+  ],
+  "grade": {
+    "contrast": 0.98,
+    "saturation": 0.68,
+    "brightness": 0.01,
+    "cool": true,
+    "vignette": true
+  },
+  "text": {
+    "hook_s": 2.4,
+    "title_size": 70,
+    "title_y": 0.1,
+    "title_color": "#dfe9ff",
+    "line_size": 66,
+    "line_y": 0.7,
+    "pop": false,
+    "colors": [
+      "#eef3ff",
+      "#c9d8ff"
+    ]
+  },
+  "audio": {
+    "music_volume": 0.85
+  },
+  "ending_text": "",
+  "push_in": true,
+  "bw_first_ratio": 0.4,
+  "overlay": {"type": "grain", "opacity": 0.1}
+}

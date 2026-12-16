@@ -1,0 +1,38 @@
+{
+  "name": "quote-portrait",
+  "description": "B/W quote reel: first 70% of slots B/W, then colour slots, centred quote lines, slow 4-beat cuts; full-frame slots, not a centre-portrait layout (voice-motivational has that)",
+  "mode": "pure-edit",
+  "beats_per_clip": 4,
+  "transition_s": 0.45,
+  "transitions": [
+    "fade",
+    "hblur",
+    "smoothdown",
+    "fade"
+  ],
+  "grade": {
+    "contrast": 1.18,
+    "saturation": 1.05,
+    "brightness": 0.0,
+    "sharpen": true,
+    "vignette": true
+  },
+  "text": {
+    "hook_s": 2.4,
+    "title_size": 80,
+    "title_y": 0.12,
+    "title_color": "white",
+    "line_size": 76,
+    "line_y": 0.62,
+    "pop": false,
+    "colors": [
+      "white",
+      "#ffd54a"
+    ]
+  },
+  "audio": {
+    "music_volume": 0.9
+  },
+  "ending_text": "",
+  "bw_first_ratio": 0.7
+}

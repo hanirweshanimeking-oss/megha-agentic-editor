@@ -1,0 +1,63 @@
+{
+  "name": "capcut-velocity-ramp",
+  "description": "CapCut velocity ramp: long build then burst (beats_pattern 4,4,2,2,1,1,1,2 cycled; beats_per_clip=2 fallback), true rush (1.6x)-brake-slow-floor (0.45x, floor centred on a beat)-snap ramp on up to 3 hero slots, zoomin/hblur/smooth joins throughout (non-hero slots are unretimed, joins are still xfades, not plain cuts); plus up to 1 freeze-frame hero (1-beat hold on a longest eligible non-velocity slot - freeze and velocity never share a slot)",
+  "mode": "pure-edit",
+  "beats_per_clip": 2,
+  "beats_pattern": [
+    4,
+    4,
+    2,
+    2,
+    1,
+    1,
+    1,
+    2
+  ],
+  "transition_s": 0.18,
+  "transitions": [
+    "zoomin",
+    "hblur",
+    "zoomin",
+    "smoothleft"
+  ],
+  "grade": {
+    "contrast": 1.12,
+    "saturation": 1.22,
+    "brightness": -0.01,
+    "cool": true,
+    "sharpen": true,
+    "vignette": true
+  },
+  "text": {
+    "hook_s": 1.5,
+    "title_size": 96,
+    "title_y": 0.1,
+    "title_color": "white",
+    "line_size": 80,
+    "line_y": 0.72,
+    "pop": true,
+    "colors": [
+      "white",
+      "yellow"
+    ]
+  },
+  "audio": {
+    "music_volume": 1.0,
+    "bass_boost_db": 4
+  },
+  "ending_text": "FOLLOW FOR MORE",
+  "push_in": true,
+  "velocity": {
+    "slow": 0.45,
+    "floor": 0.25,
+    "fast": 1.6,
+    "heroes": 3,
+    "min_slot_beats": 2,
+    "min_gap_beats": 4
+  },
+  "freeze": {
+    "heroes": 1,
+    "beats": 1.0,
+    "min_gap_beats": 8
+  }
+}

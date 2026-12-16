@@ -1,0 +1,35 @@
+{
+  "audio": {
+    "music_volume": 0.08
+  },
+  "beats_per_clip": 8,
+  "description": "Tech model-demo reel (Df3wiXJB9SU style): demo first - viewer HEARS/SEES actual output in frame 1-3s before model name, Hindi voiceover naming viewer pain, then dark minimalist slides, one claim per slide: small eyebrow label top, huge claim centre, one proof number/graphic below (waveform, ranking table, size bar). Sequence: pain demo -> name -> not-just-X twist -> actual-output proof labelled 'actual output, not mockup' -> size/speed number -> ranking vs known names -> controls list -> runs-on line -> open-source/license close. 35-45s. Orange-on-black waveform world, muted-readable, no face. Caption: benefit line, repo/model link, 3 feature lines, proof number, comment-keyword CTA, max 5 hashtags. Honest limits: engine renders full-screen slots + title/timed lines/ending only \u2014 no slide layout, eyebrow label, waveform, ranking table or size-bar graphic is generated; supply your own demo/slide/proof clips in sequence order (--clips-ordered), claims/proof numbers/'actual output' label go in timed --lines-file lines hand-timed to the voice. Post caption/hashtags are posting copy, not rendered.",
+  "ending_text": "OPEN SOURCE - LINK IN CAPTION",
+  "grade": {
+    "brightness": -0.05,
+    "contrast": 1.1,
+    "cool": false,
+    "saturation": 1.05
+  },
+  "mode": "voice",
+  "name": "tech-model-demo",
+  "text": {
+    "colors": [
+      "white",
+      "#ff7a1a",
+      "#ffd166"
+    ],
+    "hook_s": 3.0,
+    "line_size": 72,
+    "line_y": 0.68,
+    "pop": true,
+    "title_color": "#ff7a1a",
+    "title_size": 104,
+    "title_y": 0.12
+  },
+  "transition_s": 0.2,
+  "transitions": [
+    "fade",
+    "smoothup"
+  ]
+}

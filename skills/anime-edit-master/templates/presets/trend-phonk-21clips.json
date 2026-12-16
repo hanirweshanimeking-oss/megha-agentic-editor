@@ -1,0 +1,54 @@
+{
+  "name": "trend-phonk-21clips",
+  "description": "Phonk 21-clips style: 17s, 21 fast clips under 1s each, every shot on beat Recreated mechanics only from public trending descriptions; no CapCut file/assets/music copied. Use user/authorized music only.",
+  "mode": "pure-edit",
+  "beats_per_clip": 1,
+  "beats_pattern": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "transition_s": 0.08,
+  "transitions": [
+    "slideleft",
+    "slideright",
+    "zoomin",
+    "pixelize"
+  ],
+  "grade": {
+    "contrast": 1.2,
+    "saturation": 1.3,
+    "brightness": -0.03,
+    "cool": true,
+    "sharpen": true,
+    "vignette": true
+  },
+  "text": {
+    "hook_s": 1.0,
+    "title_size": 96,
+    "title_y": 0.1,
+    "title_color": "white",
+    "line_size": 84,
+    "line_y": 0.72,
+    "pop": true,
+    "colors": [
+      "white",
+      "#b26bff"
+    ]
+  },
+  "audio": {
+    "music_volume": 1.0,
+    "bass_boost_db": 7
+  },
+  "ending_text": "PHONK 21",
+  "push_in": true
+}

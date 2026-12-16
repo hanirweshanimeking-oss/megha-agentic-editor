@@ -1,0 +1,55 @@
+{
+  "name": "fast-beat",
+  "description": "FAST style: 1-beat cuts, slide/hblur/zoomin joins, hook words only, maximum energy; true tight decaying shake (amp 10, fast decay so it fits a 1-beat slot) on up to 3 hero hits, non-hero slots unshaken (joins are still xfades, not plain cuts); no velocity ramp (1-beat cuts have no internal beat for a slow floor); plus true RGB-split glitch (rgbashift 6px, 0.5-beat window centred on the cut) on up to 2 heroes, min gap 8 beats (shake+RGB may share a slot, the documented combo, instead of adding new accent moments)",
+  "mode": "pure-edit",
+  "beats_per_clip": 1,
+  "transition_s": 0.16,
+  "transitions": [
+    "slideleft",
+    "hblur",
+    "slideleft",
+    "zoomin"
+  ],
+  "grade": {
+    "contrast": 1.14,
+    "saturation": 1.28,
+    "brightness": 0.01,
+    "sharpen": true,
+    "vignette": true
+  },
+  "text": {
+    "hook_s": 1.2,
+    "title_size": 110,
+    "title_y": 0.1,
+    "title_color": "white",
+    "line_size": 100,
+    "line_y": 0.68,
+    "pop": true,
+    "colors": [
+      "white",
+      "yellow",
+      "red",
+      "cyan"
+    ]
+  },
+  "audio": {
+    "music_volume": 1.0,
+    "bass_boost_db": 4
+  },
+  "ending_text": "",
+  "shake": {
+    "amp": 10,
+    "decay": 8.0,
+    "freq": 13.0,
+    "angle_deg": 65,
+    "heroes": 3,
+    "min_gap_beats": 8
+  },
+  "glitch": {
+    "heroes": 2,
+    "beats": 0.5,
+    "rgb_shift": 6,
+    "slice": false,
+    "min_gap_beats": 8
+  }
+}

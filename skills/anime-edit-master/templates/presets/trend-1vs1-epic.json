@@ -1,0 +1,49 @@
+{
+  "name": "trend-1vs1-epic",
+  "description": "Epic 1vs1 style: versus build, alternating sides, freeze on clash, winner reveal Recreated mechanics only from public trending descriptions; no CapCut file/assets/music copied. Use user/authorized music only.",
+  "mode": "pure-edit",
+  "beats_per_clip": 2,
+  "beats_pattern": [
+    2,
+    2,
+    1,
+    1,
+    2,
+    4
+  ],
+  "transition_s": 0.12,
+  "transitions": [
+    "slideleft",
+    "slideright",
+    "fadewhite",
+    "zoomin"
+  ],
+  "grade": {
+    "contrast": 1.24,
+    "saturation": 1.2,
+    "brightness": -0.04,
+    "cool": true,
+    "sharpen": true,
+    "vignette": true
+  },
+  "text": {
+    "hook_s": 1.0,
+    "title_size": 96,
+    "title_y": 0.1,
+    "title_color": "white",
+    "line_size": 84,
+    "line_y": 0.72,
+    "pop": true,
+    "colors": [
+      "white",
+      "#ff2222",
+      "#00e5ff"
+    ]
+  },
+  "audio": {
+    "music_volume": 1.0,
+    "bass_boost_db": 7
+  },
+  "ending_text": "1 VS 1",
+  "push_in": true
+}

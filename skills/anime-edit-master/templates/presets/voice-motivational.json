@@ -1,0 +1,39 @@
+{
+  "name": "voice-motivational",
+  "description": "Centre portrait over blurred cycling backgrounds, emotional voice over ducked music, caption lines",
+  "mode": "voice",
+  "beats_per_clip": 6,
+  "transition_s": 0.4,
+  "transitions": [
+    "fade",
+    "smoothleft",
+    "hblur",
+    "smoothup"
+  ],
+  "grade": {
+    "contrast": 1.06,
+    "saturation": 1.12,
+    "brightness": 0.0,
+    "cool": true,
+    "vignette": true
+  },
+  "text": {
+    "hook_s": 3.0,
+    "title_size": 84,
+    "title_y": 0.07,
+    "title_color": "#ffd54a",
+    "line_size": 72,
+    "line_y": 0.78,
+    "pop": true,
+    "colors": [
+      "white",
+      "yellow",
+      "cyan"
+    ]
+  },
+  "audio": {
+    "music_volume": 0.32
+  },
+  "ending_text": "PART 2 ?",
+  "center_portrait": true
+}

@@ -1,0 +1,35 @@
+{
+  "name": "tech-skill-pipeline",
+  "description": "Tech skill/tool reel (DgSTt4MH665 style): pain-command hook naming exact failure, solution+proof screen background, compatibility line, link-in-caption close, under 20s. ALL-CAPS 2-4 word caption chunks synced to voice, muted-readable. Caption: what it is, 3 bullets, save prompt, link, max 5 hashtags. Honest limits: no solution/proof screen is generated and no link/bullet overlay is rendered \u2014 supply your own screen/proof clips, compatibility/link wording goes in title/timed lines hand-timed to the voice; captions are whole timed lines from --lines-file (keep each 2-4 words yourself), not auto-chunked or auto-synced. Post caption/hashtags are posting copy, not rendered.",
+  "mode": "voice",
+  "beats_per_clip": 6,
+  "transition_s": 0.25,
+  "transitions": [
+    "fade",
+    "smoothup"
+  ],
+  "grade": {
+    "contrast": 1.05,
+    "saturation": 1.0,
+    "brightness": 0.0,
+    "cool": true
+  },
+  "text": {
+    "hook_s": 3.0,
+    "title_size": 96,
+    "title_y": 0.12,
+    "title_color": "#7ee8fa",
+    "line_size": 84,
+    "line_y": 0.55,
+    "pop": true,
+    "colors": [
+      "white",
+      "yellow",
+      "#7ee8fa"
+    ]
+  },
+  "audio": {
+    "music_volume": 0.15
+  },
+  "ending_text": "LINK IN CAPTION - SAVE THIS"
+}

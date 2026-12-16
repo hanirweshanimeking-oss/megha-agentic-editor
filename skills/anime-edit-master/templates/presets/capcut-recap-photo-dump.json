@@ -1,0 +1,49 @@
+{
+  "audio": {
+    "bass_boost_db": 2,
+    "music_volume": 1.0
+  },
+  "beats_per_clip": 2,
+  "beats_pattern": [2, 2, 2, 2, 4, 2, 2, 2],
+  "description": "CapCut recap photo dump: mostly 2-beat slots with a slower 4-beat hero slot once per 8-slot cycle (beats_pattern 2,2,2,2,4,2,2,2 cycled; beats_per_clip=2 fallback), warm grade, whole-canvas retro@0.35 overlay (sepia+grain+vignette stack under the text, seasoning only), title (--title) + subtitle date range (--subtitle), date lines via --lines-file, punch-zoom joins with one sparse white-flash accent; pick a long --duration (24-33s) and bring 15+ distinct verified clips/stills or shorten it. Still photos are real slots now (.jpg/.jpeg/.png/.webp, slow push-in zoom, mixed stills + clips OK); longer and more text-led than capcut-photo-slideshow-beat (short, accelerating). Honest limit: retro is a warm faded film grade with grain and vignette only — no VHS tracking lines, scratches or date stamp",
+  "ending_text": "",
+  "grade": {
+    "brightness": 0.03,
+    "contrast": 1.08,
+    "saturation": 1.24,
+    "sharpen": true,
+    "warm": true
+  },
+  "mode": "pure-edit",
+  "name": "capcut-recap-photo-dump",
+  "overlay": {"type": "retro", "opacity": 0.35},
+  "text": {
+    "colors": [
+      "white",
+      "#ffe9a8"
+    ],
+    "hook_s": 2.0,
+    "line_size": 68,
+    "line_y": 0.76,
+    "pop": true,
+    "subtitle_size": 52,
+    "title_color": "white",
+    "title_size": 88,
+    "title_y": 0.1
+  },
+  "transition_s": 0.18,
+  "transitions": [
+    "zoomin",
+    "zoomin",
+    "zoomin",
+    "zoomin",
+    "zoomin",
+    "zoomin",
+    "zoomin",
+    "zoomin",
+    "zoomin",
+    "zoomin",
+    "zoomin",
+    "fadewhite"
+  ]
+}

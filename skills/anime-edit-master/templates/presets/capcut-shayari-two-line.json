@@ -1,0 +1,39 @@
+{
+  "audio": {
+    "music_volume": 0.85
+  },
+  "beats_per_clip": 8,
+  "description": "CapCut shayari two-line: long 8-beat slots, grey-cool drained grade, small centred lines, push-in pan, long fade joins; --lines-file holds exactly two timed lines (about 1s per 3-4 words plus a pause, timed by hand). The text is the whole reel; distinct from quote-portrait (no B/W-first opening). Honest limits: no rain/film overlay in the engine and the couplet timing is not auto-derived from the audio",
+  "ending_text": "",
+  "grade": {
+    "brightness": 0.01,
+    "contrast": 1.0,
+    "cool": true,
+    "saturation": 0.72,
+    "vignette": true
+  },
+  "mode": "lyrics",
+  "name": "capcut-shayari-two-line",
+  "push_in": true,
+  "text": {
+    "colors": [
+      "#eef3ff",
+      "#c9d8ff"
+    ],
+    "hook_s": 2.0,
+    "line_size": 60,
+    "line_y": 0.48,
+    "pop": false,
+    "subtitle_size": 48,
+    "title_color": "#dfe9ff",
+    "title_size": 64,
+    "title_y": 0.1
+  },
+  "transition_s": 0.7,
+  "transitions": [
+    "fade",
+    "fadeslow",
+    "fade",
+    "fadeslow"
+  ]
+}

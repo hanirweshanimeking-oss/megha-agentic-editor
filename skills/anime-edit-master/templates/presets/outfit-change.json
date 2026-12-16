@@ -1,0 +1,46 @@
+{
+  "name": "outfit-change",
+  "description": "Outfit/look-change montage: pink rectangular border frame, blur opening, warm grade, lyric captions; the change itself is clip choice/order (use --clips-ordered for before->after), no curved frame, mask or morph in the engine",
+  "mode": "lyrics",
+  "beats_per_clip": 3,
+  "transition_s": 0.26,
+  "transitions": [
+    "smoothleft",
+    "hblur",
+    "smoothleft",
+    "circleopen"
+  ],
+  "grade": {
+    "contrast": 1.05,
+    "saturation": 1.22,
+    "brightness": 0.02,
+    "warm": true,
+    "sharpen": true
+  },
+  "text": {
+    "hook_s": 1.4,
+    "title_size": 92,
+    "title_y": 0.08,
+    "title_color": "#ff8fc7",
+    "line_size": 96,
+    "line_y": 0.74,
+    "pop": true,
+    "colors": [
+      "white",
+      "yellow",
+      "cyan",
+      "#ff5da2",
+      "#7CFC00"
+    ]
+  },
+  "audio": {
+    "music_volume": 1.0
+  },
+  "ending_text": "",
+  "border": {
+    "color": "#ff8fc7",
+    "width": 16
+  },
+  "blur_open_s": 0.9,
+  "push_in": true
+}

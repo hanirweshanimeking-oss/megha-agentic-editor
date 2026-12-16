@@ -1,0 +1,36 @@
+{
+  "name": "capcut-text-hook",
+  "description": "CapCut text-hook: big hook text frame 1, 3-beat clips, clean joins, captions carry the story, minimal effects",
+  "mode": "lyrics",
+  "beats_per_clip": 3,
+  "transition_s": 0.3,
+  "transitions": [
+    "smoothleft",
+    "fade",
+    "smoothright"
+  ],
+  "grade": {
+    "contrast": 1.06,
+    "saturation": 1.15,
+    "brightness": 0.01,
+    "sharpen": true
+  },
+  "text": {
+    "hook_s": 2.6,
+    "title_size": 118,
+    "title_y": 0.38,
+    "title_color": "white",
+    "line_size": 92,
+    "line_y": 0.62,
+    "pop": true,
+    "colors": [
+      "white",
+      "yellow",
+      "#7ee8fa"
+    ]
+  },
+  "audio": {
+    "music_volume": 0.9
+  },
+  "ending_text": "PART 2 ?"
+}

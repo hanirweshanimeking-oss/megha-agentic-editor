@@ -1,0 +1,45 @@
+{
+  "name": "capcut-phone-camera-hacks",
+  "description": "Batch72-81 phone camera hacks: hook frame1, beat-centred transitions, one colour world, loop/CTA ending; user clips/music only, style only no copied CapCut assets/music/fonts, proof/claims only if real user-supplied",
+  "mode": "voice",
+  "beats_per_clip": 4,
+  "beats_pattern": [
+    4,
+    4,
+    4,
+    4
+  ],
+  "transition_s": 0.18,
+  "transitions": [
+    "fadewhite",
+    "smoothleft",
+    "zoomin"
+  ],
+  "grade": {
+    "contrast": 1.14,
+    "saturation": 1.34,
+    "brightness": 0.0,
+    "cool": false,
+    "sharpen": true,
+    "vignette": false
+  },
+  "text": {
+    "hook_s": 1.2,
+    "title_size": 100,
+    "title_y": 0.1,
+    "title_color": "white",
+    "line_size": 80,
+    "line_y": 0.72,
+    "pop": true,
+    "colors": [
+      "#e8fff5",
+      "#00c853"
+    ]
+  },
+  "audio": {
+    "music_volume": 0.35,
+    "bass_boost_db": 6
+  },
+  "ending_text": "PHONE CAMERA HACKS",
+  "push_in": true
+}

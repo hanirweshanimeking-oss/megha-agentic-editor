@@ -1,0 +1,77 @@
+{
+  "name": "montagem-phonk",
+  "description": "Heavy Montagem phonk: 4-beat dark hold into 2-beat cuts and a 1-beat burst (beats_pattern 4,2,2,1,1,2 cycled; beats_per_clip=2 fallback), hard transitions, bass boost, dark grade, hook only; true decaying shake (amp 14, vertical bass-hit angle) on up to 3 drop heroes plus true velocity-ramp heroes (0.45x slow floor on the beat, up to 2, velocity wins any overlap); plus up to 2 freeze-frame heroes (1-beat hold on the longest eligible slots, never a velocity slot, shake decay ends before the hold starts); plus true RGB-split glitch (rgbashift 6px, 0.5-beat window centred on the cut) on up to 2 heroes, min gap 8 beats (may share a velocity/shake slot as the drop accent, never reaches a freeze hold)",
+  "mode": "pure-edit",
+  "beats_per_clip": 2,
+  "beats_pattern": [
+    4,
+    2,
+    2,
+    1,
+    1,
+    2
+  ],
+  "transition_s": 0.2,
+  "transitions": [
+    "zoomin",
+    "radial",
+    "zoomin",
+    "hblur"
+  ],
+  "grade": {
+    "contrast": 1.16,
+    "saturation": 1.25,
+    "brightness": -0.02,
+    "cool": true,
+    "sharpen": true,
+    "vignette": true
+  },
+  "text": {
+    "hook_s": 1.8,
+    "title_size": 104,
+    "title_y": 0.1,
+    "title_color": "white",
+    "line_size": 88,
+    "line_y": 0.72,
+    "pop": true,
+    "colors": [
+      "white",
+      "red",
+      "yellow"
+    ]
+  },
+  "audio": {
+    "music_volume": 1.0,
+    "bass_boost_db": 6
+  },
+  "ending_text": "FOLLOW FOR MORE",
+  "shake": {
+    "amp": 14,
+    "decay": 6.0,
+    "freq": 12.5,
+    "angle_deg": 70,
+    "heroes": 3,
+    "min_gap_beats": 4
+  },
+  "velocity": {
+    "slow": 0.45,
+    "floor": 0.25,
+    "fast": 1.6,
+    "heroes": 2,
+    "min_slot_beats": 2,
+    "min_gap_beats": 4
+  },
+  "hero_priority": "velocity",
+  "freeze": {
+    "heroes": 2,
+    "beats": 1.0,
+    "min_gap_beats": 8
+  },
+  "glitch": {
+    "heroes": 2,
+    "beats": 0.5,
+    "rgb_shift": 6,
+    "slice": false,
+    "min_gap_beats": 8
+  }
+}

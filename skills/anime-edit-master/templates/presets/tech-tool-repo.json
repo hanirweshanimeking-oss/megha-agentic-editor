@@ -1,0 +1,36 @@
+{
+  "name": "tech-tool-repo",
+  "description": "Tech tool reel (DgQej4AsHeb style): pain-question hook, tool name by 3s, screen/proof background, 3 benefits, proof number, daily-series follow CTA. ALL-CAPS 2-4 word caption chunks synced to voice, muted-readable. Honest limits: no screen/proof background or proof-number overlay is generated \u2014 supply your own screen/proof clips, tool name/benefits/proof go in title/timed lines hand-timed to the voice; captions are whole timed lines from --lines-file (keep each 2-4 words yourself), not auto-chunked or auto-synced.",
+  "mode": "voice",
+  "beats_per_clip": 6,
+  "transition_s": 0.25,
+  "transitions": [
+    "fade",
+    "smoothup",
+    "smoothleft"
+  ],
+  "grade": {
+    "contrast": 1.05,
+    "saturation": 1.05,
+    "brightness": 0.0,
+    "cool": true
+  },
+  "text": {
+    "hook_s": 3.0,
+    "title_size": 96,
+    "title_y": 0.12,
+    "title_color": "#7ee8fa",
+    "line_size": 84,
+    "line_y": 0.55,
+    "pop": true,
+    "colors": [
+      "white",
+      "yellow",
+      "#7ee8fa"
+    ]
+  },
+  "audio": {
+    "music_volume": 0.25
+  },
+  "ending_text": "FOLLOW FOR DAILY TOOLS"
+}

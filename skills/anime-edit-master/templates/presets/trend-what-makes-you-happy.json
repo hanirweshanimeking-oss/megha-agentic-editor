@@ -1,0 +1,45 @@
+{
+  "name": "trend-what-makes-you-happy",
+  "description": "What Makes You Happy style: soft aesthetic, warm grade, gentle fades, emotional hook text Recreated mechanics only from public trending descriptions; no CapCut file/assets/music copied. Use user/authorized music only.",
+  "mode": "lyrics",
+  "beats_per_clip": 4,
+  "beats_pattern": [
+    4,
+    4,
+    4,
+    4
+  ],
+  "transition_s": 0.35,
+  "transitions": [
+    "fade",
+    "dissolve",
+    "smoothleft"
+  ],
+  "grade": {
+    "contrast": 1.05,
+    "saturation": 1.15,
+    "brightness": 0.03,
+    "cool": false,
+    "sharpen": true,
+    "vignette": true
+  },
+  "text": {
+    "hook_s": 1.8,
+    "title_size": 96,
+    "title_y": 0.1,
+    "title_color": "white",
+    "line_size": 84,
+    "line_y": 0.72,
+    "pop": true,
+    "colors": [
+      "white",
+      "#ffb6c1"
+    ]
+  },
+  "audio": {
+    "music_volume": 1.0,
+    "bass_boost_db": 2
+  },
+  "ending_text": "HAPPY",
+  "push_in": true
+}

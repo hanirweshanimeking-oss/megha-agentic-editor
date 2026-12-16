@@ -1,0 +1,46 @@
+{
+  "audio": {
+    "bass_boost_db": 5,
+    "music_volume": 1.0
+  },
+  "beats_per_clip": 2,
+  "description": "CapCut split-duo style (structure only, no template or asset copied): layout duo-stack puts TWO clips on screen at once for the whole beat-rounded duration - first --clips entry in the top cell, second in the bottom cell (1080x954 each at 1080x1920, 12px black gutter); the top is revealed at t=0, the bottom cell's black cover lifts on beat 1, then both play together to the end. Title (--title, e.g. A VS B in your own words) sits on the centre seam with the optional subtitle just under it, sparse pop hook lines land on the seam after the hook, 'WHO WINS?' ending on the seam (--ending-text overrides). Use --clips top.mp4,bottom.mp4 in exact order (extra clips are reported unused, fewer than 2 is an error; no --duo/--character-dir/--clips-file); each clip starts at 0, plays unseen under its cover until revealed, and must run longer than the whole duration + 0.2s (stills allowed, slow push-in zoom). Pick a short --duration (8-12s), match eye-lines across the seam, and choose clips whose action peaks after their reveal beat. Neutral high-contrast grade with no warm/cool tint and a push-in pan per cell, so neither side is graded over the other. This is the simultaneous pair; capcut-duo-versus is the alternating shot-for-shot version. Honest limits: one grade for both cells (no per-side warm/cool grading, so any colour-world clash must already be in the clips), centred cover-crop to the wide cell (off-centre faces can be cut), no VS badge or per-cell name labels, and no slot transitions or shake/velocity/freeze/glitch heroes in split mode - beats_per_clip/transitions are only the --split off fallback",
+  "ending_text": "WHO WINS?",
+  "grade": {
+    "brightness": -0.01,
+    "contrast": 1.14,
+    "saturation": 1.22,
+    "sharpen": true,
+    "vignette": true
+  },
+  "layout": {
+    "gutter": 12,
+    "gutter_color": "black",
+    "type": "duo-stack"
+  },
+  "mode": "pure-edit",
+  "name": "capcut-split-duo",
+  "push_in": true,
+  "text": {
+    "colors": [
+      "#00e5ff",
+      "#ff2438"
+    ],
+    "ending_y": 0.47,
+    "hook_s": 1.8,
+    "line_size": 88,
+    "line_y": 0.47,
+    "pop": true,
+    "subtitle_size": 56,
+    "title_color": "white",
+    "title_size": 100,
+    "title_y": 0.47
+  },
+  "transition_s": 0.14,
+  "transitions": [
+    "slideleft",
+    "slideright",
+    "slideleft",
+    "slideright"
+  ]
+}

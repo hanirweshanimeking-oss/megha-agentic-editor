@@ -1,0 +1,51 @@
+{
+  "audio": {
+    "bass_boost_db": 4,
+    "music_volume": 1.0
+  },
+  "beats_pattern": [
+    4,
+    4,
+    4,
+    4,
+    8
+  ],
+  "beats_per_clip": 4,
+  "border": {
+    "color": "#ffca28",
+    "width": 10
+  },
+  "description": "CapCut ranking / Top 5 style (structure only, no template or asset copied): exactly five ordered slots weakest-first #5 -> #1 (beats_pattern 4,4,4,4,8, so #1 is held twice as long as every other rank; beats_per_clip=4 fallback), one zoom transition family only (zoomin), push-in pan, neutral high-contrast grade with gold frame so any character colour world survives, title = the ranking promise in your own words (--title, e.g. TOP 5 FORMS) + optional character/date (--subtitle), rank lines via a timed --lines-file landing on each slot start (at beat period p seconds the slots start at 0, 4p, 8p, 12p, 16p, e.g. '#5 ...' through '#1 ...'; keep each line short enough to read inside its slot), 'AGREE?' ending (--ending-text overrides) to invite comments. Use --clips a,b,c,d,e --clips-ordered in #5-to-#1 order and pick --duration for one pattern cycle (24 beats: 12s at 120 BPM, 16s at 90 BPM) so the ranking does not cycle into a second round; save the money shot for the 8-beat #1 slot, and do not spoil it in the #5 slot or title frame. Opinion and wording must be ours, never a copied list or template text. Honest limits: this is a sequential full-screen reveal, not a tier list - capcut-tier-list is the simultaneous S/A/B/C row version (position only, no S/A/B/C labels rendered) - and there is no persistent rank badge/list overlay here (each rank line shows only during its own slot), and there is no per-rank grade, so escalation must come from clip choice",
+  "ending_text": "AGREE?",
+  "grade": {
+    "brightness": 0.0,
+    "contrast": 1.15,
+    "saturation": 1.25,
+    "sharpen": true,
+    "vignette": true
+  },
+  "mode": "pure-edit",
+  "name": "capcut-ranking-top5",
+  "push_in": true,
+  "text": {
+    "colors": [
+      "white",
+      "#ffe600",
+      "white",
+      "#ffe600",
+      "#ff2438"
+    ],
+    "hook_s": 1.8,
+    "line_size": 92,
+    "line_y": 0.74,
+    "pop": true,
+    "subtitle_size": 52,
+    "title_color": "#ffe600",
+    "title_size": 96,
+    "title_y": 0.1
+  },
+  "transition_s": 0.16,
+  "transitions": [
+    "zoomin"
+  ]
+}

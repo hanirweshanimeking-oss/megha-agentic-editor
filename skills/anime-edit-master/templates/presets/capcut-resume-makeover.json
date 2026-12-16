@@ -1,0 +1,47 @@
+{
+  "name": "capcut-resume-makeover",
+  "description": "Batch66+ resume makeover: hook frame1, beat-centred transitions, one colour world, loop/CTA ending; user clips/music only, style only no copied assets, proof/claims only if real user-supplied",
+  "mode": "voice",
+  "beats_per_clip": 4,
+  "beats_pattern": [
+    2,
+    2,
+    1,
+    1,
+    2,
+    4
+  ],
+  "transition_s": 0.3,
+  "transitions": [
+    "wipeleft",
+    "smoothup",
+    "fade"
+  ],
+  "grade": {
+    "contrast": 1.1,
+    "saturation": 1.2,
+    "brightness": 0.0,
+    "cool": false,
+    "sharpen": true,
+    "vignette": true
+  },
+  "text": {
+    "hook_s": 1.2,
+    "title_size": 92,
+    "title_y": 0.1,
+    "title_color": "white",
+    "line_size": 72,
+    "line_y": 0.72,
+    "pop": false,
+    "colors": [
+      "#fff3e0",
+      "#ff8c42"
+    ]
+  },
+  "audio": {
+    "music_volume": 0.25,
+    "bass_boost_db": 0
+  },
+  "ending_text": "RESUME FIX",
+  "push_in": true
+}

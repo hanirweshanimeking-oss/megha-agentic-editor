@@ -1,0 +1,47 @@
+{
+  "name": "trend-glowing-eyes-mist",
+  "description": "Glowing-eyes mist silhouette (learned from DfC-6fONZFw tutorial style): dark close-up clips, brightness down + contrast up + desaturate + vignette for silhouette-in-mist, whole-canvas glow bloom so eyes/highlights bleed, slow motion, fadeblack joins, red pop hook, beat-snapped cuts, heavy phonk. Recreation of technique only, no reference footage/music.",
+  "mode": "pure-edit",
+  "beats_per_clip": 3,
+  "transition_s": 0.3,
+  "transitions": [
+    "fadeblack",
+    "radial",
+    "fadeblack",
+    "distance"
+  ],
+  "grade": {
+    "contrast": 1.28,
+    "saturation": 0.8,
+    "brightness": -0.14,
+    "cool": true,
+    "sharpen": true,
+    "vignette": true
+  },
+  "text": {
+    "hook_s": 2.0,
+    "title_size": 108,
+    "title_y": 0.12,
+    "title_color": "#ff2438",
+    "line_size": 90,
+    "line_y": 0.7,
+    "pop": true,
+    "colors": [
+      "#ff2438",
+      "#b388ff",
+      "white"
+    ]
+  },
+  "audio": {
+    "music_volume": 1.0,
+    "bass_boost_db": 6
+  },
+  "ending_text": "GLOWING EYES",
+  "blur_open_s": 0.8,
+  "overlay": {
+    "type": "glow",
+    "opacity": 0.6
+  },
+  "filter": "glow",
+  "push_in": true
+}

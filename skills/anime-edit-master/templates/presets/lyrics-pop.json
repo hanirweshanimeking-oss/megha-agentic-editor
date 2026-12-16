@@ -1,0 +1,41 @@
+{
+  "name": "lyrics-pop",
+  "description": "Whole-line pop lyric captions low-center over moving clips, cuts every 3 beats (Kalyani-style); pop scales the whole line, it is not word-by-word captioning - time each line in the lines file to the sung phrase",
+  "mode": "lyrics",
+  "beats_per_clip": 3,
+  "transition_s": 0.28,
+  "transitions": [
+    "smoothleft",
+    "smoothup",
+    "smoothleft",
+    "zoomin"
+  ],
+  "grade": {
+    "contrast": 1.07,
+    "saturation": 1.2,
+    "brightness": 0.01,
+    "warm": true,
+    "sharpen": true,
+    "vignette": true
+  },
+  "text": {
+    "hook_s": 1.6,
+    "title_size": 96,
+    "title_y": 0.08,
+    "title_color": "#ffd54a",
+    "line_size": 104,
+    "line_y": 0.7,
+    "pop": true,
+    "colors": [
+      "white",
+      "yellow",
+      "cyan",
+      "#ff5da2",
+      "#7CFC00"
+    ]
+  },
+  "audio": {
+    "music_volume": 1.0
+  },
+  "ending_text": ""
+}

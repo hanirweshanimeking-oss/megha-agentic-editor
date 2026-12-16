@@ -1,0 +1,48 @@
+{
+  "name": "trend-speedup-3d-lyrics",
+  "description": "Speedup 3D Lyrics style: big popping lyric words, zoom pulse per word, clean centre text Recreated mechanics only from public trending descriptions; no CapCut file/assets/music copied. Use user/authorized music only.",
+  "mode": "lyrics",
+  "beats_per_clip": 2,
+  "beats_pattern": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+  ],
+  "transition_s": 0.18,
+  "transitions": [
+    "zoomin",
+    "fade",
+    "smoothleft"
+  ],
+  "grade": {
+    "contrast": 1.1,
+    "saturation": 1.25,
+    "brightness": 0.02,
+    "cool": true,
+    "sharpen": true,
+    "vignette": true
+  },
+  "text": {
+    "hook_s": 1.4,
+    "title_size": 96,
+    "title_y": 0.1,
+    "title_color": "white",
+    "line_size": 84,
+    "line_y": 0.72,
+    "pop": true,
+    "colors": [
+      "white",
+      "#ffd400",
+      "#00e5ff"
+    ]
+  },
+  "audio": {
+    "music_volume": 1.0,
+    "bass_boost_db": 3
+  },
+  "ending_text": "LYRICS",
+  "push_in": true
+}

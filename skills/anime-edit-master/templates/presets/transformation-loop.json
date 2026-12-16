@@ -1,0 +1,55 @@
+{
+  "name": "transformation-loop",
+  "description": "Before/after transformation: B/W first half of slots -> colour, each half a held 4-beat pose accelerating 2,1,1 (beats_pattern 4,2,1,1,4,2,1,1 cycled, symmetric so the reveal stays mid-reel; beats_per_clip=2 fallback); loop ending is clip choice, not automatic - order clips so the last echoes the first (--clips-ordered); up to 2 freeze-frame heroes hold the final beat of the longest eligible pose slots (1-beat hold); plus up to 2 white-flash heroes (0.5-beat brightness envelope centred on the incoming beat, strength 0.4, min gap 8 beats - longest-slot ranking lands them on the opening and colour-reveal 4-beat poses, never reaching a freeze hold)",
+  "mode": "pure-edit",
+  "beats_per_clip": 2,
+  "beats_pattern": [4, 2, 1, 1, 4, 2, 1, 1],
+  "transition_s": 0.28,
+  "transitions": [
+    "circleopen",
+    "zoomin",
+    "hblur",
+    "radial",
+    "circleclose"
+  ],
+  "grade": {
+    "contrast": 1.12,
+    "saturation": 1.24,
+    "brightness": 0.01,
+    "sharpen": true,
+    "vignette": true
+  },
+  "text": {
+    "hook_s": 1.8,
+    "title_size": 100,
+    "title_y": 0.1,
+    "title_color": "#ffd54a",
+    "line_size": 92,
+    "line_y": 0.7,
+    "pop": true,
+    "colors": [
+      "white",
+      "yellow",
+      "cyan",
+      "#ff5da2",
+      "#7CFC00"
+    ]
+  },
+  "audio": {
+    "music_volume": 1.0,
+    "bass_boost_db": 3
+  },
+  "ending_text": "",
+  "bw_first_ratio": 0.5,
+  "freeze": {
+    "heroes": 2,
+    "beats": 1.0,
+    "min_gap_beats": 8
+  },
+  "flash": {
+    "heroes": 2,
+    "beats": 0.5,
+    "strength": 0.4,
+    "min_gap_beats": 8
+  }
+}

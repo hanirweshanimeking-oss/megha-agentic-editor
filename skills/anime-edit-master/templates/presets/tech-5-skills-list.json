@@ -1,0 +1,35 @@
+{
+  "audio": {
+    "music_volume": 0.12
+  },
+  "beats_per_clip": 8,
+  "description": "Tech listicle reel (Df-votpt2vg style): frame-1 list hook '5 skills that turn X into Y, number 3 is my favourite' (curiosity gap), 1-line credibility, numbered items 01/05 each with name+repo+stars on screen and ONE benefit sentence, favourite flagged mid-list, comment-keyword CTA close. Talking head / avatar bottom, proof screen above, 2-4 word caption chunks clear of face. 40-50s. Caption: one line comment-keyword only. Honest limits: engine is full-screen slots + title/timed lines/ending only \u2014 no talking-head/avatar-bottom + proof-above split, no numbered item cards or name/repo/star overlays, and no auto 2-4 word caption chunking; supply your own screen/proof clips in item order (--clips-ordered), put 01/05 + name in timed --lines-file lines hand-timed to the voice, favourite flag is wording only. Post caption is posting copy, not rendered.",
+  "ending_text": "COMMENT EDIT FOR FULL GUIDE",
+  "grade": {
+    "brightness": 0.0,
+    "contrast": 1.05,
+    "cool": true,
+    "saturation": 1.0
+  },
+  "mode": "voice",
+  "name": "tech-5-skills-list",
+  "text": {
+    "colors": [
+      "white",
+      "yellow",
+      "#7ee8fa"
+    ],
+    "hook_s": 3.0,
+    "line_size": 80,
+    "line_y": 0.62,
+    "pop": true,
+    "title_color": "#7ee8fa",
+    "title_size": 96,
+    "title_y": 0.1
+  },
+  "transition_s": 0.25,
+  "transitions": [
+    "fade",
+    "smoothup"
+  ]
+}

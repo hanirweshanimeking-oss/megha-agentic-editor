@@ -1,0 +1,39 @@
+{
+  "name": "story-cliffhanger",
+  "description": "Story voice reel: hook title, caption lines, dark grade, PART 2 cliffhanger ending",
+  "mode": "voice",
+  "beats_per_clip": 5,
+  "transition_s": 0.38,
+  "transitions": [
+    "smoothleft",
+    "hblur",
+    "fade",
+    "smoothup",
+    "circleclose"
+  ],
+  "grade": {
+    "contrast": 1.1,
+    "saturation": 1.1,
+    "brightness": -0.01,
+    "cool": true,
+    "vignette": true
+  },
+  "text": {
+    "hook_s": 2.6,
+    "title_size": 92,
+    "title_y": 0.08,
+    "title_color": "#ffd54a",
+    "line_size": 74,
+    "line_y": 0.76,
+    "pop": true,
+    "colors": [
+      "white",
+      "yellow",
+      "#ff6b6b"
+    ]
+  },
+  "audio": {
+    "music_volume": 0.3
+  },
+  "ending_text": "PART 2 ?"
+}

@@ -1,0 +1,56 @@
+{
+  "name": "capcut-travel-landscape",
+  "description": "CapCut travel/landscape style (CAPCUT-STYLES.md section 7.1): vista-hook journey with detail pairs and a closing vista, beats_pattern 4,2,2,4,2,2,1,1,4, smooth-push/dissolve joins, vibrant saturation grade, whole-canvas lightleak@0.18 overlay as sun seasoning (under the text), small clean centred place lines (pop off), one 1-beat freeze postcard hold, push_in crop pan. Honest limits: no landscape grade world or selective green/cyan lift in preset fields (saturation lifts skin too), no map/pin/slide-in lower-third, lightleak always falls from the top-right, push_in is a fixed crop pan not a drone/aerial move, freeze slot is chosen deterministically (longest eligible) unless named with --freeze-slots, and clip choice must carry true vistas or it collapses into a generic montage",
+  "mode": "pure-edit",
+  "beats_per_clip": 4,
+  "beats_pattern": [
+    4,
+    2,
+    2,
+    4,
+    2,
+    2,
+    1,
+    1,
+    4
+  ],
+  "transition_s": 0.45,
+  "transitions": [
+    "smoothleft",
+    "dissolve",
+    "smoothright",
+    "fade",
+    "smoothup",
+    "dissolve"
+  ],
+  "grade": {
+    "contrast": 1.08,
+    "saturation": 1.22,
+    "brightness": 0.02,
+    "sharpen": true
+  },
+  "text": {
+    "hook_s": 2.4,
+    "title_size": 72,
+    "title_y": 0.1,
+    "title_color": "white",
+    "line_size": 60,
+    "line_y": 0.78,
+    "pop": false,
+    "colors": [
+      "white",
+      "#cfeeff"
+    ]
+  },
+  "audio": {
+    "music_volume": 0.92
+  },
+  "ending_text": "",
+  "push_in": true,
+  "freeze": {
+    "heroes": 1,
+    "beats": 1,
+    "min_gap_beats": 8
+  },
+  "overlay": {"type": "lightleak", "opacity": 0.18}
+}

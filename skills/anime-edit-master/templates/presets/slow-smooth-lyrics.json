@@ -1,0 +1,38 @@
+{
+  "name": "slow-smooth-lyrics",
+  "description": "Romantic/slow lyric reel: 6-beat clips, long dissolves, soft warm grade, centred lyrics",
+  "mode": "lyrics",
+  "beats_per_clip": 6,
+  "transition_s": 0.6,
+  "transitions": [
+    "fade",
+    "smoothleft",
+    "fade",
+    "smoothright"
+  ],
+  "grade": {
+    "contrast": 1.03,
+    "saturation": 1.14,
+    "brightness": 0.02,
+    "warm": true
+  },
+  "text": {
+    "hook_s": 2.2,
+    "title_size": 84,
+    "title_y": 0.1,
+    "title_color": "#ffd9ec",
+    "line_size": 80,
+    "line_y": 0.66,
+    "pop": false,
+    "colors": [
+      "white",
+      "#ffd9ec",
+      "#ffe9a8"
+    ]
+  },
+  "audio": {
+    "music_volume": 0.95
+  },
+  "ending_text": "",
+  "push_in": true
+}

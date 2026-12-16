@@ -1,0 +1,46 @@
+{
+  "name": "capcut-phone-launch-tease",
+  "description": "Batch72-81 phone launch tease: hook frame1, beat-centred transitions, one colour world, loop/CTA ending; user clips/music only, style only no copied CapCut assets/music/fonts, proof/claims only if real user-supplied",
+  "mode": "pure-edit",
+  "beats_per_clip": 2,
+  "beats_pattern": [
+    2,
+    1,
+    1,
+    2,
+    4
+  ],
+  "transition_s": 0.12,
+  "transitions": [
+    "smoothleft",
+    "smoothright",
+    "zoomin"
+  ],
+  "grade": {
+    "contrast": 1.14,
+    "saturation": 1.16,
+    "brightness": 0.0,
+    "cool": false,
+    "sharpen": true,
+    "vignette": false
+  },
+  "text": {
+    "hook_s": 1.2,
+    "title_size": 92,
+    "title_y": 0.1,
+    "title_color": "white",
+    "line_size": 72,
+    "line_y": 0.72,
+    "pop": true,
+    "colors": [
+      "#fff3e0",
+      "#ff8c42"
+    ]
+  },
+  "audio": {
+    "music_volume": 0.9,
+    "bass_boost_db": 4
+  },
+  "ending_text": "PHONE LAUNCH TEASE",
+  "push_in": true
+}

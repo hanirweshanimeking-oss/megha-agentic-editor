@@ -1,0 +1,12 @@
+{
+  "audio": {"music_volume": 0.06},
+  "beats_per_clip": 8,
+  "description": "Tech attention/gaze model reel (DgNw9-ixid- style): 25-30s talking-head bottom half, proof graphic top half throughout. Hook frame 1 = impossible-sounding capability in plain words (AI predicts where people look), model name in same breath, trained-on-real-data trust line, exactly 2 proof numbers (2x, -31% style), then audience pivot (designers/marketers/creators) with 3 concrete uses shown as heatmap/prompt/code proof, comment-keyword DM CTA + logo/URL end card. Captions 2-5 word chunks voice-synced, muted-readable, clear of face. Apply to reels: predict first-3s gaze on cover/hook frame, test visual hierarchy, find overlooked hook text before posting. Honest limits: engine renders full-screen slots + title/timed lines/ending only, no split face/proof layout or heatmap generation; supply ordered proof/face clips, claims in timed lines. Orion itself is paid/API (key required), not integrated without user approval.",
+  "ending_text": "COMMENT KEYWORD - LINK IN DM",
+  "grade": {"brightness": -0.02, "contrast": 1.08, "cool": true, "saturation": 1.05},
+  "mode": "voice",
+  "name": "tech-gaze-attention",
+  "text": {"colors": ["white", "#22d3ee", "#ffd166"], "hook_s": 3.0, "line_size": 72, "line_y": 0.68, "pop": true, "title_color": "#22d3ee", "title_size": 100, "title_y": 0.12},
+  "transition_s": 0.2,
+  "transitions": ["fade", "smoothup"]
+}

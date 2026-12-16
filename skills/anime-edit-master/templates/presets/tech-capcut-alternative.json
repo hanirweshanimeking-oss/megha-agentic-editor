@@ -1,0 +1,36 @@
+{
+  "audio": {
+    "music_volume": 0.2
+  },
+  "beats_per_clip": 6,
+  "description": "Tech reel (DgDFKkfjmT0 style): subscription-pain hook frame 1, free-tool answer by 3s, scrolling GitHub/product proof background, 3 feature benefits, star-count proof, daily-series follow CTA. ALL-CAPS 2-4 word caption chunks synced to voice, muted-readable, ~29s. Honest limits: no scrolling GitHub/product background, star-count or feature-card overlay is generated \u2014 supply your own screen/proof clips, proof numbers go in title/timed lines hand-timed to the voice; captions are whole timed lines from --lines-file (keep each 2-4 words yourself), not auto-chunked or auto-synced.",
+  "ending_text": "FOLLOW FOR DAILY TOOLS",
+  "grade": {
+    "brightness": 0.0,
+    "contrast": 1.05,
+    "cool": true,
+    "saturation": 1.05
+  },
+  "mode": "voice",
+  "name": "tech-capcut-alternative",
+  "text": {
+    "colors": [
+      "white",
+      "yellow",
+      "#7ee8fa"
+    ],
+    "hook_s": 3.0,
+    "line_size": 84,
+    "line_y": 0.55,
+    "pop": true,
+    "title_color": "#7ee8fa",
+    "title_size": 96,
+    "title_y": 0.12
+  },
+  "transition_s": 0.25,
+  "transitions": [
+    "fade",
+    "smoothup",
+    "smoothleft"
+  ]
+}

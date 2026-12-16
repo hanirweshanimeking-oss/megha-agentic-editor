@@ -1,0 +1,46 @@
+{
+  "name": "trend-coldest-villain",
+  "description": "Coldest/Villain style: cold blue grade, slow push, freeze hero, bass drop flash Recreated mechanics only from public trending descriptions; no CapCut file/assets/music copied. Use user/authorized music only.",
+  "mode": "pure-edit",
+  "beats_per_clip": 4,
+  "beats_pattern": [
+    4,
+    2,
+    2,
+    1,
+    4
+  ],
+  "transition_s": 0.2,
+  "transitions": [
+    "fadeblack",
+    "zoomin",
+    "circleopen"
+  ],
+  "grade": {
+    "contrast": 1.2,
+    "saturation": 0.95,
+    "brightness": -0.04,
+    "cool": true,
+    "sharpen": true,
+    "vignette": true
+  },
+  "text": {
+    "hook_s": 1.6,
+    "title_size": 96,
+    "title_y": 0.1,
+    "title_color": "white",
+    "line_size": 84,
+    "line_y": 0.72,
+    "pop": true,
+    "colors": [
+      "white",
+      "#7dd3fc"
+    ]
+  },
+  "audio": {
+    "music_volume": 1.0,
+    "bass_boost_db": 6
+  },
+  "ending_text": "COLDEST",
+  "push_in": true
+}

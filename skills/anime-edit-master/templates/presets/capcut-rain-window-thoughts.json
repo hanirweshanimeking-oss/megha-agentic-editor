@@ -1,0 +1,47 @@
+{
+  "name": "capcut-rain-window-thoughts",
+  "description": "Batch72-81 rain window thoughts: hook frame1, beat-centred transitions, one colour world, loop/CTA ending; user clips/music only, style only no copied CapCut assets/music/fonts, proof/claims only if real user-supplied",
+  "mode": "pure-edit",
+  "beats_per_clip": 1,
+  "beats_pattern": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    4
+  ],
+  "transition_s": 0.14,
+  "transitions": [
+    "glitch",
+    "zoomin",
+    "fade"
+  ],
+  "grade": {
+    "contrast": 1.14,
+    "saturation": 1.22,
+    "brightness": 0.0,
+    "cool": false,
+    "sharpen": true,
+    "vignette": false
+  },
+  "text": {
+    "hook_s": 1.2,
+    "title_size": 100,
+    "title_y": 0.1,
+    "title_color": "white",
+    "line_size": 80,
+    "line_y": 0.72,
+    "pop": true,
+    "colors": [
+      "#fff8e1",
+      "#ffb300"
+    ]
+  },
+  "audio": {
+    "music_volume": 0.9,
+    "bass_boost_db": 6
+  },
+  "ending_text": "RAIN WINDOW THOUGHTS",
+  "push_in": true
+}

@@ -2,16 +2,16 @@
 
 An agentic video editor project with editing automation, AI creator/taste models, reusable agent skills, and an Android app source tree.
 
-## Project areas
+## Planned project areas
 
 - `editor/` — visual timeline editor, CLI/agent API, transitions, filters, captions, reframing, and video understanding.
 - `model/` — model training scripts, evaluation reports, and creator model artifacts.
 - `skills/` — reusable agent skills and anime-editing workflows.
 - `android-app/` — Android application source.
 
-## Quick start
+## Repository status
 
-See the README files in each project directory for component-specific setup. Python-based editor components may require Python 3 and FFmpeg; install only the dependencies needed for the component you intend to run.
+This repository is public and initialized with project documentation. The uploaded source archive has not yet been transferred into the repository, so the source directories listed above are not present in this initial commit.
 
 ## Media and credentials
 
@@ -20,5 +20,3 @@ Bring your own media. Do not commit copyrighted video/audio assets, API keys, to
 ## License
 
 MIT — see [LICENSE](LICENSE).
-
-> Repository initialized. The full source archive is being prepared for upload; this initial commit contains the project overview and license.

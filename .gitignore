@@ -1,0 +1,16 @@
+__pycache__/
+.venv*/
+.cache*/
+exports/
+projects/
+*.mp4
+*.mov
+*.mp3
+*.wav
+*.pkl
+*.npz
+*.onnx
+*.apk
+.env
+*secret*
+*credential*

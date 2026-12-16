@@ -1,21 +1,48 @@
-# MEGHA — Agentic Editor
+# Megha — Agentic Editor + Editing AI Model + Skills
 
-An agentic video editor project with editing automation, AI creator/taste models, reusable agent skills, and an Android app source tree.
+**An agentic video editor for AI agents, with a trained editing taste/creator
+model and a full skill library.** Built by Megha for Dragon Studios India
+(@dragon.studios.india).
 
-## Planned project areas
+## What's inside
 
-- `editor/` — visual timeline editor, CLI/agent API, transitions, filters, captions, reframing, and video understanding.
-- `model/` — model training scripts, evaluation reports, and creator model artifacts.
-- `skills/` — reusable agent skills and anime-editing workflows.
-- `android-app/` — Android application source.
+- **`editor/`** — Megha Editor source: visual timeline UI (`index.html`),
+  CLI + agent API (`agent_cli.py`, `AGENTS.md`, `project.schema.json`),
+  beat-sync, velocity ramps, masks, keyframes, chroma key, captions,
+  one-click background removal (`bg_remove.py`), pro tools (`edit_tools.py`:
+  auto-captions, beat tracking, reframe, silence cut), video understanding
+  (`see_video.py`), and the parametric transitions/filters engine
+  (`transitions_lakhs.py` — 57,933,824 transition combinations,
+  20,995,200 filter combinations, generated on demand with ffmpeg).
+- **`model/`** — the editing AI: taste model + creator model training code,
+  benchmarks and reports (v1 → v7 overnight), and the exported creator model
+  (`model/creator/creator_model.json`). The creator picks a recipe
+  (template, transition, beats-per-clip, caption style, hook, energy curve)
+  from clips+song; the taste model scores candidates so the loop keeps the
+  best. Trained on our own reels + user ratings (Raiden V2 approved,
+  Gojo v1 = 1%, Arlecchino v4 = 50%, v16 = 51%) and viral-reel breakdowns.
+  Binary `.pkl` weights are not in git — retrain with the included scripts.
+- **`skills/`** — 397 agent skills (`SKILL.md` each), including
+  `anime-edit-master` in full: 316 one-click template presets, taste rules
+  (`TASTE.md`), edit scripts and breakdowns. Template styles are recreated
+  clean-room; no CapCut/proprietary template files, assets, fonts or music.
+- **`android-app/`** — Megha Editor mobile app source (WebView APK project).
 
-## Repository status
+## Rules baked in
 
-This repository is public and initialized with project documentation. The uploaded source archive has not yet been transferred into the repository, so the source directories listed above are not present in this initial commit.
+- Pure edits: no captions by default, A1 action clips only, transitions
+  centred exactly on the measured beat, one character / one colour world.
+- No copyrighted clips or music in this repo — bring your own media.
+- No secrets: API keys live in secure storage / environment, never in code.
 
-## Media and credentials
+## Quick start
 
-Bring your own media. Do not commit copyrighted video/audio assets, API keys, tokens, credentials, or personal data. Store secrets in environment variables or secure local storage.
+```bash
+cd editor
+python3 megha_editor.py            # visual timeline UI
+python3 agent_cli.py --help        # agent CLI (JSON in/out)
+python3 creator_model.py --help    # AI creator: clips+song -> recipe -> edit
+```
 
 ## License
 

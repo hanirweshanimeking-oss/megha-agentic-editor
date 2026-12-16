@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Megha Editor</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#12071f">
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:#12071f;color:#fff;font-family:system-ui,Roboto,sans-serif;overflow-x:hidden}
+header{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;background:linear-gradient(90deg,#2a0a4a,#12071f)}
+header b{font-size:19px}header b span{color:#ffc933}
+.badge{background:#ffc933;color:#221100;border-radius:20px;padding:3px 10px;font-weight:700;font-size:13px}
+#stage{display:flex;justify-content:center;padding:8px}
+canvas#cv{width:min(92vw,340px);aspect-ratio:9/16;background:#000;border-radius:14px;box-shadow:0 8px 30px #000}
+.row{display:flex;gap:8px;padding:6px 12px;flex-wrap:wrap;align-items:center}
+button{background:#3b1470;color:#fff;border:1px solid #6d3bd1;border-radius:10px;padding:9px 13px;font-size:14px}
+button:active{background:#ffc933;color:#000}
+button.gold{background:#ffc933;color:#221100;font-weight:800;border:none}
+#tl{display:flex;gap:6px;overflow-x:auto;padding:8px 12px;min-height:64px}
+.clip{flex:0 0 54px;height:64px;border-radius:8px;overflow:hidden;position:relative;border:2px solid #44227a;background:#22103d}
+.clip.sel{border-color:#ffc933}
+.clip video,.clip .demo{width:100%;height:100%;object-fit:cover}
+.clip i{position:absolute;bottom:1px;left:3px;font-size:10px;font-style:normal;text-shadow:0 1px 2px #000}
+nav{display:flex;overflow-x:auto;background:#1c0b33;position:sticky;bottom:0}
+nav button{flex:1;border:none;background:none;border-radius:0;padding:12px 4px;font-size:12px;color:#cbb8ff}
+nav button.on{background:#ffc933;color:#000;font-weight:800}
+.panel{display:none;padding:10px 14px 90px}.panel.on{display:block}
+input,select{background:#22103d;color:#fff;border:1px solid #6d3bd1;border-radius:8px;padding:8px;width:100%;margin:4px 0}
+label{font-size:13px;color:#cbb8ff}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.tpl{background:#22103d;border:1px solid #44227a;border-radius:10px;padding:9px;font-size:13px}
+.tpl small{color:#a98fe0;display:block}
+#status{font-size:13px;color:#ffd970;padding:2px 14px;min-height:18px}
+.count{font-size:22px;font-weight:800;color:#ffc933}
+small.note{color:#a98fe0}
+</style></head><body>
+<header><b>MEGHA <span>EDITOR</span></b><span class="badge" id="taste">Taste —</span></header>
+<div id="stage"><canvas id="cv" width="540" height="960"></canvas></div>
+<div class="row">
+ <button class="gold" id="play">▶ Play</button>
+ <button id="impV">+ Clips</button>
+ <button id="impA">♪ Song</button>
+ <button id="demo">Demo clips</button>
+ <button class="gold" id="exp">⬇ Export</button>
+ <span id="time">0.0s</span>
+</div>
+<div id="status">Clips + song add karo, ya Demo dabao. Captions default OFF.</div>
+<div id="tl"></div>
+<div class="row"><button id="del">Delete clip</button><button id="left">◀ Move</button><button id="right">Move ▶</button></div>
+<section class="panel on" id="p-templates">
+ <h3>Templates <small class="note" id="tplcount"></small></h3>
+ <input id="tplq" placeholder="Search templates (jjk, montagem, love)">
+ <div class="grid" id="tpls"></div>
+</section>
+<section class="panel" id="p-trans">
+ <h3>Transitions</h3><div class="count">5,79,33,824</div>
+ <small class="note">combinations — generated on demand, taste picks good ones. Centre lands on beat.</small>
+ <label>Family</label><select id="trFam"></select>
+ <div class="grid"><div><label>Duration</label><select id="trDur"></select></div>
+ <div><label>Flash</label><select id="trFlash"><option>none</option><option>white</option><option>black</option><option>gold</option></select></div></div>
+ <div class="row"><button id="trAll">Apply to all cuts</button><button id="trRand">Random from lakhs</button><button id="trVaried">Varied mix (best)</button></div>
+ <p id="trInfo"></p>
+</section>
+<section class="panel" id="p-filters">
+ <h3>Filters</h3><div class="count">2,09,95,200</div>
+ <small class="note">combinations — one colour world per edit.</small>
+ <label>Anime style</label><select id="fAnime"><option>none</option><option>cel-pop</option><option>manga-bw</option><option>neon-night</option><option>pastel</option><option>golden</option><option>cold-villain</option><option>retro-80s</option></select>
+ <label>Saturation <span id="satV"></span></label><input type="range" id="fSat" min="0.4" max="2.2" step="0.05">
+ <label>Contrast <span id="conV"></span></label><input type="range" id="fCon" min="0.6" max="1.8" step="0.05">
+ <label>Hue</label><input type="range" id="fHue" min="-90" max="90" step="5">
+ <div class="row"><button id="fRand">Random filter</button><button id="fReset">Reset</button></div>
+</section>
+<section class="panel" id="p-beat">
+ <h3>Beat Sync</h3>
+ <p id="bpm">Song add karo — BPM measure hoga, guess nahi.</p>
+ <label>Beats per clip</label><select id="bpc"><option>1</option><option selected>1.5</option><option>2</option><option>3</option><option>4</option></select>
+ <label>Drop start (sec)</label><input type="number" id="drop" value="0" step="0.1" min="0">
+ <label>Bass boost dB</label><input type="range" id="bass" min="0" max="10" step="1" value="4">
+ <button id="detect">Measure BPM again</button>
+</section>
+<section class="panel" id="p-text">
+ <h3>Text and Watermark</h3>
+ <label><input type="checkbox" id="wm" checked style="width:auto"> Watermark</label>
+ <input id="wmText" value="@dragon.studios.india">
+ <label><input type="checkbox" id="capOn" style="width:auto"> Captions (default OFF — pure edit)</label>
+ <input id="capText" placeholder="Caption / hook text (only if ON)">
+ <small class="note">Pure edits = no captions unless Master asks / lyric mode.</small>
+</section>
+<section class="panel" id="p-ai">
+ <h3>AI Creator + Taste</h3>
+ <p id="aiInfo">Recipe: montagem-velocity, varied-mix transitions, 1-1.5 beats/clip, captions none, action hook, build-drop.</p>
+ <div class="row"><button class="gold" id="aiEdit">Auto-edit (best recipe)</button><button id="aiScore">Score my edit</button></div>
+ <p id="aiOut"></p>
+ <small class="note">Trained on Master ratings: Arlecchino v4 = 50% nice, v16 = 51%, Raiden approved, Gojo v1 = 1%. Honest: improving child model, not world-no1 yet.</small>
+ <div class="row"><span>Rate:</span><input type="number" id="rate" min="0" max="100" placeholder="%" style="width:80px"><button id="rateBtn">Save rating</button></div>
+</section>
+<nav>
+ <button data-p="templates" class="on">Templates</button><button data-p="trans">Transitions</button>
+ <button data-p="filters">Filters</button><button data-p="beat">Beat</button>
+ <button data-p="text">Text</button><button data-p="ai">AI Creator</button>
+</nav>
+<input type="file" id="fileV" accept="video/*" multiple hidden>
+<input type="file" id="fileA" accept="audio/*" hidden>
+<script>
+const $=id=>document.getElementById(id), cv=$('cv'), ctx=cv.getContext('2d');
+const XF=["fade","wipeleft","wiperight","wipeup","wipedown","slideleft","slideright","slideup","slidedown","circlecrop","rectcrop","distance","fadeblack","fadewhite","radial","smoothleft","smoothright","smoothup","smoothdown","circleopen","circleclose","vertopen","vertclose","horzopen","horzclose","dissolve","pixelize","diagtl","diagtr","diagbl","diagbr","hlslice","hrslice","vuslice","vdslice","hblur","fadegrays","wipetl","wipetr","wipebl","wipebr","squeezeh","squeezev","zoomin","fadefast","fadeslow","hlwind","hrwind","vuwind","vdwind","coverleft","coverright","coverup","coverdown","revealleft","revealright","revealup","revealdown"];
+const CURATED=["zoomin","slideleft","slideright","fadewhite","pixelize","circleopen","squeezeh","radial","slideup","hblur"];
+let clips=[], sel=0, song=null, audioEl=null, bpm=129.2, playing=false, t0=0, raf=0, presets=[];
+let S={trans:'varied',trDur:0.16,flash:'white',sat:1.45,con:1.18,hue:0,anime:'cel-pop',bpc:1.5,drop:0,bass:4,wm:true,wmText:'@dragon.studios.india',capOn:false,capText:''};
+const segDur=()=>S.bpc*60/bpm, totalDur=()=>Math.max(0.1,clips.length*segDur());
+function status(m){$('status').textContent=m}
+function tasteScore(){let s=clips.length?28:0; if(clips.length>=6)s+=8; if(S.trans==='varied')s+=9; if(!S.capOn)s+=6; if(song)s+=8; if(S.sat>1.2&&S.sat<1.8)s+=5; if(S.bpc<=1.5)s+=5; if(S.wm)s+=2; return Math.min(75,s)}
+function refreshTaste(){$('taste').textContent='Taste ~'+tasteScore()+'%'}
+function renderTL(){$('tl').innerHTML=clips.map((c,i)=>'<div class="clip '+(i===sel?'sel':'')+'" data-i="'+i+'">'+(c.demo?'<div class="demo" style="background:linear-gradient(160deg,'+c.c1+','+c.c2+')"></div>':'<video src="'+c.url+'" muted playsinline preload="metadata"></video>')+'<i>'+(i+1)+'</i></div>').join('');
+ document.querySelectorAll('.clip').forEach(e=>e.onclick=()=>{sel=+e.dataset.i;renderTL();drawAt(sel*segDur()+0.01)});refreshTaste()}
+$('impV').onclick=()=>$('fileV').click(); $('impA').onclick=()=>$('fileA').click();
+$('fileV').onchange=e=>{[...e.target.files].forEach(f=>{const url=URL.createObjectURL(f),v=document.createElement('video');
+ v.src=url;v.muted=true;v.playsInline=true;v.loop=true;clips.push({url:url,v:v,name:f.name})});
+ status(clips.length+' clips added');renderTL();drawAt(0.01)};
+$('fileA').onchange=async e=>{const f=e.target.files[0];if(!f)return;song=f;
+ audioEl=new Audio(URL.createObjectURL(f));status('Song: '+f.name+' — BPM measuring');await detectBPM(f);drawAt(0.01)};
+$('demo').onclick=()=>{const cols=[['#1b2a6b','#7b2ff7'],['#0f2027','#2c5364'],['#3a1c71','#d76d77'],['#141e30','#f7971e'],['#200122','#6f0000'],['#0f0c29','#302b63'],['#1a2a6c','#b21f1f'],['#232526','#fdc830']];
+ clips=cols.map((c,i)=>({demo:true,c1:c[0],c2:c[1],name:'demo'+i}));status('Demo clips ready — Play dabao');renderTL();drawAt(0.01)};
+$('del').onclick=()=>{clips.splice(sel,1);sel=0;renderTL()};
+$('left').onclick=()=>{if(sel>0){const t=clips[sel-1];clips[sel-1]=clips[sel];clips[sel]=t;sel--;renderTL()}};
+$('right').onclick=()=>{if(sel<clips.length-1){const t=clips[sel+1];clips[sel+1]=clips[sel];clips[sel]=t;sel++;renderTL()}};
+async function detectBPM(file){try{const buf=await file.arrayBuffer();
+ const ac=new (window.AudioContext||window.webkitAudioContext)();
+ const ab=await ac.decodeAudioData(buf), ch=ab.getChannelData(0), sr=ab.sampleRate;
+ const hop=512, env=[];let prev=0;
+ for(let i=0;i<ch.length-hop;i+=hop){let e=0;for(let j=0;j<hop;j+=8)e+=ch[i+j]*ch[i+j];
+  env.push(Math.max(0,e-prev));prev=e}
+ let best=0,bl=1;const fps=sr/hop;
+ for(let lag=Math.floor(fps*60/180);lag<fps*60/70;lag++){let s=0;for(let i=0;i+lag<env.length;i+=2)s+=env[i]*env[i+lag];
+  if(s>best){best=s;bl=lag}}
+ bpm=Math.round(60*fps/bl*10)/10; if(bpm<90)bpm*=2;
+ $('bpm').textContent='Measured BPM: '+bpm+' beat '+(60/bpm).toFixed(3)+'s cut every '+segDur().toFixed(2)+'s, transition centre on beat.';
+ status('BPM '+bpm+' measured');refreshTaste()}catch(e){$('bpm').textContent='BPM detect fail — default '+bpm}}
+$('detect').onclick=()=>song&&detectBPM(song);
+$('bpc').onchange=e=>{S.bpc=+e.target.value;drawAt(0.01);refreshTaste()};
+$('drop').onchange=e=>S.drop=+e.target.value||0; $('bass').oninput=e=>S.bass=+e.target.value;
+function filterCSS(){let f='saturate('+S.sat+') contrast('+S.con+') hue-rotate('+S.hue+'deg)';
+ if(S.anime==='manga-bw')f+=' grayscale(1)'; if(S.anime==='golden')f+=' sepia(.45)';
+ if(S.anime==='pastel')f+=' brightness(1.12) saturate(.75)'; if(S.anime==='neon-night')f+=' hue-rotate(18deg) saturate(1.3)';
+ if(S.anime==='cold-villain')f+=' hue-rotate(-18deg) brightness(.92)'; if(S.anime==='retro-80s')f+=' sepia(.3) hue-rotate(-12deg)';
+ return f}
+function drawClip(c,local,alpha,dx,dy,scale,clipCircle){
+ ctx.save();ctx.globalAlpha=alpha;ctx.filter=filterCSS();
+ if(clipCircle>0){ctx.beginPath();ctx.arc(270,480,clipCircle*620,0,7);ctx.clip()}
+ const w=540*scale,h=960*scale,x=(540-w)/2+dx,y=(960-h)/2+dy;
+ if(c.demo){const g=ctx.createLinearGradient(x,y,x,y+h);g.addColorStop(0,c.c1);g.addColorStop(1,c.c2);
+  ctx.fillStyle=g;ctx.fillRect(x,y,w,h);ctx.filter='none';
+  ctx.fillStyle='rgba(255,201,51,.9)';ctx.beginPath();
+  ctx.arc(x+w/2+Math.sin(local*3)*60,y+h*0.42+Math.cos(local*2.2)*40,70+Math.sin(local*6)*14,0,7);ctx.fill();
+  ctx.fillStyle='#fff';ctx.font='900 64px system-ui';ctx.textAlign='center';ctx.fillText('MEGHA',x+w/2,y+h*0.72)}
+ else if(c.v&&c.v.readyState>=2){const vw=c.v.videoWidth,vh=c.v.videoHeight,s=Math.max(w/vw,h/vh);
+  ctx.drawImage(c.v,x+(w-vw*s)/2,y+(h-vh*s)/2,vw*s,vh*s)}
+ else{ctx.fillStyle='#22103d';ctx.fillRect(x,y,w,h)}
+ ctx.restore()}
+function transFor(i){return S.trans==='varied'?CURATED[i%CURATED.length]:S.trans}
+function drawAt(t){ctx.filter='none';ctx.globalAlpha=1;ctx.fillStyle='#000';ctx.fillRect(0,0,540,960);
+ if(!clips.length){ctx.fillStyle='#ffc933';ctx.font='900 54px system-ui';ctx.textAlign='center';
+  ctx.fillText('MEGHA EDITOR',270,450);ctx.fillStyle='#cbb8ff';ctx.font='28px system-ui';
+  ctx.fillText('Clips add karo, Auto-edit',270,510);return}
+ const sd=segDur(), idx=Math.min(clips.length-1,Math.floor(t/sd)), local=t-idx*sd;
+ const punch=1+0.10*Math.exp(-local*7)+0.04*(local/sd);
+ const c=clips[idx];
+ if(c.v&&!c.demo&&c.v.duration){const want=(local*1.15)%c.v.duration;if(Math.abs(c.v.currentTime-want)>0.35)c.v.currentTime=want}
+ const tr=S.trDur, remain=sd-local;
+ if(idx<clips.length-1&&remain<tr){const p=1-remain/tr, nxt=clips[idx+1], type=transFor(idx);
+  drawClip(c,local,1,0,0,punch,0);
+  if(type.includes('slideleft')||type.includes('wipeleft')||type.includes('coverleft'))drawClip(nxt,0,1,(1-p)*540,0,1.05,0);
+  else if(type.includes('slideright')||type.includes('wiperight'))drawClip(nxt,0,1,-(1-p)*540,0,1.05,0);
+  else if(type.includes('slideup')||type.includes('wipeup'))drawClip(nxt,0,1,0,(1-p)*960,1.05,0);
+  else if(type.includes('circle'))drawClip(nxt,0,1,0,0,1.05,p);
+  else if(type.includes('squeeze'))drawClip(nxt,0,1,0,0,0.4+0.65*p,0);
+  else if(type==='pixelize'){ctx.imageSmoothingEnabled=false;drawClip(nxt,0,p,0,0,1.12,0);ctx.imageSmoothingEnabled=true}
+  else drawClip(nxt,0,p,0,0,1.18-0.13*p,0);
+  if(S.flash!=='none'&&p>0.35&&p<0.75){ctx.fillStyle=S.flash==='gold'?'rgba(255,201,51,.55)':S.flash==='black'?'rgba(0,0,0,.6)':'rgba(255,255,255,.55)';
+   ctx.fillRect(0,0,540,960)}
+ }else drawClip(c,local,1,0,0,punch,0);
+ const vg=ctx.createRadialGradient(270,480,240,270,480,640);vg.addColorStop(0,'rgba(0,0,0,0)');vg.addColorStop(1,'rgba(0,0,0,.42)');
+ ctx.fillStyle=vg;ctx.fillRect(0,0,540,960);
+ if(S.capOn&&S.capText){ctx.font='900 52px system-ui';ctx.textAlign='center';ctx.lineWidth=8;ctx.strokeStyle='#000';
+  ctx.strokeText(S.capText.toUpperCase(),270,800);ctx.fillStyle='#fff';ctx.fillText(S.capText.toUpperCase(),270,800)}
+ if(S.wm){ctx.font='700 25px system-ui';ctx.textAlign='center';ctx.shadowColor='#000';ctx.shadowBlur=6;
+  ctx.fillStyle='rgba(255,255,255,.92)';ctx.fillText(S.wmText,270,925);ctx.shadowBlur=0}
+ $('time').textContent=t.toFixed(1)+' / '+totalDur().toFixed(1)+'s'}
+function loop(now){if(!playing)return;const t=(now-t0)/1000;
+ if(t>=totalDur()){stopPlay();drawAt(totalDur()-0.02);return}drawAt(t);raf=requestAnimationFrame(loop)}
+function stopPlay(){playing=false;$('play').textContent='▶ Play';cancelAnimationFrame(raf);
+ if(audioEl)audioEl.pause();clips.forEach(c=>c.v&&c.v.pause())}
+$('play').onclick=()=>{if(playing)return stopPlay();if(!clips.length)return status('Pehle clips add karo');
+ playing=true;$('play').textContent='⏸ Pause';t0=performance.now();
+ clips.forEach(c=>{if(c.v){c.v.muted=true;c.v.play().catch(()=>{})}});
+ if(audioEl){audioEl.currentTime=S.drop;audioEl.play().catch(()=>{})}raf=requestAnimationFrame(loop)};
+$('exp').onclick=async()=>{if(!clips.length)return status('Clips nahi hain');
+ status('Exporting real-time render');
+ const stream=cv.captureStream(30);let ac=null;
+ if(audioEl){try{ac=new AudioContext();const src=ac.createMediaElementSource(audioEl);
+  const gain=ac.createGain();const bassF=ac.createBiquadFilter();bassF.type='lowshelf';bassF.frequency.value=120;bassF.gain.value=S.bass;
+  const dest=ac.createMediaStreamDestination();src.connect(bassF);bassF.connect(gain);gain.connect(dest);gain.connect(ac.destination);
+  dest.stream.getAudioTracks().forEach(tr=>stream.addTrack(tr))}catch(e){}}
+ const mime=['video/mp4;codecs=avc1','video/mp4','video/webm;codecs=vp9','video/webm'].find(m=>window.MediaRecorder&&MediaRecorder.isTypeSupported(m));
+ if(!mime)return status('Export not supported in this WebView');
+ const rec=new MediaRecorder(stream,{mimeType:mime,videoBitsPerSecond:8000000}),chunks=[];
+ rec.ondataavailable=e=>chunks.push(e.data);
+ rec.onstop=()=>{const blob=new Blob(chunks,{type:mime}),ext=mime.includes('mp4')?'mp4':'webm';
+  const name='megha-edit-'+Date.now()+'.'+ext;
+  if(window.MeghaAndroid&&MeghaAndroid.saveBase64){const r=new FileReader();
+   r.onload=()=>{MeghaAndroid.saveBase64(name,r.result.split(',')[1],mime);status('Saved to Downloads: '+name)};
+   r.readAsDataURL(blob)}
+  else{const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;a.click();status('Exported '+name)}};
+ rec.start(250);playing=true;t0=performance.now();
+ clips.forEach(c=>c.v&&c.v.play().catch(()=>{}));
+ if(audioEl){audioEl.currentTime=S.drop;audioEl.play().catch(()=>{})}
+ const tick=now=>{const t=(now-t0)/1000;if(t>=totalDur()){rec.stop();stopPlay();return}
+  drawAt(t);status('Exporting '+Math.round(t/totalDur()*100)+'%');requestAnimationFrame(tick)};
+ requestAnimationFrame(tick)};
+fetch('presets.json').then(r=>r.json()).then(p=>{presets=p;$('tplcount').textContent='('+p.length+' recreated, no CapCut files)';showTpl('')})
+ .catch(()=>status('presets.json load fail'));
+function showTpl(q){const list=presets.filter(p=>p.n.includes(q.toLowerCase())).slice(0,60);
+ $('tpls').innerHTML=list.map(p=>'<div class="tpl" data-n="'+p.n+'">'+p.n+'<small>'+p.m+' · '+p.b+' beats/clip</small></div>').join('');
+ document.querySelectorAll('.tpl').forEach(e=>e.onclick=()=>applyPreset(presets.find(p=>p.n===e.dataset.n)))}
+$('tplq').oninput=e=>showTpl(e.target.value);
+function applyPreset(p){if(!p)return;S.bpc=Math.min(4,p.b||1.5);$('bpc').value=String(S.bpc);
+ S.sat=p.sat||1.3;S.con=p.con||1.15;S.bass=p.bass||4;S.trDur=p.ts||0.16;
+ S.trans=(p.t&&p.t.length>1)?'varied':(p.t?p.t[0]:'varied');
+ syncFilterUI();status('Template applied: '+p.n+' (captions OFF)');drawAt(0.01);refreshTaste()}
+$('trFam').innerHTML='<option value="varied">varied-mix (curated, best)</option>'+XF.map(x=>'<option>'+x+'</option>').join('');
+$('trDur').innerHTML=[0.08,0.12,0.18,0.25,0.35,0.45,0.6,0.8].map(d=>'<option '+(d===0.18?'selected':'')+'>'+d+'</option>').join('');
+$('trAll').onclick=()=>{S.trans=$('trFam').value;S.trDur=+$('trDur').value;S.flash=$('trFlash').value;
+ $('trInfo').textContent='Transition: '+S.trans+' '+S.trDur+'s flash '+S.flash;drawAt(Math.max(0,segDur()-S.trDur/2));refreshTaste()};
+$('trVaried').onclick=()=>{S.trans='varied';$('trFam').value='varied';status('Varied curated transitions ON');refreshTaste()};
+$('trRand').onclick=()=>{S.trans=XF[Math.floor(Math.random()*XF.length)];
+ S.trDur=[0.08,0.12,0.18,0.25][Math.floor(Math.random()*4)];
+ S.flash=['none','white','gold'][Math.floor(Math.random()*3)];
+ $('trInfo').textContent='Random combo: '+S.trans+' '+S.trDur+'s flash '+S.flash+' — 1 of 5.79 crore';
+ drawAt(Math.max(0,segDur()-S.trDur/2));refreshTaste()};
+function syncFilterUI(){$('fSat').value=S.sat;$('fCon').value=S.con;$('fHue').value=S.hue;
+ $('satV').textContent=S.sat.toFixed(2);$('conV').textContent=S.con.toFixed(2);$('fAnime').value=S.anime}
+$('fSat').oninput=e=>{S.sat=+e.target.value;syncFilterUI();drawAt(0.01)};
+$('fCon').oninput=e=>{S.con=+e.target.value;syncFilterUI();drawAt(0.01)};
+$('fHue').oninput=e=>{S.hue=+e.target.value;drawAt(0.01)};
+$('fAnime').onchange=e=>{S.anime=e.target.value;drawAt(0.01);refreshTaste()};
+$('fRand').onclick=()=>{S.sat=1.1+Math.random()*0.7;S.con=1.05+Math.random()*0.3;S.hue=Math.round((Math.random()*60-30)/5)*5;
+ S.anime=['cel-pop','neon-night','golden','cold-villain','pastel'][Math.floor(Math.random()*5)];
+ syncFilterUI();drawAt(0.01);status('Random filter — 1 of 2.09 crore combos')};
+$('fReset').onclick=()=>{S.sat=1.45;S.con=1.18;S.hue=0;S.anime='cel-pop';syncFilterUI();drawAt(0.01)};
+$('wm').onchange=e=>{S.wm=e.target.checked;drawAt(0.01)};
+$('wmText').oninput=e=>{S.wmText=e.target.value;drawAt(0.01)};
+$('capOn').onchange=e=>{S.capOn=e.target.checked;drawAt(0.01);refreshTaste()};
+$('capText').oninput=e=>{S.capText=e.target.value;drawAt(0.01)};
+$('aiEdit').onclick=()=>{S.trans='varied';S.trDur=0.16;S.flash='white';S.capOn=false;$('capOn').checked=false;
+ S.bpc=bpm>140?1:1.5;$('bpc').value=String(S.bpc);S.sat=1.45;S.con=1.18;S.anime='cel-pop';S.wm=true;$('wm').checked=true;
+ syncFilterUI();drawAt(0.01);refreshTaste();
+ $('aiOut').textContent='Auto-edit done: varied transitions centre-on-beat, '+S.bpc+' beats/clip @'+bpm+' BPM, no captions, watermark ON. Taste ~'+tasteScore()+'%'};
+$('aiScore').onclick=()=>{$('aiOut').textContent='Taste ~'+tasteScore()+'% (model overestimates ~10, Master rating is truth)'};
+$('rateBtn').onclick=()=>{const v=$('rate').value;if(v==='')return;
+ try{localStorage.setItem('megha-rating-'+Date.now(),v)}catch(e){}
+ $('aiOut').textContent='Rating '+v+'% saved — next training label. Thank you Master.'};
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{
+ document.querySelectorAll('nav button').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+ document.querySelectorAll('.panel').forEach(p=>p.classList.remove('on'));
+ $('p-'+b.dataset.p).classList.add('on')});
+if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js').catch(()=>{});
+syncFilterUI();drawAt(0);refreshTaste();
+</script></body></html>

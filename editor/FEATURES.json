@@ -1,0 +1,6 @@
+{"source":"megha-editor-research/REPORT.md 2026-12-16","clean_room":true,
+"p0_done":["json-project","web-timeline","thumbnails","waveform","beat-markers","beat-detect-bpm-phase","snap-transition-centre-to-beat","31-xfade-transitions","303-presets-apply","ass-captions-5-styles","hook-overlay","loudnorm-14lufs","faststart-export"],
+"p0_next":["preset-beats-pattern-wire","preset-text-ending-wire","velocity-curve-json","velocity-presets-flashin-hero-bullet-montage-flashout","transition-offset-ms-readout","rea-video-verify-on-export","hit-list-syncopation","beat-marker-density"],
+"p1":["drag-trim-split-ripple-undo","snap-toggle-guides","overlay-track","safe-area-overlay","transform-keyframes-easing","lut3d-import","curves-hsl-grain-rgbsplit-chromakey-mask-motionblur-minterpolate","audio-ducking-sidechain","sfx-lane","volume-keyframes","transcript-caption-edit","transition-previews","whip-zoomblur-glitch-transitions"],
+"p2":["export-presets-4k-h265","cover-picker","bg-removal-local","vidstab","mcp-headless-api","fcpxml-edl-export"],
+"reference_clones":{"openreel-video":"MIT","opencut-app":"MIT partial","indiecut":"MIT postinstall-not-run","react-video-editor":"OpenVideo-two-tier pattern-only","timeline-studio":"MIT clone-failed-retry","cutvoke":"MIT clone-incomplete-retry","kdenlive-shotcut-olive":"GPL study-only"}}

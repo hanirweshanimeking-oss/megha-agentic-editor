@@ -1,0 +1,7 @@
+# Muse Lyric + Documentary Workflow (learned 2026-12-16, priyaanshai.vercel.app/muse)
+Rule: plan first, approve, then make. Never random clips.
+## Lyric video
+New chat per song. MP3 + full lyrics together. Plan artifact: mood + line meanings, character sheet prompt per person (face/hair/clothes/colours, same every scene), art style block + never-appear list, scene map (time, lyric, visual, camera). 9:16 1080x1920. Approve -> character sheets front/side/close-up -> lock -> scenes 4 at a time -> approve pictures -> slow clips no text -> final edit cut to lyric line, MP3 only audio, handwritten lyrics blur fade sync never over face, check whole, zip final+no-lyrics+scenes+clips.
+## Documentary
+True story, facts 2 sources, mark alleged/retelling. Script 60-90s: 0-3s surprising hook, belief, reality dates, mid surprise, comment question end, 3 opening lines. Plan: style lock block end of every prompt, shot list words/time/visual/camera, image+video prompt per shot 9:16, proof cards source/date on word, real people back/silhouette, no text in images. Voice first (decides shot length). Shots 4 at a time pictures first, check look/fingers/face, slow clips V01... Final edit clip on line, change on first word, mute clips, titles main words, proof cards, music under voice, check, zip.
+- Full-site update 2026-12-16: see vibe-editing-course/SITE-LEARNINGS.md (lyric meaning-motion, hierarchy blocks, behind-subject lyrics, docu proof cards, Ramayan source cards, design rules).

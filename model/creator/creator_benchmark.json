@@ -1,0 +1,14 @@
+{
+ "n_train": 4800,
+ "n_test": 1200,
+ "accuracy": {
+  "template": 0.9383333333333334,
+  "transition": 0.965,
+  "beats_per_clip": 0.9425,
+  "caption": 0.9508333333333333,
+  "hook": 0.965,
+  "energy": 0.9608333333333333
+ },
+ "mean_accuracy": 0.95375,
+ "note": "held-out vs expert-rule labels distilled from breakdowns/verdicts"
+}

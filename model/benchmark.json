@@ -1,0 +1,153 @@
+{
+ "dataset_windows": 510,
+ "videos": 10,
+ "features": [
+  "motion_mean",
+  "motion_max",
+  "motion_std",
+  "hook_motion",
+  "cut_rate",
+  "cut_strength",
+  "static_ratio",
+  "black_ratio",
+  "white_ratio",
+  "saturation",
+  "brightness",
+  "sharpness",
+  "caption_edge",
+  "colour_var",
+  "audio_rms",
+  "bass_ratio",
+  "energy_rise"
+ ],
+ "heldout": {
+  "mae": 1.009,
+  "r2": 0.477,
+  "good_bad_acc": 0.831,
+  "n_test": 118
+ },
+ "baseline_see_video": {
+  "raiden_v2": 8.9,
+  "gojo_v1": 9.2,
+  "ranking_correct": false
+ },
+ "model_demo": {
+  "master-system-video/v2/raiden-v2-small.mp4": {
+   "model_score": 7.31,
+   "window_scores": [
+    7.68,
+    7.22,
+    7.61,
+    7.2,
+    6.93,
+    6.84,
+    7.76,
+    7.36,
+    7.58,
+    7.2,
+    7.15,
+    7.15
+   ]
+  },
+  "master-system-video/gojo-master-small.mp4": {
+   "model_score": 1.24,
+   "window_scores": [
+    1.68,
+    1.17,
+    1.05,
+    1.31,
+    0.94,
+    0.93,
+    1.06,
+    1.15,
+    1.59,
+    1.49
+   ]
+  },
+  "trend-edit-now/raiden-close-eyes-trend-small.mp4": {
+   "model_score": 6.46,
+   "window_scores": [
+    6.05,
+    6.62,
+    6.16,
+    6.22,
+    6.12,
+    6.31,
+    6.27,
+    7.24,
+    7.14,
+    6.3,
+    6.31,
+    6.76
+   ]
+  },
+  "megha-editor-app-test/bench-20s-small.mp4": {
+   "model_score": 2.8,
+   "window_scores": [
+    3.02,
+    2.84,
+    2.63,
+    2.62,
+    3.0,
+    2.93,
+    2.6,
+    2.54,
+    2.68,
+    2.77,
+    3.05,
+    2.55,
+    2.56,
+    2.56,
+    3.35,
+    3.05,
+    2.91,
+    3.09,
+    2.43
+   ]
+  }
+ },
+ "best_raw_raiden_seconds": [
+  [
+   19.0,
+   3.88,
+   33.8
+  ],
+  [
+   37.0,
+   3.85,
+   14.8
+  ],
+  [
+   5.0,
+   3.83,
+   21.7
+  ],
+  [
+   9.0,
+   3.83,
+   17.7
+  ],
+  [
+   58.0,
+   3.83,
+   22.3
+  ],
+  [
+   59.0,
+   3.83,
+   17.9
+  ],
+  [
+   10.0,
+   3.8,
+   14.3
+  ],
+  [
+   49.0,
+   3.8,
+   48.0
+  ]
+ ],
+ "templates_presets_count": 316,
+ "note": "Labels: user verdicts + degradations of good edits. Small data; eye-check still wins."
+}

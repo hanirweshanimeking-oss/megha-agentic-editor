@@ -1,0 +1,288 @@
+{
+ "context": {
+  "clip_motion": 18.93,
+  "clip_sat": 0.469,
+  "clip_bright": 93.766,
+  "clip_sharp": 7.28,
+  "portrait": 1.0,
+  "bpm": 129.199,
+  "bass": 0.238,
+  "rms": 0.479,
+  "drop": 0.444,
+  "dark_ratio": 0.037
+ },
+ "bpm": 129.2,
+ "drop_s": 58,
+ "song_start_s": 50.0,
+ "recipe": {
+  "template": "montagem-velocity",
+  "transition": "flash-shake",
+  "beats_per_clip": "1",
+  "caption": "big-pop",
+  "hook": "name-pop",
+  "energy": "build-drop"
+ },
+ "confidence": {
+  "template": 0.812,
+  "transition": 0.775,
+  "beats_per_clip": 0.7,
+  "caption": 0.875,
+  "hook": 0.8,
+  "energy": 0.9
+ },
+ "train_accuracy": {
+  "template": 0.9383333333333334,
+  "transition": 0.9508333333333333,
+  "beats_per_clip": 0.9425,
+  "caption": 0.945,
+  "hook": 0.9475,
+  "energy": 0.9608333333333333
+ },
+ "candidates": [
+  {
+   "variant": 0,
+   "file": "./your_files/ai-model-training/creator/demo/candidate-0.mp4",
+   "taste_score": 4.66,
+   "beats_per_clip": 1,
+   "transition": "flash-shake",
+   "segments": 26,
+   "duration_s": 12.06,
+   "picks": [
+    [
+     "arlecchino-raw-01.mp4",
+     9.0
+    ],
+    [
+     "arlecchino-raw-01.mp4",
+     33.0
+    ],
+    [
+     "arlecchino-raw-01.mp4",
+     28.0
+    ],
+    [
+     "arlecchino-raw-01.mp4",
+     5.0
+    ],
+    [
+     "arlecchino-raw-01.mp4",
+     20.0
+    ],
+    [
+     "arlecchino-raw-01.mp4",
+     24.0
+    ],
+    [
+     "arlecchino-raw-01.mp4",
+     37.0
+    ],
+    [
+     "arlecchino-raw-01.mp4",
+     13.0
+    ],
+    [
+     "arlecchino-raw-01.mp4",
+     0.0
+    ],
+    [
+     "arlecchino-raw-01.mp4",
+     10.0
+    ],
+    [
+     "arlecchino-raw-01.mp4",
+     34.0
+    ],
+    [
+     "arlecchino-raw-01.mp4",
+     29.0
+    ],
+    [
+     "arlecchino-raw-01.mp4",
+     6.0
+    ],
+    [
+     "arlecchino-raw-01.mp4",
+     21.0
+    ],
+    [
+     "arlecchino-raw-01.mp4",
+     25.0
+    ],
+    [
+     "arlecchino-raw-01.mp4",
+     38.0
+    ],
+    [
+     "arlecchino-raw-01.mp4",
+     14.0
+    ],
+    [
+     "arlecchino-raw-01.mp4",
+     1.0
+    ],
+    [
+     "arlecchino-raw-01.mp4",
+     11.0
+    ],
+    [
+     "arlecchino-raw-01.mp4",
+     35.0
+    ],
+    [
+     "arlecchino-raw-01.mp4",
+     30.0
+    ],
+    [
+     "arlecchino-raw-01.mp4",
+     7.0
+    ],
+    [
+     "arlecchino-raw-01.mp4",
+     22.0
+    ],
+    [
+     "arlecchino-raw-01.mp4",
+     26.0
+    ],
+    [
+     "arlecchino-raw-01.mp4",
+     39.0
+    ],
+    [
+     "arlecchino-raw-01.mp4",
+     15.0
+    ]
+   ]
+  },
+  {
+   "variant": 1,
+   "file": "./your_files/ai-model-training/creator/demo/candidate-1.mp4",
+   "taste_score": 5.28,
+   "beats_per_clip": 2,
+   "transition": "flash-shake",
+   "segments": 13,
+   "duration_s": 12.08,
+   "picks": [
+    [
+     "arlecchino-raw-01.mp4",
+     9.0
+    ],
+    [
+     "arlecchino-raw-01.mp4",
+     33.0
+    ],
+    [
+     "arlecchino-raw-01.mp4",
+     28.0
+    ],
+    [
+     "arlecchino-raw-01.mp4",
+     5.0
+    ],
+    [
+     "arlecchino-raw-01.mp4",
+     20.0
+    ],
+    [
+     "arlecchino-raw-01.mp4",
+     24.0
+    ],
+    [
+     "arlecchino-raw-01.mp4",
+     37.0
+    ],
+    [
+     "arlecchino-raw-01.mp4",
+     13.0
+    ],
+    [
+     "arlecchino-raw-01.mp4",
+     0.0
+    ],
+    [
+     "arlecchino-raw-01.mp4",
+     10.0
+    ],
+    [
+     "arlecchino-raw-01.mp4",
+     34.0
+    ],
+    [
+     "arlecchino-raw-01.mp4",
+     29.0
+    ],
+    [
+     "arlecchino-raw-01.mp4",
+     6.0
+    ]
+   ]
+  },
+  {
+   "variant": 2,
+   "file": "./your_files/ai-model-training/creator/demo/candidate-2.mp4",
+   "taste_score": 5.75,
+   "beats_per_clip": 2,
+   "transition": "zoomin",
+   "segments": 13,
+   "duration_s": 12.08,
+   "picks": [
+    [
+     "arlecchino-raw-01.mp4",
+     9.0
+    ],
+    [
+     "arlecchino-raw-01.mp4",
+     33.0
+    ],
+    [
+     "arlecchino-raw-01.mp4",
+     28.0
+    ],
+    [
+     "arlecchino-raw-01.mp4",
+     5.0
+    ],
+    [
+     "arlecchino-raw-01.mp4",
+     20.0
+    ],
+    [
+     "arlecchino-raw-01.mp4",
+     24.0
+    ],
+    [
+     "arlecchino-raw-01.mp4",
+     37.0
+    ],
+    [
+     "arlecchino-raw-01.mp4",
+     13.0
+    ],
+    [
+     "arlecchino-raw-01.mp4",
+     0.0
+    ],
+    [
+     "arlecchino-raw-01.mp4",
+     10.0
+    ],
+    [
+     "arlecchino-raw-01.mp4",
+     34.0
+    ],
+    [
+     "arlecchino-raw-01.mp4",
+     29.0
+    ],
+    [
+     "arlecchino-raw-01.mp4",
+     6.0
+    ]
+   ]
+  }
+ ],
+ "winner_variant": 2,
+ "winner_taste": 5.75,
+ "small": "./your_files/ai-model-training/creator/demo/creator-edit-small.mp4",
+ "sheet": "./your_files/ai-model-training/creator/demo/creator-edit-sheet.jpg"
+}

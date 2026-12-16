@@ -1,0 +1,167 @@
+{
+ "skills_scanned": 397,
+ "editing_relevant_skills": 192,
+ "editing_skill_names_sample": [
+  "ai-3d-generation",
+  "ai-avatar-video",
+  "ai-content-pipeline",
+  "ai-marketing-videos",
+  "ai-music-generation",
+  "ai-social-media-content",
+  "ai-video-editor",
+  "ai-video-gen",
+  "ai-video-generation",
+  "ai-visual-effects",
+  "analytics",
+  "anime-edit-master",
+  "anime_reel_manga_production",
+  "ascii-video",
+  "audio-design",
+  "background-removal",
+  "baoyu-comic",
+  "baoyu-cover-image",
+  "baoyu-youtube-transcript",
+  "beat-synced-edit",
+  "blender",
+  "blender-story-shorts",
+  "branded-graphics",
+  "byted-las-video-inpaint",
+  "canvas-design",
+  "captions",
+  "cartoon-3d-short",
+  "character-design",
+  "character-design-sheet",
+  "character-sheet",
+  "cinematography",
+  "claude-animated-shorts",
+  "claude-remotion-skill",
+  "claude-shorts",
+  "claude-shorts-skills",
+  "claude-video-edit",
+  "clipify",
+  "code-to-music",
+  "content-engine",
+  "content-repurposing"
+ ],
+ "keyword_counts": {
+  "beat": 1368,
+  "reel": 983,
+  "lyric": 718,
+  "caption": 689,
+  "transition": 668,
+  "hook": 666,
+  "clip": 640,
+  "anime": 533,
+  "colour": 438,
+  "loop": 282,
+  "zoom": 282,
+  "flash": 257,
+  "shake": 211,
+  "phonk": 140,
+  "montagem": 117,
+  "taste": 116,
+  "drop": 73,
+  "color": 72,
+  "energy": 51,
+  "velocity": 47
+ },
+ "presets": 316,
+ "preset_modes": {
+  "pure-edit": 186,
+  "lyrics": 66,
+  "voice": 64
+ },
+ "preset_beats_per_clip": {
+  "2": 171,
+  "4": 88,
+  "1": 33,
+  "6": 8,
+  "8": 7,
+  "3": 6,
+  "5": 3
+ },
+ "preset_transitions_top": {
+  "zoomin": 185,
+  "fade": 160,
+  "hblur": 84,
+  "smoothleft": 79,
+  "smoothup": 56,
+  "smoothright": 52,
+  "slideleft": 52,
+  "fadeblack": 43,
+  "circleopen": 40,
+  "smoothdown": 35,
+  "circleclose": 34,
+  "slideright": 34
+ },
+ "preset_saturation_mean": 1.185,
+ "preset_saturation_median": 1.2,
+ "taste_md_chars": 148606,
+ "taste_rules_headings": [
+  "## Sources studied (GitHub, text only \u2014 no code copied/run)",
+  "## The core diagnosis of our failures",
+  "## Taste rules (apply in order)",
+  "### 1. Picking the moment is the edit",
+  "### 2. Energy is a curve, not a level",
+  "### 3. Consistency reads as style",
+  "### 4. Effects must be motivated",
+  "### 5. Nothing stands still >1s",
+  "### 6. Text: less, smaller, exactly in time",
+  "### 7. Colour is emotion",
+  "### 8. Sound follows picture, felt not noticed",
+  "### 9. Taste checkpoint before rendering (CutCraft/claude-video-edit)",
+  "## Taste gate (run before sending any reel)",
+  "## User taste log (approved / rejected \u2014 do not repeat rejected)",
+  "## Reel Dg-e3Wdi_9j \u2014 5 motion repos integrated (2026-12-16)",
+  "## CapCut templates integrated (2026-12-16, share.google/TMiuLTzIH0F5pQASw)",
+  "## Taste Batch 2 \u2014 AMV craft (2026-12-16 continuous integration)",
+  "### B2.1 Score first, peak first \u2014 then fill",
+  "### B2.2 Four syncs, in hierarchy \u2014 internal beats external",
+  "### B2.3 Flow: the eye must never be thrown backwards"
+ ],
+ "breakdown_files": [
+  "reel-breakdowns/ALL-REELS-BREAKDOWN.md",
+  "like-this-reel/rea-breakdown-nice-edit-real/breakdown.json",
+  "like-this-reel/rea-reel-1-report/breakdown.json"
+ ],
+ "user_ratings": [
+  {
+   "edit": "bench/pro demo era",
+   "rating_pct": 20
+  },
+  {
+   "edit": "Gojo master v1",
+   "rating_pct": 1,
+   "fail": "music/clips/captions/energy, static, light phonk"
+  },
+  {
+   "edit": "Raiden V2",
+   "rating_pct": null,
+   "verdict": "approved/uploaded, eye 7.5/10"
+  },
+  {
+   "edit": "Arlecchino v2 captions",
+   "rating_pct": null,
+   "verdict": "clips A1 nice, captions rejected"
+  },
+  {
+   "edit": "Arlecchino v4 varied transitions no captions",
+   "rating_pct": 50,
+   "verdict": "nice"
+  }
+ ],
+ "reddit_insights": [
+  "Reddit feedback threads (9 summarised, clipeasy.app/blog/how-to-edit-videos-on-a-phone): in all 9 someone called transitions/effects distracting; clips too short to register also complained; footage quality (light/colour/framing) in 7/9. Lesson: restraint, hold key shots, fix grade/framing first.",
+  "AMV guides found via same searches: sync internal action (sword swing/impact) to snare, not only cuts to kick; over-syncing every beat numbs audience; densest sync at drop, long takes elsewhere; match motion direction across cuts; alternate wide/medium/ECU scales; hard cut is default, transitions are seasoning; 1-2 transition styles per edit, short (few frames), peak on beat; flash only on hits; shake scarce+motivated with fast decay; build peak/drop first; drop lands 3-4s in a short; velocity curve fast->slow on action peak->fast, smooth slow-mo.",
+  "Direct reddit.com threads were NOT returned by search (site: queries empty) - insights above are from public summaries/guides, labelled as such. No footage/music downloaded."
+ ],
+ "distilled_rules_applied": [
+  "pure edit: no captions default (user verdict overrides generic caption advice)",
+  "varied transitions user-approved at 50%, BUT env/Reddit/TASTE say grab-bag reads amateur -> iterate toward curated family (directional slide/smooth + flash on hits only)",
+  "transition centre on beat, short duration, peak on beat",
+  "hook frame1 action, best clip payoff, loop ending, one colour world",
+  "energy curve not constant: build -> drop -> accelerating outro",
+  "saturation preset median as sanity anchor, avoid blown 2.0+",
+  "internal action sync + motion-direction match = next feature gap (model cannot see it yet)"
+ ]
+}

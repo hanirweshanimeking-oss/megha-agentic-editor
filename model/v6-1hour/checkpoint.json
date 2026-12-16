@@ -1,0 +1,38 @@
+{
+ "iters": 157,
+ "best": {
+  "iter": 124,
+  "file": "i124.mp4",
+  "params": {
+   "ramp": 0.85,
+   "sat": 1.547,
+   "trans_dur": 0.041,
+   "bass": 6.0,
+   "avg_speed": 0.985,
+   "hold_scale": 0.957,
+   "trans": "hard"
+  },
+  "taste_raw": 5.722,
+  "harsh_calibrated_pct": 62.0,
+  "combined": 65.11,
+  "meas": {
+   "total_s": 11.15,
+   "peak_beat_offset_ms_mean": 84.1,
+   "warm_frame_ratio": 0.039,
+   "transitions": [
+    "smoothleft",
+    "smoothright",
+    "fadewhite",
+    "smoothright",
+    "smoothleft",
+    "smoothright",
+    "smoothleft",
+    "fadewhite",
+    "smoothleft",
+    "smoothright"
+   ]
+  },
+  "elapsed_min": 44.6
+ },
+ "elapsed_min": 55.0
+}

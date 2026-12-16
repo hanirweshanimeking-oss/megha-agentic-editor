@@ -1,0 +1,220 @@
+{
+ "rounds_11_20": [
+  {
+   "version": 11,
+   "file": "v11.mp4",
+   "params": {
+    "beats": 1.5,
+    "sat": 1.75,
+    "trans": "curated",
+    "speed": 1.3,
+    "bass": 3,
+    "trans_dur": 0.14,
+    "velocity": 1
+   },
+   "taste_raw": 4.616,
+   "taste_calibrated": 5.238,
+   "harsh_pct": 61.1,
+   "flaws": [
+    "-6 velocity punch only, no true speed-ramp/internal sync"
+   ]
+  },
+  {
+   "version": 12,
+   "file": "v12.mp4",
+   "params": {
+    "beats": 1.5,
+    "sat": 1.75,
+    "trans": "varied",
+    "speed": 1.3,
+    "bass": 3,
+    "trans_dur": 0.14,
+    "velocity": 1
+   },
+   "taste_raw": 4.609,
+   "taste_calibrated": 5.498,
+   "harsh_pct": 57.2,
+   "flaws": [
+    "-6 grab-bag transitions (TASTE/Reddit: reads amateur)",
+    "-6 velocity punch only, no true speed-ramp/internal sync"
+   ]
+  },
+  {
+   "version": 13,
+   "file": "v13.mp4",
+   "params": {
+    "beats": 1.25,
+    "sat": 1.75,
+    "trans": "curated",
+    "speed": 1.3,
+    "bass": 3,
+    "trans_dur": 0.14,
+    "velocity": 1
+   },
+   "taste_raw": 4.661,
+   "taste_calibrated": 5.284,
+   "harsh_pct": 59.1,
+   "flaws": [
+    "-3 slightly frantic",
+    "-6 velocity punch only, no true speed-ramp/internal sync"
+   ]
+  },
+  {
+   "version": 14,
+   "file": "v14.mp4",
+   "params": {
+    "beats": 1.5,
+    "sat": 1.65,
+    "trans": "curated",
+    "speed": 1.3,
+    "bass": 3,
+    "trans_dur": 0.14,
+    "velocity": 1
+   },
+   "taste_raw": 4.616,
+   "taste_calibrated": 5.238,
+   "harsh_pct": 61.1,
+   "flaws": [
+    "-6 velocity punch only, no true speed-ramp/internal sync"
+   ]
+  },
+  {
+   "version": 15,
+   "file": "v15.mp4",
+   "params": {
+    "beats": 1.5,
+    "sat": 1.85,
+    "trans": "curated",
+    "speed": 1.3,
+    "bass": 3,
+    "trans_dur": 0.14,
+    "velocity": 1
+   },
+   "taste_raw": 4.748,
+   "taste_calibrated": 5.37,
+   "harsh_pct": 59.1,
+   "flaws": [
+    "-3 saturation hot",
+    "-6 velocity punch only, no true speed-ramp/internal sync"
+   ]
+  },
+  {
+   "version": 16,
+   "file": "v16.mp4",
+   "params": {
+    "beats": 1.5,
+    "sat": 1.75,
+    "trans": "curated",
+    "speed": 1.3,
+    "bass": 4,
+    "trans_dur": 0.14,
+    "velocity": 1
+   },
+   "taste_raw": 4.722,
+   "taste_calibrated": 5.344,
+   "harsh_pct": 61.1,
+   "flaws": [
+    "-6 velocity punch only, no true speed-ramp/internal sync"
+   ]
+  },
+  {
+   "version": 17,
+   "file": "v17.mp4",
+   "params": {
+    "beats": 1.5,
+    "sat": 1.75,
+    "trans": "curated",
+    "speed": 1.3,
+    "bass": 2,
+    "trans_dur": 0.14,
+    "velocity": 1
+   },
+   "taste_raw": 4.615,
+   "taste_calibrated": 5.237,
+   "harsh_pct": 61.1,
+   "flaws": [
+    "-6 velocity punch only, no true speed-ramp/internal sync"
+   ]
+  },
+  {
+   "version": 18,
+   "file": "v18.mp4",
+   "params": {
+    "beats": 1.5,
+    "sat": 1.75,
+    "trans": "curated",
+    "speed": 1.3,
+    "bass": 3,
+    "trans_dur": 0.1,
+    "velocity": 1
+   },
+   "taste_raw": 4.611,
+   "taste_calibrated": 5.233,
+   "harsh_pct": 61.1,
+   "flaws": [
+    "-6 velocity punch only, no true speed-ramp/internal sync"
+   ]
+  },
+  {
+   "version": 19,
+   "file": "v19.mp4",
+   "params": {
+    "beats": 1.5,
+    "sat": 1.75,
+    "trans": "curated",
+    "speed": 1.4,
+    "bass": 3,
+    "trans_dur": 0.14,
+    "velocity": 1
+   },
+   "taste_raw": 4.326,
+   "taste_calibrated": 4.948,
+   "harsh_pct": 61.1,
+   "flaws": [
+    "-6 velocity punch only, no true speed-ramp/internal sync"
+   ]
+  },
+  {
+   "version": 20,
+   "file": "v20.mp4",
+   "params": {
+    "beats": 1.25,
+    "sat": 1.7,
+    "trans": "curated",
+    "speed": 1.3,
+    "bass": 3,
+    "trans_dur": 0.12,
+    "velocity": 1
+   },
+   "taste_raw": 4.606,
+   "taste_calibrated": 5.228,
+   "harsh_pct": 59.1,
+   "flaws": [
+    "-3 slightly frantic",
+    "-6 velocity punch only, no true speed-ramp/internal sync"
+   ]
+  }
+ ],
+ "best": {
+  "version": 16,
+  "file": "v16.mp4",
+  "params": {
+   "beats": 1.5,
+   "sat": 1.75,
+   "trans": "curated",
+   "speed": 1.3,
+   "bass": 4,
+   "trans_dur": 0.14,
+   "velocity": 1
+  },
+  "taste_raw": 4.722,
+  "taste_calibrated": 5.344,
+  "harsh_pct": 61.1,
+  "flaws": [
+   "-6 velocity punch only, no true speed-ramp/internal sync"
+  ]
+ },
+ "v10_harsh_pct": 57.2,
+ "v4_user_pct": 50,
+ "honest_level": "NOT master/world-no1. Plateau in this loop: harsh ~61% ceiling with current clips/music/features. Taste model held-out MAE 0.899 acc 86.9% (v3), LOVO weak (Raiden 5.15 vs 7.5, Gojo 4.31 vs 1.0) = small-data model. Master needs: true velocity ramps, internal action sync, motion-direction matching, story/voice head, 50+ user-rated edits as labels, views data."
+}

@@ -1,0 +1,348 @@
+{
+ "corpus_summary": {
+  "skills_scanned": 397,
+  "editing_relevant_skills": 192,
+  "presets": 316,
+  "preset_modes": {
+   "pure-edit": 186,
+   "lyrics": 66,
+   "voice": 64
+  },
+  "preset_beats_per_clip": {
+   "2": 171,
+   "4": 88,
+   "1": 33,
+   "6": 8,
+   "8": 7,
+   "3": 6,
+   "5": 3
+  },
+  "preset_transitions_top": {
+   "zoomin": 185,
+   "fade": 160,
+   "hblur": 84,
+   "smoothleft": 79,
+   "smoothup": 56,
+   "smoothright": 52,
+   "slideleft": 52,
+   "fadeblack": 43,
+   "circleopen": 40,
+   "smoothdown": 35,
+   "circleclose": 34,
+   "slideright": 34
+  },
+  "preset_saturation_median": 1.2
+ },
+ "creator": {
+  "accuracy": {
+   "template": 0.9383333333333334,
+   "transition": 0.965,
+   "beats_per_clip": 0.9425,
+   "caption": 0.9508333333333333,
+   "hook": 0.965,
+   "energy": 0.9608333333333333
+  },
+  "mean_accuracy": 0.9537,
+  "recipe_arlecchino_ctx": {
+   "template": "montagem-velocity",
+   "transition": "varied-mix",
+   "beats_per_clip": "1",
+   "caption": "none",
+   "hook": "action-hook",
+   "energy": "build-drop"
+  },
+  "confidence": {
+   "template": 0.831,
+   "transition": 0.994,
+   "beats_per_clip": 0.762,
+   "caption": 1.0,
+   "hook": 1.0,
+   "energy": 0.931
+  }
+ },
+ "versions": [
+  {
+   "version": 1,
+   "file": "v1.mp4",
+   "fix": "baseline worst",
+   "params": {
+    "beats": 2.0,
+    "sat": 1.3,
+    "trans": "slide",
+    "speed": 1.0,
+    "bass": 0,
+    "order": "random",
+    "song_start": 40.0,
+    "loop": 0,
+    "sharpen": 0,
+    "trans_dur": 0.24
+   },
+   "taste_raw": 4.167,
+   "taste_calibrated": 4.256,
+   "harsh_pct": 1.0,
+   "flaws": [
+    "-12 no velocity curve / internal action-sync verified (model blind spot)",
+    "-18 cuts too slow, energy dies",
+    "-20 one boring transition repeated",
+    "-10 dull colour, no colour world",
+    "-8 clips drag, no velocity feel",
+    "-8 music weak, no bass hit",
+    "-10 clip order random, no hook/payoff",
+    "-12 drop misaligned, hook wasted",
+    "-8 no loop ending",
+    "-5 soft/no contrast punch",
+    "-6 transitions long, mushy"
+   ]
+  },
+  {
+   "version": 2,
+   "file": "v2.mp4",
+   "fix": "cuts 1.5 beats",
+   "params": {
+    "beats": 1.5,
+    "sat": 1.3,
+    "trans": "slide",
+    "speed": 1.0,
+    "bass": 0,
+    "order": "random",
+    "song_start": 40.0,
+    "loop": 0,
+    "sharpen": 0,
+    "trans_dur": 0.24
+   },
+   "taste_raw": 4.22,
+   "taste_calibrated": 4.309,
+   "harsh_pct": 1.0,
+   "flaws": [
+    "-12 no velocity curve / internal action-sync verified (model blind spot)",
+    "-20 one boring transition repeated",
+    "-10 dull colour, no colour world",
+    "-8 clips drag, no velocity feel",
+    "-8 music weak, no bass hit",
+    "-10 clip order random, no hook/payoff",
+    "-12 drop misaligned, hook wasted",
+    "-8 no loop ending",
+    "-5 soft/no contrast punch",
+    "-6 transitions long, mushy"
+   ]
+  },
+  {
+   "version": 3,
+   "file": "v3.mp4",
+   "fix": "varied transitions",
+   "params": {
+    "beats": 1.5,
+    "sat": 1.3,
+    "trans": "varied",
+    "speed": 1.0,
+    "bass": 0,
+    "order": "random",
+    "song_start": 40.0,
+    "loop": 0,
+    "sharpen": 0,
+    "trans_dur": 0.24
+   },
+   "taste_raw": 4.106,
+   "taste_calibrated": 4.995,
+   "harsh_pct": 9.8,
+   "flaws": [
+    "-12 no velocity curve / internal action-sync verified (model blind spot)",
+    "-6 grab-bag transitions (TASTE/Reddit: reads amateur)",
+    "-10 dull colour, no colour world",
+    "-8 clips drag, no velocity feel",
+    "-8 music weak, no bass hit",
+    "-10 clip order random, no hook/payoff",
+    "-12 drop misaligned, hook wasted",
+    "-8 no loop ending",
+    "-5 soft/no contrast punch",
+    "-6 transitions long, mushy"
+   ]
+  },
+  {
+   "version": 4,
+   "file": "v4.mp4",
+   "fix": "colour world sat1.7",
+   "params": {
+    "beats": 1.5,
+    "sat": 1.7,
+    "trans": "varied",
+    "speed": 1.0,
+    "bass": 0,
+    "order": "random",
+    "song_start": 40.0,
+    "loop": 0,
+    "sharpen": 0,
+    "trans_dur": 0.24
+   },
+   "taste_raw": 4.696,
+   "taste_calibrated": 5.585,
+   "harsh_pct": 16.2,
+   "flaws": [
+    "-12 no velocity curve / internal action-sync verified (model blind spot)",
+    "-6 grab-bag transitions (TASTE/Reddit: reads amateur)",
+    "-8 clips drag, no velocity feel",
+    "-8 music weak, no bass hit",
+    "-10 clip order random, no hook/payoff",
+    "-12 drop misaligned, hook wasted",
+    "-8 no loop ending",
+    "-5 soft/no contrast punch",
+    "-6 transitions long, mushy"
+   ]
+  },
+  {
+   "version": 5,
+   "file": "v5.mp4",
+   "fix": "speed+bass energy",
+   "params": {
+    "beats": 1.5,
+    "sat": 1.7,
+    "trans": "varied",
+    "speed": 1.3,
+    "bass": 3,
+    "order": "random",
+    "song_start": 40.0,
+    "loop": 0,
+    "sharpen": 0,
+    "trans_dur": 0.24
+   },
+   "taste_raw": 4.593,
+   "taste_calibrated": 5.482,
+   "harsh_pct": 26.7,
+   "flaws": [
+    "-12 no velocity curve / internal action-sync verified (model blind spot)",
+    "-6 grab-bag transitions (TASTE/Reddit: reads amateur)",
+    "-10 clip order random, no hook/payoff",
+    "-12 drop misaligned, hook wasted",
+    "-8 no loop ending",
+    "-5 soft/no contrast punch",
+    "-6 transitions long, mushy"
+   ]
+  },
+  {
+   "version": 6,
+   "file": "v6.mp4",
+   "fix": "A1 order hook/payoff",
+   "params": {
+    "beats": 1.5,
+    "sat": 1.7,
+    "trans": "varied",
+    "speed": 1.3,
+    "bass": 3,
+    "order": "actionface",
+    "song_start": 40.0,
+    "loop": 0,
+    "sharpen": 0,
+    "trans_dur": 0.24
+   },
+   "taste_raw": 4.555,
+   "taste_calibrated": 5.444,
+   "harsh_pct": 33.1,
+   "flaws": [
+    "-12 no velocity curve / internal action-sync verified (model blind spot)",
+    "-6 grab-bag transitions (TASTE/Reddit: reads amateur)",
+    "-12 drop misaligned, hook wasted",
+    "-8 no loop ending",
+    "-5 soft/no contrast punch",
+    "-6 transitions long, mushy"
+   ]
+  },
+  {
+   "version": 7,
+   "file": "v7.mp4",
+   "fix": "drop aligned + loop (=v4-like)",
+   "params": {
+    "beats": 1.5,
+    "sat": 1.7,
+    "trans": "varied",
+    "speed": 1.3,
+    "bass": 3,
+    "order": "actionface",
+    "song_start": 54.3,
+    "loop": 1,
+    "sharpen": 0,
+    "trans_dur": 0.24
+   },
+   "taste_raw": 4.73,
+   "taste_calibrated": 5.619,
+   "harsh_pct": 46.1,
+   "flaws": [
+    "-12 no velocity curve / internal action-sync verified (model blind spot)",
+    "-6 grab-bag transitions (TASTE/Reddit: reads amateur)",
+    "-5 soft/no contrast punch",
+    "-6 transitions long, mushy"
+   ]
+  },
+  {
+   "version": 8,
+   "file": "v8.mp4",
+   "fix": "curated transition family, short (TASTE/Reddit)",
+   "params": {
+    "beats": 1.5,
+    "sat": 1.7,
+    "trans": "curated",
+    "speed": 1.3,
+    "bass": 3,
+    "order": "actionface",
+    "song_start": 54.3,
+    "loop": 1,
+    "sharpen": 0,
+    "trans_dur": 0.16
+   },
+   "taste_raw": 4.583,
+   "taste_calibrated": 5.206,
+   "harsh_pct": 54.0,
+   "flaws": [
+    "-12 no velocity curve / internal action-sync verified (model blind spot)",
+    "-5 soft/no contrast punch"
+   ]
+  },
+  {
+   "version": 9,
+   "file": "v9.mp4",
+   "fix": "sharpen/contrast, sat hotter",
+   "params": {
+    "beats": 1.5,
+    "sat": 1.85,
+    "trans": "curated",
+    "speed": 1.3,
+    "bass": 3,
+    "order": "actionface",
+    "song_start": 54.3,
+    "loop": 1,
+    "sharpen": 1,
+    "trans_dur": 0.16
+   },
+   "taste_raw": 4.706,
+   "taste_calibrated": 5.329,
+   "harsh_pct": 55.2,
+   "flaws": [
+    "-12 no velocity curve / internal action-sync verified (model blind spot)",
+    "-3 saturation hot"
+   ]
+  },
+  {
+   "version": 10,
+   "file": "v10.mp4",
+   "fix": "final: sat balanced, transitions shortest",
+   "params": {
+    "beats": 1.5,
+    "sat": 1.75,
+    "trans": "curated",
+    "speed": 1.3,
+    "bass": 3,
+    "order": "actionface",
+    "song_start": 54.3,
+    "loop": 1,
+    "sharpen": 1,
+    "trans_dur": 0.14
+   },
+   "taste_raw": 4.605,
+   "taste_calibrated": 5.228,
+   "harsh_pct": 57.2,
+   "flaws": [
+    "-12 no velocity curve / internal action-sync verified (model blind spot)"
+   ]
+  }
+ ],
+ "best_version": 10
+}

@@ -1,0 +1,156 @@
+[
+ {
+  "round": 1,
+  "file": "r1-0.mp4",
+  "beats": 1.5,
+  "sat": 1.7,
+  "trans": "varied",
+  "captions": 0,
+  "variety": 1.0,
+  "raw": 4.857,
+  "calibrated": 5.746
+ },
+ {
+  "round": 1,
+  "file": "r1-1.mp4",
+  "beats": 1.0,
+  "sat": 1.7,
+  "trans": "varied",
+  "captions": 0,
+  "variety": 1.0,
+  "raw": 4.492,
+  "calibrated": 5.381
+ },
+ {
+  "round": 1,
+  "file": "r1-2.mp4",
+  "beats": 2.0,
+  "sat": 1.7,
+  "trans": "varied",
+  "captions": 0,
+  "variety": 1.0,
+  "raw": 4.377,
+  "calibrated": 5.266
+ },
+ {
+  "round": 1,
+  "file": "r1-3.mp4",
+  "beats": 1.5,
+  "sat": 1.4,
+  "trans": "varied",
+  "captions": 0,
+  "variety": 1.0,
+  "raw": 4.477,
+  "calibrated": 5.366
+ },
+ {
+  "round": 1,
+  "file": "r1-4.mp4",
+  "beats": 1.5,
+  "sat": 2.0,
+  "trans": "varied",
+  "captions": 0,
+  "variety": 1.0,
+  "raw": 4.958,
+  "calibrated": 5.847
+ },
+ {
+  "round": 1,
+  "file": "r1-5.mp4",
+  "beats": 1.5,
+  "sat": 1.7,
+  "trans": "slide",
+  "captions": 0,
+  "variety": 0.1,
+  "raw": 4.524,
+  "calibrated": 4.613
+ },
+ {
+  "round": 1,
+  "file": "r1-6.mp4",
+  "beats": 1.5,
+  "sat": 1.7,
+  "trans": "flash",
+  "captions": 0,
+  "variety": 0.1,
+  "raw": 4.433,
+  "calibrated": 4.521
+ },
+ {
+  "round": 1,
+  "file": "r1-7.mp4",
+  "beats": 1.5,
+  "sat": 1.7,
+  "trans": "varied",
+  "captions": 1,
+  "variety": 1.0,
+  "raw": 5.107,
+  "calibrated": 5.596
+ },
+ {
+  "round": 1,
+  "file": "r1-8.mp4",
+  "beats": 1.0,
+  "sat": 1.4,
+  "trans": "varied",
+  "captions": 0,
+  "variety": 1.0,
+  "raw": 4.027,
+  "calibrated": 4.916
+ },
+ {
+  "round": 1,
+  "file": "r1-9.mp4",
+  "beats": 2.0,
+  "sat": 1.4,
+  "trans": "varied",
+  "captions": 0,
+  "variety": 1.0,
+  "raw": 4.105,
+  "calibrated": 4.994
+ },
+ {
+  "round": 2,
+  "file": "r2-0.mp4",
+  "beats": 1.5,
+  "sat": 1.9,
+  "trans": "varied",
+  "captions": 0,
+  "variety": 1.0,
+  "raw": 4.886,
+  "calibrated": 5.775
+ },
+ {
+  "round": 2,
+  "file": "r2-1.mp4",
+  "beats": 1.25,
+  "sat": 1.9,
+  "trans": "varied",
+  "captions": 0,
+  "variety": 1.0,
+  "raw": 4.586,
+  "calibrated": 5.475
+ },
+ {
+  "round": 2,
+  "file": "r2-2.mp4",
+  "beats": 1.75,
+  "sat": 1.9,
+  "trans": "varied",
+  "captions": 0,
+  "variety": 1.0,
+  "raw": 4.802,
+  "calibrated": 5.691
+ },
+ {
+  "round": 2,
+  "file": "r2-3.mp4",
+  "beats": 1.0,
+  "sat": 1.9,
+  "trans": "varied",
+  "captions": 0,
+  "variety": 1.0,
+  "raw": 4.532,
+  "calibrated": 5.421
+ }
+]

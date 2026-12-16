@@ -1,0 +1,16 @@
+kind,name,likes,followers,duration_s,label_used_in_expanded,model_rating,rating_std,note
+ours (measured windows),master-system-video/v2/raiden-v2-small.mp4,,,,7.5,6.58,0.75,user verdict label 7.5
+"viral (profile estimated, model never saw it)",Hiyuki ice @nyanu.tt,24694,7107,18,9.1,6.02,0.63,"2s smooth lyric cuts, ice-blue world, glowing eyes hook"
+ours (measured windows),trend-edit-now/raiden-close-eyes-trend-small.mp4,,,,7.0,5.9,0.73,user verdict label 7.0
+ours (measured windows),ayanokoji-series/day3-small-bg.mp4,,,,6.5,5.76,0.84,user verdict label 6.5
+ours (measured windows),ayanokoji-series/day1-small-bg.mp4,,,,6.5,5.67,0.73,user verdict label 6.5
+"viral (profile estimated, model never saw it)",Quote portraits @amaze_d007,,194,14,7.5,5.16,0.88,"B/W portraits, 1-1.3s cuts, Montagem, quote overlay; likes not returned"
+"viral (profile estimated, model never saw it)",FAST Ayanokoji @charlyanthony09,27823,87805,12.166,9.3,5.0,0.74,"0.8s beat cuts, motion-blur transitions, blue/orange, no text"
+ours (measured windows),like-this-reel/DfC-edit-small.mp4,,,,6.0,4.65,0.66,user verdict label 6.0
+ours (measured windows),pro-editor-demo/pro-demo-small.mp4,,,,6.5,4.52,0.84,user verdict label 6.5
+"viral (profile estimated, model never saw it)",Do Bhai Dono Tabahi Pt1 @aitoonsofficial_1m,117229,527480,60,9.0,3.06,0.63,"story, dialogue, beat 5-8s, cliffhanger"
+ours (measured windows),megha-editor-app-test/bench-20s-small.mp4,,,,2.5,2.99,0.22,user verdict label 2.5
+"viral (profile estimated, model never saw it)",Become Ayanokoji Pt4 @themindnx,,14265,56,8.0,2.51,0.24,"Hindi voice, static centre, bg cycle 5s, dark/red/blue; likes not returned"
+ours (measured windows),master-animated-test/master-animated-test-small.mp4,,,,2.0,2.36,0.56,user verdict label 2.0
+ours (measured windows),fast-animation-test2/tiffin-chor-small.mp4,,,,2.0,2.04,0.08,user verdict label 2.0
+ours (measured windows),master-system-video/gojo-master-small.mp4,,,,1.0,1.83,0.66,user verdict label 1.0

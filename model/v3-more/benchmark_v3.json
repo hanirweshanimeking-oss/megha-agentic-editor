@@ -1,0 +1,296 @@
+{
+ "labels_new": [
+  {
+   "file": "ai-model-training/creator/v4-transitions/best-edit.mp4",
+   "label": 5.0,
+   "weight": 3.0,
+   "note": "USER 50% nice, A1 clips, no captions, varied transitions"
+  },
+  {
+   "file": "ai-model-training/creator/v3-nocaption/best-edit.mp4",
+   "label": 4.2,
+   "weight": 1.5,
+   "note": "derived: user asked transitions change"
+  },
+  {
+   "file": "ai-model-training/creator/v2-100/best-edit.mp4",
+   "label": 3.8,
+   "weight": 1.5,
+   "note": "derived: user rejected captions, clips A1"
+  }
+ ],
+ "dataset_windows_base": 510,
+ "dataset_windows_v3": 537,
+ "heldout_group_split_5seeds": {
+  "old_mae": 1.09,
+  "old_good_bad_acc": 0.824,
+  "new_mae": 0.899,
+  "new_good_bad_acc": 0.869
+ },
+ "previous_benchmarks": {
+  "v1_mae": 1.009,
+  "v1_acc": 0.831,
+  "v2_100x_mean_mae": 1.423,
+  "v2_100x_mean_acc": 0.806
+ },
+ "calibration": {
+  "variety_bonus": 0.889,
+  "caption_penalty": -0.4
+ },
+ "key_ranking_old_vs_new": {
+  "raiden_v2_approved": {
+   "true_label": 7.5,
+   "old_model": 7.47,
+   "new_model_raw": 7.44,
+   "new_model_calibrated": 7.48
+  },
+  "gojo_v1_user1pct": {
+   "true_label": 1.0,
+   "old_model": 1.02,
+   "new_model_raw": 1.03,
+   "new_model_calibrated": 0.81
+  },
+  "arlecchino_v4_user50pct": {
+   "true_label": 5.0,
+   "old_model": 4.77,
+   "new_model_raw": 5.0,
+   "new_model_calibrated": 5.89
+  },
+  "arlecchino_v3_shake": {
+   "true_label": 4.2,
+   "old_model": 5.06,
+   "new_model_raw": 4.2,
+   "new_model_calibrated": 4.29
+  },
+  "arlecchino_v2_captions": {
+   "true_label": 3.8,
+   "old_model": 6.9,
+   "new_model_raw": 3.82,
+   "new_model_calibrated": 3.51
+  }
+ },
+ "leave_one_video_out": {
+  "raiden_v2_approved": {
+   "true_label": 7.5,
+   "lovo_pred_raw": 5.1,
+   "lovo_pred_calibrated": 5.15
+  },
+  "gojo_v1_user1pct": {
+   "true_label": 1.0,
+   "lovo_pred_raw": 4.53,
+   "lovo_pred_calibrated": 4.31
+  },
+  "arlecchino_v4_user50pct": {
+   "true_label": 5.0,
+   "lovo_pred_raw": 4.77,
+   "lovo_pred_calibrated": 5.66
+  }
+ },
+ "creator_accuracy": {
+  "template": 0.9383333333333334,
+  "transition": 0.965,
+  "beats_per_clip": 0.9425,
+  "caption": 0.9508333333333333,
+  "hook": 0.965,
+  "energy": 0.9608333333333333
+ },
+ "creator_mean_accuracy": 0.9537,
+ "creator_recipe_arlecchino_ctx": {
+  "template": "montagem-velocity",
+  "transition": "zoomin",
+  "beats_per_clip": "1",
+  "caption": "word-pop",
+  "hook": "eyes-closeup",
+  "energy": "build-drop"
+ },
+ "creator_confidence": {
+  "template": 0.831,
+  "transition": 0.994,
+  "beats_per_clip": 0.762,
+  "caption": 1.0,
+  "hook": 1.0,
+  "energy": 0.931
+ },
+ "candidate_loop": {
+  "candidates": 14,
+  "round1_best": {
+   "round": 1,
+   "file": "r1-4.mp4",
+   "beats": 1.5,
+   "sat": 2.0,
+   "trans": "varied",
+   "captions": 0,
+   "variety": 1.0,
+   "raw": 4.958,
+   "calibrated": 5.847
+  },
+  "best": {
+   "round": 1,
+   "file": "r1-4.mp4",
+   "beats": 1.5,
+   "sat": 2.0,
+   "trans": "varied",
+   "captions": 0,
+   "variety": 1.0,
+   "raw": 4.958,
+   "calibrated": 5.847
+  },
+  "all": [
+   {
+    "round": 1,
+    "file": "r1-0.mp4",
+    "beats": 1.5,
+    "sat": 1.7,
+    "trans": "varied",
+    "captions": 0,
+    "variety": 1.0,
+    "raw": 4.857,
+    "calibrated": 5.746
+   },
+   {
+    "round": 1,
+    "file": "r1-1.mp4",
+    "beats": 1.0,
+    "sat": 1.7,
+    "trans": "varied",
+    "captions": 0,
+    "variety": 1.0,
+    "raw": 4.492,
+    "calibrated": 5.381
+   },
+   {
+    "round": 1,
+    "file": "r1-2.mp4",
+    "beats": 2.0,
+    "sat": 1.7,
+    "trans": "varied",
+    "captions": 0,
+    "variety": 1.0,
+    "raw": 4.377,
+    "calibrated": 5.266
+   },
+   {
+    "round": 1,
+    "file": "r1-3.mp4",
+    "beats": 1.5,
+    "sat": 1.4,
+    "trans": "varied",
+    "captions": 0,
+    "variety": 1.0,
+    "raw": 4.477,
+    "calibrated": 5.366
+   },
+   {
+    "round": 1,
+    "file": "r1-4.mp4",
+    "beats": 1.5,
+    "sat": 2.0,
+    "trans": "varied",
+    "captions": 0,
+    "variety": 1.0,
+    "raw": 4.958,
+    "calibrated": 5.847
+   },
+   {
+    "round": 1,
+    "file": "r1-5.mp4",
+    "beats": 1.5,
+    "sat": 1.7,
+    "trans": "slide",
+    "captions": 0,
+    "variety": 0.1,
+    "raw": 4.524,
+    "calibrated": 4.613
+   },
+   {
+    "round": 1,
+    "file": "r1-6.mp4",
+    "beats": 1.5,
+    "sat": 1.7,
+    "trans": "flash",
+    "captions": 0,
+    "variety": 0.1,
+    "raw": 4.433,
+    "calibrated": 4.521
+   },
+   {
+    "round": 1,
+    "file": "r1-7.mp4",
+    "beats": 1.5,
+    "sat": 1.7,
+    "trans": "varied",
+    "captions": 1,
+    "variety": 1.0,
+    "raw": 5.107,
+    "calibrated": 5.596
+   },
+   {
+    "round": 1,
+    "file": "r1-8.mp4",
+    "beats": 1.0,
+    "sat": 1.4,
+    "trans": "varied",
+    "captions": 0,
+    "variety": 1.0,
+    "raw": 4.027,
+    "calibrated": 4.916
+   },
+   {
+    "round": 1,
+    "file": "r1-9.mp4",
+    "beats": 2.0,
+    "sat": 1.4,
+    "trans": "varied",
+    "captions": 0,
+    "variety": 1.0,
+    "raw": 4.105,
+    "calibrated": 4.994
+   },
+   {
+    "round": 2,
+    "file": "r2-0.mp4",
+    "beats": 1.5,
+    "sat": 1.9,
+    "trans": "varied",
+    "captions": 0,
+    "variety": 1.0,
+    "raw": 4.886,
+    "calibrated": 5.775
+   },
+   {
+    "round": 2,
+    "file": "r2-1.mp4",
+    "beats": 1.25,
+    "sat": 1.9,
+    "trans": "varied",
+    "captions": 0,
+    "variety": 1.0,
+    "raw": 4.586,
+    "calibrated": 5.475
+   },
+   {
+    "round": 2,
+    "file": "r2-2.mp4",
+    "beats": 1.75,
+    "sat": 1.9,
+    "trans": "varied",
+    "captions": 0,
+    "variety": 1.0,
+    "raw": 4.802,
+    "calibrated": 5.691
+   },
+   {
+    "round": 2,
+    "file": "r2-3.mp4",
+    "beats": 1.0,
+    "sat": 1.9,
+    "trans": "varied",
+    "captions": 0,
+    "variety": 1.0,
+    "raw": 4.532,
+    "calibrated": 5.421
+   }
+  ]
+ },
+ "note": "Arlecchino v4 label is real user 50%; v3/v2 labels derived from preference. New-model scores on Arlecchino are in-sample; LOVO is the honest generalisation check."
+}

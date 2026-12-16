@@ -1,0 +1,14 @@
+{
+ "caption": "none",
+ "template": "montagem-velocity",
+ "hook": "action-hook",
+ "energy": "build-drop",
+ "transition": "hard",
+ "trans_dur": 0.041,
+ "ramp": 0.85,
+ "sat": 1.547,
+ "bass": 6.0,
+ "avg_speed": 0.985,
+ "hold_scale": 0.957,
+ "source": "v6 1hour loop best iter 124"
+}

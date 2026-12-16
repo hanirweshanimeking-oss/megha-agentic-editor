@@ -1,0 +1,60 @@
+{
+ "iters": 70,
+ "best": {
+  "iter": 37,
+  "file": "i0037.mp4",
+  "char": "Raiden",
+  "song": "ADRENALINE_\ud83d\udcc8\ud83d\udcc8\ud83d\udcc8___Playlist_That_Make_you_the_Main_Character_[BRAZIL_PHONK,_FUNK,_VIRAL](0).mp3",
+  "bpm": 117.5,
+  "params": {
+   "ramp": 0.684,
+   "sat": 1.736,
+   "trans_dur": 0.093,
+   "bass": 4.906,
+   "avg_speed": 1.077,
+   "flash": 0,
+   "trans_shift": 0
+  },
+  "taste_raw": 6.553,
+  "harsh_calibrated_pct": 63.1,
+  "combined": 70.36,
+  "gains": [
+   "+9 action motion vs slow Arlecchino ceiling",
+   "+4 peak action hits",
+   "+2 hook/payoff 3-beat holds + loop",
+   "+2.1 velocity punch/zoom ramp",
+   "+1.5 beat-grid cuts, transition centre on beat",
+   "+1 new character breaks same-clip ceiling"
+  ],
+  "flaws": [
+   "-2.4 static spans",
+   "-3 source watermark/caption risk + no user label yet"
+  ],
+  "meas": {
+   "total_s": 12.26,
+   "motion_mean": 6.99,
+   "motion_p90": 16.34,
+   "static_ratio": 0.521,
+   "black_ratio": 0.0,
+   "bright": 147.3,
+   "moment_score_mean": 37.12,
+   "chosen_files": [
+    "raiden-raw-01.mp4",
+    "raiden-raw-01.mp4",
+    "raiden-raw-02.mp4",
+    "raiden-raw-02.mp4",
+    "raiden-raw-01.mp4",
+    "raiden-raw-01.mp4",
+    "raiden-raw-02.mp4",
+    "raiden-raw-02.mp4",
+    "raiden-raw-02.mp4",
+    "raiden-raw-01.mp4",
+    "raiden-raw-01.mp4"
+   ]
+  },
+  "elapsed_min": 18.4,
+  "ist": "2026-12-17 03:23:40.060977+05:30"
+ },
+ "updated_ist": "2026-12-17 03:42:41.397292+05:30",
+ "deadline_ist": "2026-12-17 04:55:00.150681+05:30"
+}

@@ -1,0 +1,119 @@
+{
+ "duration": 10.455,
+ "seg": 0.697,
+ "bpm": 129.2,
+ "order": [
+  24,
+  14,
+  26,
+  20,
+  28,
+  34,
+  30,
+  22,
+  36,
+  38
+ ],
+ "transitions": [
+  {
+   "cut": 1,
+   "at": 0.697,
+   "type": "smoothleft",
+   "duration": 0.24,
+   "centre_on_beat": true
+  },
+  {
+   "cut": 2,
+   "at": 1.394,
+   "type": "slideleft",
+   "duration": 0.18,
+   "centre_on_beat": true
+  },
+  {
+   "cut": 3,
+   "at": 2.091,
+   "type": "fadewhite",
+   "duration": 0.12,
+   "centre_on_beat": true
+  },
+  {
+   "cut": 4,
+   "at": 2.788,
+   "type": "slideup",
+   "duration": 0.18,
+   "centre_on_beat": true
+  },
+  {
+   "cut": 5,
+   "at": 3.485,
+   "type": "pixelize",
+   "duration": 0.18,
+   "centre_on_beat": true
+  },
+  {
+   "cut": 6,
+   "at": 4.182,
+   "type": "slideright",
+   "duration": 0.18,
+   "centre_on_beat": true
+  },
+  {
+   "cut": 7,
+   "at": 4.879,
+   "type": "circleopen",
+   "duration": 0.2,
+   "centre_on_beat": true
+  },
+  {
+   "cut": 8,
+   "at": 5.576,
+   "type": "hblur",
+   "duration": 0.18,
+   "centre_on_beat": true
+  },
+  {
+   "cut": 9,
+   "at": 6.273,
+   "type": "slidedown",
+   "duration": 0.18,
+   "centre_on_beat": true
+  },
+  {
+   "cut": 10,
+   "at": 6.97,
+   "type": "radial",
+   "duration": 0.2,
+   "centre_on_beat": true
+  },
+  {
+   "cut": 11,
+   "at": 7.667,
+   "type": "squeezeh",
+   "duration": 0.18,
+   "centre_on_beat": true
+  },
+  {
+   "cut": 12,
+   "at": 8.364,
+   "type": "smoothright",
+   "duration": 0.24,
+   "centre_on_beat": true
+  },
+  {
+   "cut": 13,
+   "at": 9.061,
+   "type": "diagtr",
+   "duration": 0.18,
+   "centre_on_beat": true
+  },
+  {
+   "cut": 14,
+   "at": 9.758,
+   "type": "fadewhite",
+   "duration": 0.12,
+   "centre_on_beat": true
+  }
+ ],
+ "captions": "none",
+ "music": "ADRENALINE start 54.3 (same as v3)"
+}

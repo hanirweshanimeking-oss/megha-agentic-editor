@@ -1,0 +1,104 @@
+{
+  "media": {
+    "best-edit.mp4": "med_d6d865c6df384fa0",
+    "cover.jpg": "med_aa8a99387c6da891"
+  },
+  "post": {
+    "id": "post_b779b767730d4ae8",
+    "content": "Arlecchino \u26a1 #genshinimpact #arlecchino #animeedit #montagem #reels",
+    "origin": "uplika",
+    "media": [
+      {
+        "id": "med_d6d865c6df384fa0",
+        "url": "https://cdn.uplika.com/ws_6b4a06ec7832f761/202612/med_d6d865c6df384fa0.mp4",
+        "fileName": "best-edit.mp4",
+        "mimeType": "video/mp4",
+        "kind": "video",
+        "bytes": 8095627,
+        "durationMs": 10467,
+        "aiGenerated": false
+      }
+    ],
+    "targets": [
+      {
+        "id": "pt_c0206da41459ac91",
+        "connectionId": "conn_ab8c736e923d4182",
+        "accountHandle": null,
+        "platform": "instagram",
+        "status": "publishing",
+        "externalId": null,
+        "permalink": null,
+        "error": null,
+        "errorCode": null,
+        "warning": null,
+        "bridge": null,
+        "errorSource": null,
+        "retryable": true
+      }
+    ],
+    "status": "publishing",
+    "error": null,
+    "permalink": null,
+    "createdAt": "2026-12-16T17:02:50.000Z",
+    "publishedAt": null,
+    "options": {
+      "instagram": {
+        "contentType": "reel",
+        "shareToFeed": true,
+        "coverMediaId": "med_aa8a99387c6da891"
+      }
+    },
+    "scheduledAt": null,
+    "batchId": null,
+    "updatedAt": "2026-12-16T17:02:49.000Z"
+  },
+  "poll": {
+    "id": "post_b779b767730d4ae8",
+    "content": "Arlecchino \u26a1 #genshinimpact #arlecchino #animeedit #montagem #reels",
+    "origin": "uplika",
+    "media": [
+      {
+        "id": "med_d6d865c6df384fa0",
+        "url": "https://cdn.uplika.com/ws_6b4a06ec7832f761/202612/med_d6d865c6df384fa0.mp4",
+        "fileName": "best-edit.mp4",
+        "mimeType": "video/mp4",
+        "kind": "video",
+        "bytes": 8095627,
+        "durationMs": 10467,
+        "aiGenerated": false
+      }
+    ],
+    "targets": [
+      {
+        "id": "pt_c0206da41459ac91",
+        "connectionId": "conn_ab8c736e923d4182",
+        "accountHandle": null,
+        "platform": "instagram",
+        "status": "published",
+        "externalId": "17962976700297049",
+        "permalink": "https://www.instagram.com/reel/DhBGHEKq1AD/",
+        "error": null,
+        "errorCode": null,
+        "warning": null,
+        "bridge": null,
+        "errorSource": null,
+        "retryable": true
+      }
+    ],
+    "status": "published",
+    "error": null,
+    "permalink": "https://www.instagram.com/reel/DhBGHEKq1AD/",
+    "createdAt": "2026-12-16T17:02:50.000Z",
+    "publishedAt": "2026-12-16T17:04:31.000Z",
+    "options": {
+      "instagram": {
+        "contentType": "reel",
+        "shareToFeed": true,
+        "coverMediaId": "med_aa8a99387c6da891"
+      }
+    },
+    "scheduledAt": null,
+    "batchId": null,
+    "updatedAt": "2026-12-16T17:02:49.000Z"
+  }
+}

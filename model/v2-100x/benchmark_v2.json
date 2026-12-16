@@ -1,0 +1,215 @@
+{
+ "base_windows": 510,
+ "expanded_windows": 590,
+ "viral_reels": 5,
+ "variants": 100,
+ "mean_mae": 1.4234,
+ "mean_r2": 0.2173,
+ "mean_acc": 0.806,
+ "best_variant": {
+  "iteration": 37,
+  "model": "ExtraTrees",
+  "mae": 0.4209,
+  "r2": 0.867,
+  "good_bad_acc": 0.9919,
+  "n_test": 123
+ },
+ "epoch_curve_first": {
+  "stage": 1,
+  "train_mae": 1.1014,
+  "val_mae": 1.6581,
+  "val_acc": 0.7373
+ },
+ "epoch_curve_stage50": {
+  "stage": 50,
+  "train_mae": 0.3785,
+  "val_mae": 1.1504,
+  "val_acc": 0.822
+ },
+ "epoch_curve_stage100": {
+  "stage": 100,
+  "train_mae": 0.265,
+  "val_mae": 1.0835,
+  "val_acc": 0.8136
+ },
+ "best_stage": {
+  "stage": 100,
+  "train_mae": 0.265,
+  "val_mae": 1.0835,
+  "val_acc": 0.8136
+ },
+ "ratings": [
+  {
+   "kind": "ours (measured windows)",
+   "name": "master-system-video/v2/raiden-v2-small.mp4",
+   "likes": null,
+   "followers": null,
+   "duration_s": null,
+   "label_used_in_expanded": 7.5,
+   "model_rating": 6.58,
+   "rating_std": 0.75,
+   "note": "user verdict label 7.5"
+  },
+  {
+   "kind": "viral (profile estimated, model never saw it)",
+   "name": "Hiyuki ice @nyanu.tt",
+   "likes": 24694,
+   "followers": 7107,
+   "duration_s": 18,
+   "label_used_in_expanded": 9.1,
+   "model_rating": 6.02,
+   "rating_std": 0.63,
+   "note": "2s smooth lyric cuts, ice-blue world, glowing eyes hook"
+  },
+  {
+   "kind": "ours (measured windows)",
+   "name": "trend-edit-now/raiden-close-eyes-trend-small.mp4",
+   "likes": null,
+   "followers": null,
+   "duration_s": null,
+   "label_used_in_expanded": 7.0,
+   "model_rating": 5.9,
+   "rating_std": 0.73,
+   "note": "user verdict label 7.0"
+  },
+  {
+   "kind": "ours (measured windows)",
+   "name": "ayanokoji-series/day3-small-bg.mp4",
+   "likes": null,
+   "followers": null,
+   "duration_s": null,
+   "label_used_in_expanded": 6.5,
+   "model_rating": 5.76,
+   "rating_std": 0.84,
+   "note": "user verdict label 6.5"
+  },
+  {
+   "kind": "ours (measured windows)",
+   "name": "ayanokoji-series/day1-small-bg.mp4",
+   "likes": null,
+   "followers": null,
+   "duration_s": null,
+   "label_used_in_expanded": 6.5,
+   "model_rating": 5.67,
+   "rating_std": 0.73,
+   "note": "user verdict label 6.5"
+  },
+  {
+   "kind": "viral (profile estimated, model never saw it)",
+   "name": "Quote portraits @amaze_d007",
+   "likes": null,
+   "followers": 194,
+   "duration_s": 14,
+   "label_used_in_expanded": 7.5,
+   "model_rating": 5.16,
+   "rating_std": 0.88,
+   "note": "B/W portraits, 1-1.3s cuts, Montagem, quote overlay; likes not returned"
+  },
+  {
+   "kind": "viral (profile estimated, model never saw it)",
+   "name": "FAST Ayanokoji @charlyanthony09",
+   "likes": 27823,
+   "followers": 87805,
+   "duration_s": 12.166,
+   "label_used_in_expanded": 9.3,
+   "model_rating": 5.0,
+   "rating_std": 0.74,
+   "note": "0.8s beat cuts, motion-blur transitions, blue/orange, no text"
+  },
+  {
+   "kind": "ours (measured windows)",
+   "name": "like-this-reel/DfC-edit-small.mp4",
+   "likes": null,
+   "followers": null,
+   "duration_s": null,
+   "label_used_in_expanded": 6.0,
+   "model_rating": 4.65,
+   "rating_std": 0.66,
+   "note": "user verdict label 6.0"
+  },
+  {
+   "kind": "ours (measured windows)",
+   "name": "pro-editor-demo/pro-demo-small.mp4",
+   "likes": null,
+   "followers": null,
+   "duration_s": null,
+   "label_used_in_expanded": 6.5,
+   "model_rating": 4.52,
+   "rating_std": 0.84,
+   "note": "user verdict label 6.5"
+  },
+  {
+   "kind": "viral (profile estimated, model never saw it)",
+   "name": "Do Bhai Dono Tabahi Pt1 @aitoonsofficial_1m",
+   "likes": 117229,
+   "followers": 527480,
+   "duration_s": 60,
+   "label_used_in_expanded": 9.0,
+   "model_rating": 3.06,
+   "rating_std": 0.63,
+   "note": "story, dialogue, beat 5-8s, cliffhanger"
+  },
+  {
+   "kind": "ours (measured windows)",
+   "name": "megha-editor-app-test/bench-20s-small.mp4",
+   "likes": null,
+   "followers": null,
+   "duration_s": null,
+   "label_used_in_expanded": 2.5,
+   "model_rating": 2.99,
+   "rating_std": 0.22,
+   "note": "user verdict label 2.5"
+  },
+  {
+   "kind": "viral (profile estimated, model never saw it)",
+   "name": "Become Ayanokoji Pt4 @themindnx",
+   "likes": null,
+   "followers": 14265,
+   "duration_s": 56,
+   "label_used_in_expanded": 8.0,
+   "model_rating": 2.51,
+   "rating_std": 0.24,
+   "note": "Hindi voice, static centre, bg cycle 5s, dark/red/blue; likes not returned"
+  },
+  {
+   "kind": "ours (measured windows)",
+   "name": "master-animated-test/master-animated-test-small.mp4",
+   "likes": null,
+   "followers": null,
+   "duration_s": null,
+   "label_used_in_expanded": 2.0,
+   "model_rating": 2.36,
+   "rating_std": 0.56,
+   "note": "user verdict label 2.0"
+  },
+  {
+   "kind": "ours (measured windows)",
+   "name": "fast-animation-test2/tiffin-chor-small.mp4",
+   "likes": null,
+   "followers": null,
+   "duration_s": null,
+   "label_used_in_expanded": 2.0,
+   "model_rating": 2.04,
+   "rating_std": 0.08,
+   "note": "user verdict label 2.0"
+  },
+  {
+   "kind": "ours (measured windows)",
+   "name": "master-system-video/gojo-master-small.mp4",
+   "likes": null,
+   "followers": null,
+   "duration_s": null,
+   "label_used_in_expanded": 1.0,
+   "model_rating": 1.83,
+   "rating_std": 0.66,
+   "note": "user verdict label 1.0"
+  }
+ ],
+ "honest_limits": [
+  "Viral features ESTIMATED from breakdown text, not measured from footage (no IG/YT download).",
+  "Only 5 viral reels, 2 with likes not returned; labels are judgement from engagement, not ground truth.",
+  "Our labels: 10 reels user verdicts + degradations; 100 variants share same small data, not 100x more knowledge.",
+  "Best-of-100 MAE is selection-biased; mean MAE is the honest number.",
+  "Model sees motion/cuts/colour/caption-edge/bass only - no story, character, or hook meaning."
+ ]
+}
